@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T01:00:39.004084+00:00",
+  "last_updated": "2026-11-30T01:00:42.159227+00:00",
   "alerts": {
     "AAPL": [
       {
@@ -35,6 +35,18 @@
     ],
     "TSLA": [
       {
+        "headline": "Elon Musk Just Delivered a 5-Word Verdict on Jensen Huang's Return. Tesla and SpaceX Investors Should Pay Attention.",
+        "url": "https://finnhub.io/api/news?id=2c75d0abfc6801c4fc839526dd5d703f09fdaf7a04628d5687b2fc59c314f1ac",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      },
+      {
+        "headline": "Tesla’s Annual Meeting Is This Week. What Investors Should Know.",
+        "url": "https://finnhub.io/api/news?id=7a0c7e8db02e6f92d471e58ff1af4b3532f101f48efb15ec48ab87c3de9db05e",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      },
+      {
         "headline": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
         "url": "https://finnhub.io/api/news?id=8b2b06982b8c1ff7348c6c3249248d05ce7da03fdcc74a8c246235c3cfe5f809",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
@@ -51,18 +63,6 @@
         "url": "https://finnhub.io/api/news?id=8b2b06982b8c1ff7348c6c3249248d05ce7da03fdcc74a8c246235c3cfe5f809",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-11-28T21:37:57.050771+00:00"
-      },
-      {
-        "headline": "Elon Musk’s SpaceX Could Fall Below $100 on Tesla Merger, Former Goldman Sachs CIO Warn",
-        "url": "https://finnhub.io/api/news?id=cb8c80e55e45b0cf03360cace8b3a03253515dd68bbcec7637cd8bd2c7366746",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-11-28T21:37:57.050771+00:00"
-      },
-      {
-        "headline": "Elon Musk didn’t sell a single share in SpaceX’s record $85.7B IPO. Anthropic’s 7 cofounders cashed out $1.96B in theirs",
-        "url": "https://finnhub.io/api/news?id=a576a2644b7c0fe65180f26fdab08de6425626e2f474ce4c6b9535baaee95c1c",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-11-27T01:00:36.489320+00:00"
       }
     ],
     "KBANK": [
@@ -163,6 +163,18 @@
     ],
     "TSM": [
       {
+        "headline": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
+        "url": "https://finnhub.io/api/news?id=aae6a2de8bc15905d3b8fac6c5670dc15d1199f5317933d7b73f691fa440f353",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      },
+      {
+        "headline": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
+        "url": "https://finnhub.io/api/news?id=0e500d55be3260af7e202f83038060feb5a40bad26810cc370f9a9cec7d8a62e",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      },
+      {
         "headline": "TSMC Stocks Climb 1.84% as U.S. Tariff Proposal Leaves Chips Off the List",
         "url": "https://finnhub.io/api/news?id=95cd5e1986d9a25a1530ca7a461f648611034f718c601daf61ec2f8c5e26c0c8",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
@@ -179,21 +191,15 @@
         "url": "https://finnhub.io/api/news?id=17aad9b017356426b964aeb13f02e64d5805b7eaf2162799882f70e2026c0f20",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
         "detected_at": "2026-11-28T21:37:57.050771+00:00"
-      },
-      {
-        "headline": "TSMC: Starting To Look Like A Buy Again (Rating Upgrade)",
-        "url": "https://finnhub.io/api/news?id=b274ad1eb0b710d8b52b1536fa11c393bdb3afc90081fef72d408e88c611fddd",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-11-28T01:00:40.035798+00:00"
-      },
-      {
-        "headline": "What Is Going on With Taiwan Semiconductor Stock on Friday?",
-        "url": "https://finnhub.io/api/news?id=8ca80a354288651f4f0c7607f2336ace40b3b1492568c462543cbf2a66372c58",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-11-28T01:00:40.035798+00:00"
       }
     ],
     "PG": [
+      {
+        "headline": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
+        "url": "https://finnhub.io/api/news?id=973f555557678566b68212523032918356f91b3cf0b0d3e682233dfbaa293dfc",
+        "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      },
       {
         "headline": "PG vs. CL: value, quality, and pair-trade setup compared",
         "url": "https://finnhub.io/api/news?id=d111be11babb3da8c09ecd07066c1e3765f44281b08421ca4805d7663151e892",
@@ -293,14 +299,6 @@
         "detected_at": "2026-11-25T22:59:50.424447+00:00"
       }
     ],
-    "NBIX": [
-      {
-        "headline": "Neurocrine Biosciences Sees INGREZZA Growth, Awaits Key 2027 Trial Results",
-        "url": "https://finnhub.io/api/news?id=2775934b0005c38b2388f490a1a8dbe2cb2944e1530f91119e563c4f7bdfcea7",
-        "condition": "รายได้กระจุกตัวที่ยาตัวเดียวสูงมาก — INGREZZA เป็น 81% ของยอดขาย ถ้ามีปัญหาด้านความปลอดภัยยา (safety signal) หรือคู่แข่งออกยาใหม่ที่ดีกว่า รายได้บริษัทจะกระทบทันที",
-        "detected_at": "2026-11-23T01:00:41.784048+00:00"
-      }
-    ],
     "HEI.A": [
       {
         "headline": "RTX vs. HEI: Which Defense Stock Has Greater Upside Potential?",
@@ -325,6 +323,12 @@
     ],
     "JNJ": [
       {
+        "headline": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
+        "url": "https://finnhub.io/api/news?id=973f555557678566b68212523032918356f91b3cf0b0d3e682233dfbaa293dfc",
+        "condition": "M&A พึ่งหนี้: net debt โต 2 เท่าใน 1 ปี ถ้าดีล (Intra-Cellular, Shockwave, Abiomed) ให้ ROIC ต่ำกว่าต้นทุนทุน จะกินกำไรหลายปี",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      },
+      {
         "headline": "Chevron Cut Its Debt by $8.4 Billion. These 4 Dividend Stocks Have Fortress Balance Sheets",
         "url": "https://finnhub.io/api/news?id=95e898eb4a621e52b579ddb77794f02cdf78e3aa6e8be2f5402a082b46a86efd",
         "condition": "Talc litigation เปิด tail risk ไม่จำกัด: มิ.ย. 2026 มี 68,000 คดีค้าง, ศาลปัด bankruptcy รอบ 3, JNJ ถอนข้อเสนอ settlement ~$7B และประกาศสู้คดี — แพ้ 2 คดีแรก + โดน verdict $1.5B (Maryland) — เป็นความเสี่ยงที่ประเมินมูลค่าไม่ได้",
@@ -347,12 +351,6 @@
         "url": "https://finnhub.io/api/news?id=c06764b2717fb3fb181665bc2b5e4e3d781a318fe9b90f8abf1e1b5dcf4af9a3",
         "condition": "DARZALEX = 15% ของรายได้ patent หมด US ปี 2029 — อยู่ในกรอบเวลาถือ 3 ปีพอดี เป็น revenue cliff ก้อนใหญ่ที่ biosimilar จะเข้ามากัด",
         "detected_at": "2026-11-24T23:25:52.578251+00:00"
-      },
-      {
-        "headline": "Johnson & Johnson (JNJ) Posts Phase 4 STAR Win In Psoriatic Arthritis",
-        "url": "https://finnhub.io/api/news?id=f1c75d7b2f03c6941aef849963df2e2f44597e9b396ad42fe48271087c466032",
-        "condition": "DARZALEX = 15% ของรายได้ patent หมด US ปี 2029 — อยู่ในกรอบเวลาถือ 3 ปีพอดี เป็น revenue cliff ก้อนใหญ่ที่ biosimilar จะเข้ามากัด",
-        "detected_at": "2026-11-23T01:00:41.784048+00:00"
       }
     ],
     "V": [
@@ -375,6 +373,42 @@
         "url": "https://finnhub.io/api/news?id=1f0196964135be3bb6029bd91ac988209e154f543fef0c89ebfab63e97f1d76d",
         "condition": "Succession risk — Buffett ส่งต่อ Abel; ความเชื่อมั่นใน capital allocation รุ่นใหม่ยังต้องพิสูจน์ (เป็นคำถามที่ใหญ่ที่สุด)",
         "detected_at": "2026-11-28T21:37:57.050771+00:00"
+      }
+    ],
+    "ANET": [
+      {
+        "headline": "Steve Eisman: A Slowdown Could Return Hyperscalers “to Positive Cash Flow by the End of 2027.” Good News for Meta",
+        "url": "https://finnhub.io/api/news?id=509f959aac28cebcd9c512a37e022d8d7c03d9b19d4dd21a26fae1a3d8cc9cc3",
+        "condition": "รายได้กระจุกตัวที่ hyperscaler 2-3 ราย — ถ้า Microsoft หรือ Meta ชะลอ capex ด้าน AI แม้แค่ปีเดียว รายได้ Arista จะกระทบทันทีเพราะไม่มีฐานลูกค้าที่กระจายพอ",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      }
+    ],
+    "KO": [
+      {
+        "headline": "Coca-Cola vs. Starbucks: Two Iconic Brands, but One Generates Nearly 6 Times More Profit. Which Stock Wins in 2027?",
+        "url": "https://finnhub.io/api/news?id=ffe4b56d8a486c1ac5e17d1e249fb7f927600fa12553822649957b0f579b7ce1",
+        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      },
+      {
+        "headline": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
+        "url": "https://finnhub.io/api/news?id=973f555557678566b68212523032918356f91b3cf0b0d3e682233dfbaa293dfc",
+        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      },
+      {
+        "headline": "3 Great Dividend Stocks To Own In November 2026",
+        "url": "https://finnhub.io/api/news?id=1bef66f1dce1213642b59a2fb04b0e3789fba1edf5fb32c7a5b1d147baabb38a",
+        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      }
+    ],
+    "STAG": [
+      {
+        "headline": "$175,000 in These 4 Dividend Stocks Could Pay You Every Month of the Year",
+        "url": "https://finnhub.io/api/news?id=68b5aa7c29cbc5731774f78bff442049bcef4bfed4f5cdc2d3840dc8e28d1cac",
+        "condition": "การเปลี่ยน dividend จากรายเดือนเป็นรายไตรมาส อาจลดเสน่ห์สำหรับนักลงทุน income บางกลุ่ม",
+        "detected_at": "2026-11-30T01:00:42.159227+00:00"
       }
     ]
   }
