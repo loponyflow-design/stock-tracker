@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-01T01:00:45.016985+00:00",
+  "last_updated": "2026-12-01T04:33:25.175627+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million",
+        "url": "https://finnhub.io/api/news?id=a73142f2decd1f6ec2b5736bf12ba8e54982c61e1263a06a36fa0174cb3f6156",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
+      {
+        "headline": "Want $1,500 In Passive Income? Invest $5,000 In Each of These 4 Dividend Stocks",
+        "url": "https://finnhub.io/api/news?id=b1a6e4626aab99c8ad45776ce739811a48291e8d0a4c58489bbe52252b7f52e5",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
       {
         "headline": "The Dividend Portfolio It Takes to Pay $85,000 a Year",
         "url": "https://finnhub.io/api/news?id=133cabdd5fa1f5d6ea1954138600194577d6084fbce4ee3714bc97096a1f15af",
@@ -19,18 +31,6 @@
         "url": "https://finnhub.io/api/news?id=b5a45d9506576db708638fc2741611a457a6c5aa091dbf4b24856521366f0f28",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-11-28T21:37:57.050771+00:00"
-      },
-      {
-        "headline": "2 Black Friday Blue-Chip Dividend Bargains Too Cheap To Ignore",
-        "url": "https://finnhub.io/api/news?id=59c4d23c455ad90fa3a52f8c724a33636a1c091b76a12a91cf58076f45308de3",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-11-28T21:37:57.050771+00:00"
-      },
-      {
-        "headline": "2 Overlooked 10%+ Dividends Are Turning Into Buys",
-        "url": "https://finnhub.io/api/news?id=b5a45d9506576db708638fc2741611a457a6c5aa091dbf4b24856521366f0f28",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-11-28T01:00:40.035798+00:00"
       }
     ],
     "PG": [

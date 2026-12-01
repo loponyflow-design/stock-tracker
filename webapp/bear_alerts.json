@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-01T01:00:45.016985+00:00",
+  "last_updated": "2026-12-01T04:33:25.175627+00:00",
   "alerts": {
     "AAPL": [
+      {
+        "headline": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
+        "url": "https://finnhub.io/api/news?id=87d3cca067fb451ef8bb14c0a4375d08bd2a1c2839d3a198607029e9919b7bf9",
+        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
       {
         "headline": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
         "url": "https://finnhub.io/api/news?id=87d3cca067fb451ef8bb14c0a4375d08bd2a1c2839d3a198607029e9919b7bf9",
@@ -25,15 +31,21 @@
         "url": "https://finnhub.io/api/news?id=c4079b41499c39a3562eff34451594219699874c9557af1a537f97c58861c560",
         "condition": "App Store revenue model ถูก challenge พร้อมกันหลายทาง — EU DMA (ปรับ €500M แล้ว ยังมี Article 6(4)), DOJ antitrust, Epic injunction (ห้ามเก็บ commission นอก app) — ถ้า take rate ลดจริง Services margin กระทบโดยตรง",
         "detected_at": "2026-11-26T22:53:30.053725+00:00"
-      },
-      {
-        "headline": "Apple (AAPL) Pushes Back As 24 7 Tokenized Shares Trading Opens",
-        "url": "https://finnhub.io/api/news?id=57423974c39a5788070df93a39570953d50651c621f2813f64d7461c476724f7",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-11-26T01:00:35.916437+00:00"
       }
     ],
     "TSLA": [
+      {
+        "headline": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
+        "url": "https://finnhub.io/api/news?id=e15661bef30469fc090f4bbc7d679dcab0634cae5f4052134cd8a3dcdb49f078",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
+      {
+        "headline": "Dow Jones Futures: Anthropic, Elon Musk-Led SpaceX, Tesla Rally; Nvidia's Jensen Huang Set To Testify",
+        "url": "https://finnhub.io/api/news?id=ed01a7cae27f7b331ec7d95f74e8794c84bc93bc02490888f357fb1f950c0aa2",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
       {
         "headline": "Musk Moves to Merge Tesla and SpaceX",
         "url": "https://finnhub.io/api/news?id=be14190fa741d6c6b57e20e65e03f2a284e97646724124b0931e39f052a09b5c",
@@ -51,18 +63,6 @@
         "url": "https://finnhub.io/api/news?id=2c75d0abfc6801c4fc839526dd5d703f09fdaf7a04628d5687b2fc59c314f1ac",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-11-30T01:00:42.159227+00:00"
-      },
-      {
-        "headline": "Tesla’s Annual Meeting Is This Week. What Investors Should Know.",
-        "url": "https://finnhub.io/api/news?id=7a0c7e8db02e6f92d471e58ff1af4b3532f101f48efb15ec48ab87c3de9db05e",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-11-30T01:00:42.159227+00:00"
-      },
-      {
-        "headline": "Tesla Stock Price Prediction: Is a 30% Rally Possible in 2027?",
-        "url": "https://finnhub.io/api/news?id=8b2b06982b8c1ff7348c6c3249248d05ce7da03fdcc74a8c246235c3cfe5f809",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-11-29T01:00:39.004084+00:00"
       }
     ],
     "KBANK": [
@@ -70,34 +70,46 @@
         "headline": "หุ้นเด่นวันนี้ DELTA, KBANK, KTB – SET 1,415 – 1,460 จุด คาด Sideways/Up - Thunhoon",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nNFQ2S0VIbE4xTHdxWGF0ejA4V2I5Q1BWSzNjRnZIbEpENFYxNTFBb0xjWFVwcU1rY2x5dGNKMXNmVUxtbWZQSUNiSGVJZzhMZXItd3hTOEVnWDA?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-01T01:00:45.016985+00:00"
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
       },
       {
         "headline": "CGSI มอง SET เปิดบวก รับหุ้น AI ฟื้น-Uptick หนุนแรงซื้อ ชู DELTA-KBANK - ข่าวหุ้นธุรกิจออนไลน์",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE53MDNfRE5tU0o3azBrV0NaS1Bfb2hKZS10Z1UwclZPZGJIa00wWjVrNWotWkRLVDZjeEZDZ0VFUzl3Yk8xeDVEN0V2aw?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-01T01:00:45.016985+00:00"
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
       },
       {
         "headline": "หุ้นไทยปิดบวก 1440. แรงซื้อ DELTA KBANK GULF 27.11.2569 - Facebook",
         "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQb1lsRTc3M2Fub3U4UXFRWGxFU3I3LV9BcWhTclRZVGs3ZkVPcHlMRk9tTVRvSkwwSEh1ZTBnRTg2dmt1cWMtcWRKSW5sa3dlX1QxQmZfLTVtZjk0aC1TeTdQYTViYlFqVGxCbVFETVZQN0lWSk1VbHAyR2dzY09Cdy1kLTg5WU1kYVBfeWw0ZTViRF8yVk1vNWZueWVRVmFzMGt5MDVLYk9qdkNMN1I0d0Zoeml6ZUNOWHdLeUZNcEQyTVMzRVhTS0cycjhpUWFqanFKRGJGd3NlQXUwd1FzLUN3Wk5KZU02Z0xtbFc1dFRCZnF5SHFOeFFrVEN2WW5yeldtQ2NsUmk2allZbnJHaGU0YjdvTHdNOHBtUE9HMWJyWC1MQlBsVDdzdV9UYXZCYnFac0RsVExsdklDQU1BWUdfZUZadmQ0TXlpczlQMWJCV0dXMW96TWZhMm9NN1lMenhIZHFGSllBLWhWU05LZWh6clVmMmszdkhvVkIycGg0N1N4V05xVW1EUQ?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-01T01:00:45.016985+00:00"
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
       },
       {
         "headline": "KBANK ส่องหุ้นร้อน 6 ส.ค. 69 - Share2Trade",
         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRG9EZVA5ZENtZXBneDA2Q29IcnJ3ZFBYdVVOQTFadTA5N1NXcmJsclAxcjFSSkZmTVpxZEVDV2xjd2x2VFJGdThCYnFZMzNBV3Z2MjVZSnRWOUNLNFdRNHZBd3VJTXMyRnlkVUFPYzdEcl8xZUtqVlVzdVI4dHNwcEZ2YXBGZzljZVFyMzFwMVNQOW1yWnpiZUJDbzJsc0c4NkktZnlmOUhNeE41elc0dDFHOGtabk1DZ21jLUwxazhTOWswdjNDYVFRSUtBcVh5VF90WXIyWGlaQms3ZXlySC1CT192cWMxbFVTeS1abUJINk9tQzhoUWFIQjVSN1ZsaWJWMEhPYXY?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-01T01:00:45.016985+00:00"
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
       },
       {
         "headline": "หุ้นไทยปิดลบ 8 จุด ต่างชาติขายหนัก 7.6 พันล้าน KBANK ร่วงเกือบ 4% - Thansettakij",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QLV9QZ20xN2Y2Vmg1UzJ0S25CTnBtQXpnMWpmWEowLXFTYmNYSWZvcUZjM0RtdlpRSjFiNmYyQldxLWF4cWg4QnNsbER5M1d4Q0txSjczenpBN2hQMC1VOTR5QTFWUQ?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-01T01:00:45.016985+00:00"
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
       }
     ],
     "LOW": [
+      {
+        "headline": "What Are Home Depot Stock Bulls Missing?",
+        "url": "https://finnhub.io/api/news?id=095ef80e305c028f63a959bc084cf8e6a82b0b98eb2af783b77166139c09d280",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
+      {
+        "headline": "Home Depot Just Gained 14% in a Month. What Will It Take to Hit $400?",
+        "url": "https://finnhub.io/api/news?id=dcc1e9d0fab74a638dcd58975face931a858644362ac8a85a14e9c806e9613cd",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
       {
         "headline": "What Are Home Depot Stock Bulls Missing?",
         "url": "https://finnhub.io/api/news?id=095ef80e305c028f63a959bc084cf8e6a82b0b98eb2af783b77166139c09d280",
@@ -115,18 +127,6 @@
         "url": "https://finnhub.io/api/news?id=9810e37255a67ab0e82a6656ed0a7820e6ed22b8ae71ac32671d654533b8a847",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
         "detected_at": "2026-11-26T22:53:30.053725+00:00"
-      },
-      {
-        "headline": "11 Big Funds Bought Home Depot Last Quarter, While 13 Sold. Who’s Right?",
-        "url": "https://finnhub.io/api/news?id=9810e37255a67ab0e82a6656ed0a7820e6ed22b8ae71ac32671d654533b8a847",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-11-26T01:00:35.916437+00:00"
-      },
-      {
-        "headline": "11 Big Funds Bought Home Depot Last Quarter, While 13 Sold. Who’s Right?",
-        "url": "https://finnhub.io/api/news?id=9810e37255a67ab0e82a6656ed0a7820e6ed22b8ae71ac32671d654533b8a847",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-11-25T22:59:50.424447+00:00"
       }
     ],
     "COST": [
@@ -153,12 +153,6 @@
         "url": "https://finnhub.io/api/news?id=2c536417f437007c644b6a73ea8d9fc3259147e56803f8f86ee099fde4bdcada",
         "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
         "detected_at": "2026-11-24T23:25:52.578251+00:00"
-      },
-      {
-        "headline": "Target Has “Out-Comped Walmart Three Quarters in a Row.” Walmart Still Trades at More Than 2x Its Multiple",
-        "url": "https://finnhub.io/api/news?id=31eb26d324c4df116f0533f16e8d247947c989161d429241346eac1ff0d7048a",
-        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
-        "detected_at": "2026-11-24T01:33:26.558171+00:00"
       }
     ],
     "TSM": [
@@ -199,15 +193,15 @@
         "url": "https://finnhub.io/api/news?id=973f555557678566b68212523032918356f91b3cf0b0d3e682233dfbaa293dfc",
         "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
         "detected_at": "2026-11-30T01:00:42.159227+00:00"
-      },
-      {
-        "headline": "PG vs. CL: value, quality, and pair-trade setup compared",
-        "url": "https://finnhub.io/api/news?id=d111be11babb3da8c09ecd07066c1e3765f44281b08421ca4805d7663151e892",
-        "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
-        "detected_at": "2026-11-24T01:33:26.558171+00:00"
       }
     ],
     "ABBV": [
+      {
+        "headline": "Merck Is Up 37% This Year, but AbbVie Could Be the Better Income Investment",
+        "url": "https://finnhub.io/api/news?id=fabde1499626dcdbc13835f900620cadf63032e23e3fcb3a97ad10b313a766cb",
+        "condition": "หนี้สูง + พึ่ง M&A เติม pipeline — ถ้าดีลแพง/ล้มเหลว กระทบ ROIC และ balance sheet",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
       {
         "headline": "Merck Is Up 37% This Year, but AbbVie Could Be the Better Income Investment",
         "url": "https://finnhub.io/api/news?id=fabde1499626dcdbc13835f900620cadf63032e23e3fcb3a97ad10b313a766cb",
@@ -231,12 +225,6 @@
         "url": "https://finnhub.io/api/news?id=ab8372ecfee687d7abf018b7dce66c686ad6cd08febf8c3946af69c275a4cd45",
         "condition": "หนี้สูง + พึ่ง M&A เติม pipeline — ถ้าดีลแพง/ล้มเหลว กระทบ ROIC และ balance sheet",
         "detected_at": "2026-11-25T01:00:41.605596+00:00"
-      },
-      {
-        "headline": "Best Dividend Stocks to Buy for Dependable Dividend Growth",
-        "url": "https://finnhub.io/api/news?id=ab8372ecfee687d7abf018b7dce66c686ad6cd08febf8c3946af69c275a4cd45",
-        "condition": "หนี้สูง + พึ่ง M&A เติม pipeline — ถ้าดีลแพง/ล้มเหลว กระทบ ROIC และ balance sheet",
-        "detected_at": "2026-11-24T23:25:52.578251+00:00"
       }
     ],
     "ZETA": [
@@ -372,6 +360,12 @@
         "headline": "Learn Why The Bull Case For Berkshire Hathaway (BRK.A) Could Change Following Operating Earnings Strength",
         "url": "https://finnhub.io/api/news?id=d4ec6ada00e78dc973cd3ba6667e16fb749833d0f0790ed0f44fd2a2da490681",
         "condition": "net earnings noisy จาก mark-to-market — ต้องเข้าใจว่าดู operating earnings; พอร์ตกระจุกที่ Apple",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
+      {
+        "headline": "Learn Why The Bull Case For Berkshire Hathaway (BRK.A) Could Change Following Operating Earnings Strength",
+        "url": "https://finnhub.io/api/news?id=d4ec6ada00e78dc973cd3ba6667e16fb749833d0f0790ed0f44fd2a2da490681",
+        "condition": "net earnings noisy จาก mark-to-market — ต้องเข้าใจว่าดู operating earnings; พอร์ตกระจุกที่ Apple",
         "detected_at": "2026-12-01T01:00:45.016985+00:00"
       },
       {
@@ -382,6 +376,12 @@
       }
     ],
     "ANET": [
+      {
+        "headline": "JPMorgan Sees Meta’s 2027 Capex Hitting $255 Billion, Up 78%. That’s a Big Problem for Its Free Cash Flow",
+        "url": "https://finnhub.io/api/news?id=90f6a2076192d6259e15a65d82c0d86d46598d85933626a0d990e6a8fcebd378",
+        "condition": "รายได้กระจุกตัวที่ hyperscaler 2-3 ราย — ถ้า Microsoft หรือ Meta ชะลอ capex ด้าน AI แม้แค่ปีเดียว รายได้ Arista จะกระทบทันทีเพราะไม่มีฐานลูกค้าที่กระจายพอ",
+        "detected_at": "2026-12-01T04:33:25.175627+00:00"
+      },
       {
         "headline": "JPMorgan Sees Meta’s 2027 Capex Hitting $255 Billion, Up 78%. That’s a Big Problem for Its Free Cash Flow",
         "url": "https://finnhub.io/api/news?id=90f6a2076192d6259e15a65d82c0d86d46598d85933626a0d990e6a8fcebd378",
