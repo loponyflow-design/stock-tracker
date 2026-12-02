@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T04:33:25.175627+00:00",
+  "last_updated": "2026-12-02T01:00:39.941527+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -105,6 +105,22 @@
         "url": "https://finnhub.io/api/news?id=44544da6d0c85fcd1178d326042845f83d499420a1810ae4028b8c05587d9a1b",
         "condition": "Switching cost สูงในระดับ infrastructure — เครือข่าย data center ที่ลูกค้าสร้างบน EOS ของ Arista ผูกกับ software stack และ workflow การจัดการเครือข่ายทั้งหมด เปลี่ยนซัพพลายเออร์ต้องออกแบบ/ทดสอบใหม่ทั้งระบบ",
         "detected_at": "2026-11-30T01:00:42.159227+00:00"
+      }
+    ],
+    "GE": [
+      {
+        "headline": "GE Gains From Solid Traction in Commercial Engines Unit: Will It Last?",
+        "url": "https://finnhub.io/api/news?id=30ff19010872b7d09cab65659baab460589faa0b1a2d96e4d680fd6517da85d0",
+        "condition": "Cornered resource ด้าน installed base: เครื่องยนต์ LEAP ที่ติดตั้งไปแล้วนับหมื่นเครื่องต้องใช้อะไหล่/บริการจาก GE เท่านั้นตลอดอายุการใช้งาน 10-25 ปี — สร้างรายได้ recurring ที่คาดการณ์ได้จาก backlog $190.6B",
+        "detected_at": "2026-12-02T01:00:39.941527+00:00"
+      }
+    ],
+    "PTT": [
+      {
+        "headline": "SET ปิดเช้าบวก 2 จุด รับแรงซื้อ PTT-PTTEP หนุนตลาด บ่ายแกว่งไซด์เวย์ - ข่าวหุ้นธุรกิจออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSmRlTlFkNjczbkxLZ2hNU1dVQmRDNDVUb0E1aVo2bUF0ZlhHcFRaMHJhQldjcmYxbWtXV2FKYzZhWXV1VU1nYjQwVUl4bGc?oc=5",
+        "condition": "PTTEP (upstream subsidiary) มี production CAGR ~6% คาดการณ์ปี 2025–2028 (Morgan Stanley Overweight target 156 บาท) — ถ้า PTTEP เดินหน้าได้ PTT ได้ประโยชน์ผ่าน dividend",
+        "detected_at": "2026-12-02T01:00:39.941527+00:00"
       }
     ]
   }
