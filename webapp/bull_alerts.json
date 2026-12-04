@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T16:23:45.428304+00:00",
+  "last_updated": "2026-12-04T01:00:58.188878+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -35,6 +35,12 @@
     ],
     "PG": [
       {
+        "headline": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It",
+        "url": "https://finnhub.io/api/news?id=8dfb736bb4dd521eb28e4bcbc31eae5ab3cb1aa9c23ad7ac94e1b44e6d28c504",
+        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
         "headline": "McDonald’s Joined the Dividend Kings in September, but These 4 Have Been Kings for Decades",
         "url": "https://finnhub.io/api/news?id=6084e6adc33adf99b31d2150fae5929a0435ca36fd39f17e810a4547d4d1c742",
         "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
@@ -51,21 +57,15 @@
         "url": "https://finnhub.io/api/news?id=6084e6adc33adf99b31d2150fae5929a0435ca36fd39f17e810a4547d4d1c742",
         "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
         "detected_at": "2026-11-27T22:35:18.443545+00:00"
-      },
-      {
-        "headline": "3 Dividend Kings Retirees Can Own for the Rest of Their Lives",
-        "url": "https://finnhub.io/api/news?id=15103eca25a63942c0e5ce168433d166cb05e729047c1a0ffbca73cd7703e25c",
-        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
-        "detected_at": "2026-11-27T01:00:36.489320+00:00"
-      },
-      {
-        "headline": "3 Dividend Kings Retirees Can Own for the Rest of Their Lives",
-        "url": "https://finnhub.io/api/news?id=15103eca25a63942c0e5ce168433d166cb05e729047c1a0ffbca73cd7703e25c",
-        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
-        "detected_at": "2026-11-26T22:53:30.053725+00:00"
       }
     ],
     "JNJ": [
+      {
+        "headline": "Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says",
+        "url": "https://finnhub.io/api/news?id=93630553fe6eb3d5abe46f02511086325a7f8911f0fc3ecb4aac914e2c7a9d23",
+        "condition": "Scale Economies + Counter-Positioning ใน pipeline: TREMFYA โต +68% operational และ oncology (DARZALEX, CARVYKTI, RYBREVANT) กำลังขึ้นมาชดเชย STELARA — ถ้าทำได้ต่อเนื่องคือพิสูจน์ว่า R&D engine ยังเดินได้จริง",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
       {
         "headline": "Could Biosimilar Delay Alter The Investment Case For Johnson & Johnson (JNJ)?",
         "url": "https://finnhub.io/api/news?id=a7a8661bc7f74baee8c82869287686e136890548fcb65ef2ec39b063aad20b93",
@@ -122,6 +122,12 @@
       }
     ],
     "RBRK": [
+      {
+        "headline": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
+        "url": "https://finnhub.io/api/news?id=478da2b11e28ba321f71d2547672cbc62fb5046b724e7302ed89360d6e2683f3",
+        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
       {
         "headline": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
         "url": "https://finnhub.io/api/news?id=478da2b11e28ba321f71d2547672cbc62fb5046b724e7302ed89360d6e2683f3",

@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-03T16:23:45.428304+00:00",
+  "last_updated": "2026-12-04T01:00:58.188878+00:00",
   "alerts": {
     "AAPL": [
+      {
+        "headline": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
+        "url": "https://finnhub.io/api/news?id=8cf4b08d35d1543430f7ae9577a90e28e06e9527e1e9a3157b6cec2a51f57efc",
+        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "The Best Dividend Stocks To Buy Now",
+        "url": "https://finnhub.io/api/news?id=1ecd24483c85c36f8ee9bc0d2fcdd9907941d664472ab6bae52af0002e8827da",
+        "condition": "App Store revenue model ถูก challenge พร้อมกันหลายทาง — EU DMA (ปรับ €500M แล้ว ยังมี Article 6(4)), DOJ antitrust, Epic injunction (ห้ามเก็บ commission นอก app) — ถ้า take rate ลดจริง Services margin กระทบโดยตรง",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
       {
         "headline": "Cybersecurity stocks pop on new encryption warnings",
         "url": "https://finnhub.io/api/news?id=f0ade44fc7f6cfa362444ce6ea2b7803d5493376f945c58754284d2023eac77c",
@@ -19,50 +31,38 @@
         "url": "https://finnhub.io/api/news?id=4a01bc58658b4c3a9389414174166a84f43b54793a9ecf3586f4d7c651425845",
         "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
         "detected_at": "2026-12-02T01:00:39.941527+00:00"
-      },
-      {
-        "headline": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
-        "url": "https://finnhub.io/api/news?id=87d3cca067fb451ef8bb14c0a4375d08bd2a1c2839d3a198607029e9919b7bf9",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-12-01T04:33:25.175627+00:00"
-      },
-      {
-        "headline": "Apple Inc. (AAPL) is Officially the #12 Stock Among Hedge Funds",
-        "url": "https://finnhub.io/api/news?id=87d3cca067fb451ef8bb14c0a4375d08bd2a1c2839d3a198607029e9919b7bf9",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-12-01T01:00:45.016985+00:00"
       }
     ],
     "TSLA": [
+      {
+        "headline": "No Rush On Tesla Cybercab Sales Until Remote Tools Are Ready To Get It Out Of Jams, Says Elon Musk",
+        "url": "https://finnhub.io/api/news?id=7bcd5f611a0f927f9e0c0e01482582b7b995ee6730bc91ff49566e7c543cedc6",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "Elon Musk’s Tesla chip cut sends major signal on Micron stock",
+        "url": "https://finnhub.io/api/news?id=026c4684ea442b0b9371e3d2cb50d30ac9a8741db82065519eb42fba3fb14845",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "Elon Musk: Personal ‘C-3PO or R2-D2’ Optimus robots are coming in a year",
+        "url": "https://finnhub.io/api/news?id=126db6e4518c28833c0ec481e88365d7910784501b2f2130edd53840527e3066",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "Tesla leaves shareholders in the dark on potential SpaceX merger",
+        "url": "https://finnhub.io/api/news?id=5455b544a37ad0e877208201bdbd8044bd18a904f81e461eba5e408bb1058c44",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
       {
         "headline": "Elon Musk Says Bitcoin Is ‘Safe For Now’",
         "url": "https://finnhub.io/api/news?id=a74248f934a94eb09c5c6a680d2630a79fbabbcfdc9599f1cfa48dc86d234965",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
-      },
-      {
-        "headline": "Kimbal Musk Sees Tesla-SpaceX Combine Among 'Few Winners' In AI, Backs Space Data Centers: 'If Anyone Can Do It, My Brother Can'",
-        "url": "https://finnhub.io/api/news?id=2973010666147efc763aaf7f17f232dc3948837c723ce5760e4d5a6f53b6634f",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-03T01:00:39.975955+00:00"
-      },
-      {
-        "headline": "Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock",
-        "url": "https://finnhub.io/api/news?id=65ec874711f6ff4bac0d7b292f55a8b33a2a3da70fd3b6cf6188718569d83eb1",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-02T12:20:50.636257+00:00"
-      },
-      {
-        "headline": "Musk Says FSD V15’s Leap Is “25 Times,” Not 25%. Tesla’s Robotaxi Rivals Should Pay Attention",
-        "url": "https://finnhub.io/api/news?id=2e477e312fec1783ea84bbf72a25023aa21aabbf3409cb96f8116dff9ac7232e",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-02T01:00:39.941527+00:00"
-      },
-      {
-        "headline": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
-        "url": "https://finnhub.io/api/news?id=e15661bef30469fc090f4bbc7d679dcab0634cae5f4052134cd8a3dcdb49f078",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-01T04:33:25.175627+00:00"
       }
     ],
     "KBANK": [
@@ -99,6 +99,24 @@
     ],
     "LOW": [
       {
+        "headline": "Is Lowe's Companies (LOW) Fully Valued On Fresh Guidance And Fund Interest?",
+        "url": "https://finnhub.io/api/news?id=385db59d27f5ae20a6dc1de665c81ed199d20328b58eae95b0a1730f184d54c7",
+        "condition": "Margin หดต่อเนื่อง 2 ปี — ต้องพิสูจน์ว่า Pro/M&A คืน ROIC ได้ ไม่ใช่แค่ซื้อ growth",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "What Could Go Wrong At Home Depot From Here?",
+        "url": "https://finnhub.io/api/news?id=189ac371a27cfd0f56a15706dd13c415638d0da977b676fcafc56fbb598accab",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "Is Lowe's Worth Buying as Sales Improve but Margin Pressure Builds?",
+        "url": "https://finnhub.io/api/news?id=dedc62b1524b7d24a24e3cc688793f24089cbf023190bec5c6259dc2473456ca",
+        "condition": "Margin หดต่อเนื่อง 2 ปี — ต้องพิสูจน์ว่า Pro/M&A คืน ROIC ได้ ไม่ใช่แค่ซื้อ growth",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
         "headline": "Can Lowe's Extend Its 19.1% Gain in 3 Months Despite Margin Pressure?",
         "url": "https://finnhub.io/api/news?id=85807825e21f2230d9bd5053e3402e1f119be87903f2f75b342bb20b884e2210",
         "condition": "Margin หดต่อเนื่อง 2 ปี — ต้องพิสูจน์ว่า Pro/M&A คืน ROIC ได้ ไม่ใช่แค่ซื้อ growth",
@@ -109,27 +127,21 @@
         "url": "https://finnhub.io/api/news?id=ee5304e5b0e02f8af1c2a2388496b6f661c32ff563ef0fcca4a35665ede684cc",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
-      },
-      {
-        "headline": "Can Home Depot's Supply-Chain Investments Improve Efficiency?",
-        "url": "https://finnhub.io/api/news?id=ee5304e5b0e02f8af1c2a2388496b6f661c32ff563ef0fcca4a35665ede684cc",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-03T01:00:39.975955+00:00"
-      },
-      {
-        "headline": "Could Rising Yields Hit Rocket Stock Hardest?",
-        "url": "https://finnhub.io/api/news?id=794ca28a9c49d8df425b965f67ba760479a5496b136b27fc280c1a0ec35ad0bb",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-02T12:20:50.636257+00:00"
-      },
-      {
-        "headline": "Could Rising Yields Hit Rocket Stock Hardest?",
-        "url": "https://finnhub.io/api/news?id=794ca28a9c49d8df425b965f67ba760479a5496b136b27fc280c1a0ec35ad0bb",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-02T01:00:39.941527+00:00"
       }
     ],
     "COST": [
+      {
+        "headline": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
+        "url": "https://finnhub.io/api/news?id=b5bf2c9fc321691821e7b3cbb40cf1f0434b6909e7ea046190d8d8d6553a68a2",
+        "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "Costco's November Sales Surge as Its Value Strategy Pays Off",
+        "url": "https://finnhub.io/api/news?id=e6a53642a47e2c60cf4f00681e04af1abd72c15a513993184df5338d9addb054",
+        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
       {
         "headline": "Costco Wholesale Corporation Reports November Sales Results",
         "url": "https://finnhub.io/api/news?id=eb9528259cf7769f8bd45707c36054068ac152f6795c55de89c68e98a7452851",
@@ -223,6 +235,12 @@
     ],
     "ZETA": [
       {
+        "headline": "3 US Software Stocks That Could Gain If Short Term Yields Stay Lower",
+        "url": "https://finnhub.io/api/news?id=8f23d7e81def783ee443939a43d939493f75efc846336a06afa4aafd32099c9a",
+        "condition": "ไม่ตรง investment voice เลย — ยังขาดทุน GAAP, stock comp สูง (dilution), valuation multiple สูง = volatile, อ่อนไหวต่อ rate/sentiment; ตรงข้ามกับ \"พื้นฐานมั่นคง รายได้สม่ำเสมอ\"",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
         "headline": "Zeta Global Holdings Affirms FY2026 GAAP EPS Guidance of $0.22-$0.24 vs $0.12 Est; Raises FY2026 Sales Guidance from $1.853B-$1.857B to $1.863B-$1.867B vs $1.820B Est",
         "url": "https://finnhub.io/api/news?id=e1af5e39620f037f9e3820eed8b25d5bcce20974082036a0c9c258ced3762077",
         "condition": "ไม่ตรง investment voice เลย — ยังขาดทุน GAAP, stock comp สูง (dilution), valuation multiple สูง = volatile, อ่อนไหวต่อ rate/sentiment; ตรงข้ามกับ \"พื้นฐานมั่นคง รายได้สม่ำเสมอ\"",
@@ -309,6 +327,12 @@
     ],
     "V": [
       {
+        "headline": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
+        "url": "https://finnhub.io/api/news?id=2f8343f5ee7d492857cfcfb1e7b05f87114521293ed209636285ec47830498a2",
+        "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
         "headline": "Mastercard Soars 39.5% in 6 Months, Outruns Visa & AmEx: Buy or Wait?",
         "url": "https://finnhub.io/api/news?id=2dbf04b06753431b45f39f86bad6bd66d6533309e398b8f8ce2da89e732e27b2",
         "condition": "Valuation premium สูงเรื้อรัง — คุณภาพถูก price in แล้ว; ถ้าซื้อแพงเกิน upside จำกัด แม้ธุรกิจดี",
@@ -329,12 +353,6 @@
       {
         "headline": "AI Fraud Surge Altering The Investment Case For Visa (V)?",
         "url": "https://finnhub.io/api/news?id=6f0c43b0d34feff33efb744d73cfc4bdeb2a14e1a427f407dc3a86721210338d",
-        "condition": "Real-time/A2P payments (FedNow, Pix, UPI) อาจ bypass card network ในบางตลาด/use case ระยะยาว",
-        "detected_at": "2026-12-02T01:00:39.941527+00:00"
-      },
-      {
-        "headline": "The key AI worry that Visa’s BioCatch deal aims to solve",
-        "url": "https://finnhub.io/api/news?id=30e7c9f950d218bff58e71b6b2df6d89c088cfe796a48ca8b53e7ab6e4d26b53",
         "condition": "Real-time/A2P payments (FedNow, Pix, UPI) อาจ bypass card network ในบางตลาด/use case ระยะยาว",
         "detected_at": "2026-12-02T01:00:39.941527+00:00"
       }
@@ -411,6 +429,12 @@
       {
         "headline": "Does Lennar (LEN) Asset Light Shift Change Its Risk And Return Profile?",
         "url": "https://finnhub.io/api/news?id=d36f6a2f604ec5de2cc0ffae8ee6d9c84915fd581414f1d7ef73320bdeacf1d5",
+        "condition": "ผูก housing cycle + ดอกเบี้ย (macro-coupled) — ขัดเงื่อนไข \"เลี่ยง macro\"; ถ้า rate ค้างสูง margin ฟื้นช้า",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "Does Lennar (LEN) Asset Light Shift Change Its Risk And Return Profile?",
+        "url": "https://finnhub.io/api/news?id=d36f6a2f604ec5de2cc0ffae8ee6d9c84915fd581414f1d7ef73320bdeacf1d5",
         "condition": "Millrose เป็นโมเดลใหม่ที่ยังต้องพิสูจน์",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
       },
@@ -432,6 +456,12 @@
         "headline": "Can NUE's Capacity Expansion Power the Next Growth Wave?",
         "url": "https://finnhub.io/api/news?id=cf1f756309dcadae9c819e55994119542d9e2521195cd2470e7db4a331531111",
         "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
+      },
+      {
+        "headline": "Can NUE's Capacity Expansion Power the Next Growth Wave?",
+        "url": "https://finnhub.io/api/news?id=cf1f756309dcadae9c819e55994119542d9e2521195cd2470e7db4a331531111",
+        "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
       }
     ],
@@ -441,6 +471,14 @@
         "url": "https://finnhub.io/api/news?id=f18c4683d4901b3319feeca14c939632be0d56622c38608c42c88e8655dcba65",
         "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
+      }
+    ],
+    "ARM": [
+      {
+        "headline": "ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?",
+        "url": "https://finnhub.io/api/news?id=7d0d99e40b3444a9a8add949d9c4c307031312c266e3804efad8ea5977627309",
+        "condition": "RISC-V (open-source ฟรี ไม่มี royalty) — ภัยคุกคามเชิงโครงสร้างต่อโมเดล licensing โดยตรง เริ่มจาก IoT/embedded",
+        "detected_at": "2026-12-04T01:00:58.188878+00:00"
       }
     ]
   }
