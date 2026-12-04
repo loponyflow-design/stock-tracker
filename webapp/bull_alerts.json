@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-04T01:00:58.188878+00:00",
+  "last_updated": "2026-12-04T21:54:05.453977+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Warren Buffett Backed Kraft Heinz and Kroger. Here’s How Much You’d Need to Earn $20,000 a Year",
+        "url": "https://finnhub.io/api/news?id=9446ef21f47f7d3fce5518749ccf90276644a4ae19d8f981fc6c67a0e3cf131e",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-04T21:54:05.453977+00:00"
+      },
+      {
+        "headline": "At a 6.5% Yield, Every $1,000 a Month in Income Takes About $185,000 Invested. Here’s the Portfolio Behind That Number",
+        "url": "https://finnhub.io/api/news?id=753b2b3884191631e36c490f75d908c2b5ce961eb3d7f8698a8fc6fb75df28ba",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-04T21:54:05.453977+00:00"
+      },
       {
         "headline": "4 Dirt-Cheap Passive Income Dividend Stocks Yielding up to 10% That Could Explode Higher",
         "url": "https://finnhub.io/api/news?id=8fae5a770dd12c103efbce659234d0dc2f31a9f961a187a380ce403b0656f169",
@@ -19,21 +31,15 @@
         "url": "https://finnhub.io/api/news?id=33a62c713b2913dfc0bf9bf5eb9efb0180e8e6d27ecefeb31a56c0e0d15864fa",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
-      },
-      {
-        "headline": "A $3,000 Monthly Dividend Paycheck Could Take $600,000 or $1.2 Million",
-        "url": "https://finnhub.io/api/news?id=a73142f2decd1f6ec2b5736bf12ba8e54982c61e1263a06a36fa0174cb3f6156",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-01T04:33:25.175627+00:00"
-      },
-      {
-        "headline": "Want $1,500 In Passive Income? Invest $5,000 In Each of These 4 Dividend Stocks",
-        "url": "https://finnhub.io/api/news?id=b1a6e4626aab99c8ad45776ce739811a48291e8d0a4c58489bbe52252b7f52e5",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-01T04:33:25.175627+00:00"
       }
     ],
     "PG": [
+      {
+        "headline": "These 5 Dividend Kings Have Raised Their Payouts for a Combined 302 Years",
+        "url": "https://finnhub.io/api/news?id=3c2672640b341e1ee5e5b60a27ece5968a60bce4e157d38516a5a29b9a3c1903",
+        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
+        "detected_at": "2026-12-04T21:54:05.453977+00:00"
+      },
       {
         "headline": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It",
         "url": "https://finnhub.io/api/news?id=8dfb736bb4dd521eb28e4bcbc31eae5ab3cb1aa9c23ad7ac94e1b44e6d28c504",
@@ -100,6 +106,12 @@
         "headline": "SET ปิดเช้าบวก 2 จุด รับแรงซื้อ PTT-PTTEP หนุนตลาด บ่ายแกว่งไซด์เวย์ - ข่าวหุ้นธุรกิจออนไลน์",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSmRlTlFkNjczbkxLZ2hNU1dVQmRDNDVUb0E1aVo2bUF0ZlhHcFRaMHJhQldjcmYxbWtXV2FKYzZhWXV1VU1nYjQwVUl4bGc?oc=5",
         "condition": "PTTEP (upstream subsidiary) มี production CAGR ~6% คาดการณ์ปี 2025–2028 (Morgan Stanley Overweight target 156 บาท) — ถ้า PTTEP เดินหน้าได้ PTT ได้ประโยชน์ผ่าน dividend",
+        "detected_at": "2026-12-04T21:54:05.453977+00:00"
+      },
+      {
+        "headline": "SET ปิดเช้าบวก 2 จุด รับแรงซื้อ PTT-PTTEP หนุนตลาด บ่ายแกว่งไซด์เวย์ - ข่าวหุ้นธุรกิจออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSmRlTlFkNjczbkxLZ2hNU1dVQmRDNDVUb0E1aVo2bUF0ZlhHcFRaMHJhQldjcmYxbWtXV2FKYzZhWXV1VU1nYjQwVUl4bGc?oc=5",
+        "condition": "PTTEP (upstream subsidiary) มี production CAGR ~6% คาดการณ์ปี 2025–2028 (Morgan Stanley Overweight target 156 บาท) — ถ้า PTTEP เดินหน้าได้ PTT ได้ประโยชน์ผ่าน dividend",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
       },
       {
@@ -133,6 +145,14 @@
         "url": "https://finnhub.io/api/news?id=478da2b11e28ba321f71d2547672cbc62fb5046b724e7302ed89360d6e2683f3",
         "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
+      }
+    ],
+    "V": [
+      {
+        "headline": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services",
+        "url": "https://finnhub.io/api/news?id=2eedf5a76fa9a17a16b28eb6c9571b76369213d481091193928df734fb4bd4ab",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-04T21:54:05.453977+00:00"
       }
     ]
   }
