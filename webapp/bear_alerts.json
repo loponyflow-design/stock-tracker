@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-05T21:49:07.461586+00:00",
+  "last_updated": "2026-12-06T01:00:47.988336+00:00",
   "alerts": {
     "AAPL": [
+      {
+        "headline": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
+        "url": "https://finnhub.io/api/news?id=a968d99b0edd3df8ace2e1d08980e9764ba9f9f2a46b573d834d40b2ca3d7491",
+        "condition": "App Store revenue model ถูก challenge พร้อมกันหลายทาง — EU DMA (ปรับ €500M แล้ว ยังมี Article 6(4)), DOJ antitrust, Epic injunction (ห้ามเก็บ commission นอก app) — ถ้า take rate ลดจริง Services margin กระทบโดยตรง",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
       {
         "headline": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
         "url": "https://finnhub.io/api/news?id=a968d99b0edd3df8ace2e1d08980e9764ba9f9f2a46b573d834d40b2ca3d7491",
@@ -25,15 +31,27 @@
         "url": "https://finnhub.io/api/news?id=f0ade44fc7f6cfa362444ce6ea2b7803d5493376f945c58754284d2023eac77c",
         "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
-      },
-      {
-        "headline": "Apple Wins Appeal Against $502 Million Patent Fee in Optis Dispute",
-        "url": "https://finnhub.io/api/news?id=e66e0373e9084a478111b549625825630d6848e0a229017e8e40ae9af7b58b76",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-12-02T12:20:50.636257+00:00"
       }
     ],
     "TSLA": [
+      {
+        "headline": "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
+        "url": "https://finnhub.io/api/news?id=5aa0e234adc7eddb9490ae59dcdbe023729710b1a8a88026c393bbf4fbf73ae4",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
+      {
+        "headline": "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
+        "url": "https://finnhub.io/api/news?id=fef64468d1ace469ce84526dfc2533806fa0c3d01b178409a2390dc655eca735",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
+      {
+        "headline": "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
+        "url": "https://finnhub.io/api/news?id=ccbcf1050307d82196184b7c6e49f22232512d4d0303568abf0551131ae71c52",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
       {
         "headline": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
         "url": "https://finnhub.io/api/news?id=297e51b5b4706cec2cd386ffe93c18397bf49b737a5958be053e8da18a9a0ee9",
@@ -45,24 +63,6 @@
         "url": "https://finnhub.io/api/news?id=2eff15552848b77a330bf28de5511a33620c6818ddafd508c47f3e415b0856bf",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "Elon Musk says AI and robot companies will be ‘bigger than the US economy’ — and Tesla shares 'will be worth a lot’",
-        "url": "https://finnhub.io/api/news?id=5baae2cf8bec54732ced1caa264f98abb18ee0b2679dea65b5a34730afaddcfb",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "Tesla Stock (TSLA) Could Command Over $500 in a SpaceX (SPCX) Merger",
-        "url": "https://finnhub.io/api/news?id=ee1aa1fe7742ad19d9a0134cd17049c84acf1f686bce3723ed097a4ededd4439",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "Elon Musk hails Bitcoin, says its long-term future is good",
-        "url": "https://finnhub.io/api/news?id=dc91c2904cad8be94c5ec11ea86b0ee7feaee6710bdf65a540e2b2b16e901941",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-04T21:54:05.453977+00:00"
       }
     ],
     "KBANK": [
@@ -163,6 +163,18 @@
     ],
     "TSM": [
       {
+        "headline": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
+        "url": "https://finnhub.io/api/news?id=182b4f74b370ad07add46399b406fb6e3fceb27287a27d3c6bda45964e817430",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
+      {
+        "headline": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
+        "url": "https://finnhub.io/api/news?id=fd41272949d630563c6dcb73f369d62539d0199a35912547af102efa71419e5c",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
+      {
         "headline": "Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
         "url": "https://finnhub.io/api/news?id=fe5f6bbfcff5aeb94c0bb065ba674c4a18ca8de203032f1f7750e32e354b9a4b",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
@@ -179,18 +191,6 @@
         "url": "https://finnhub.io/api/news?id=b827280c035f05446c5f53253bd94760c0c174d3320a3a833b4beaf70f5dc9b9",
         "condition": "Customer concentration สูง (top 10 = 78%, Apple 19% + Nvidia 17%) + พึ่ง AI capex cycle — ถ้า hyperscaler ลด capex กระทบหนัก",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "3 EV Stocks With P E Ratios Under 22",
-        "url": "https://finnhub.io/api/news?id=3bcf4138d192f41dbec317f99282d9f432416ae903c7d0588a1b68ebcc6ee1ce",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "ASML Holding (ENXTAM:ASML) Machine Delay Slows A Major Customer’s AI Chip Ramp",
-        "url": "https://finnhub.io/api/news?id=a213c38d12b81639f64f36dd8baefe84eae7e1ca16ab9a4769c3b19f36c19a1d",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
       }
     ],
     "PG": [
@@ -202,6 +202,18 @@
       }
     ],
     "ABBV": [
+      {
+        "headline": "AbbVie Is Up 143% in Five Years. Can It Keep Delivering for Income Investors?",
+        "url": "https://finnhub.io/api/news?id=7c57522bc409280d73cf7d2e328f4adc64e23f7b61e7a3315108c9972aa00232",
+        "condition": "GAAP earnings ต่ำมาก — ต้องเชื่อใน adjusted metrics ซึ่งตัด amortization ดีลออก",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
+      {
+        "headline": "AbbVie vs. Johnson & Johnson: Which Healthcare Stock Is a Better Buy for 2027?",
+        "url": "https://finnhub.io/api/news?id=86312ee57bd219290bb39203098bac38caf68b000cd40ae6658319beb1b500f6",
+        "condition": "Patent cliff รุ่นถัดไป: Skyrizi/Rinvoq จะหมด exclusivity กลางทศวรรษ 2030s — concentration เดิมๆ กลับมา (เหมือน Humira) ต้องมี pipeline มาแทนอีกรอบ",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
       {
         "headline": "AbbVie Is Up 143% in Five Years. Can It Keep Delivering for Income Investors?",
         "url": "https://finnhub.io/api/news?id=7c57522bc409280d73cf7d2e328f4adc64e23f7b61e7a3315108c9972aa00232",
@@ -219,18 +231,6 @@
         "url": "https://finnhub.io/api/news?id=e62a6ad2c4c38228e18da0afcc8ed07df695c53057d47664c7a8102abc41d659",
         "condition": "Patent cliff รุ่นถัดไป: Skyrizi/Rinvoq จะหมด exclusivity กลางทศวรรษ 2030s — concentration เดิมๆ กลับมา (เหมือน Humira) ต้องมี pipeline มาแทนอีกรอบ",
         "detected_at": "2026-12-02T12:20:50.636257+00:00"
-      },
-      {
-        "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Dividends for 50+ Years",
-        "url": "https://finnhub.io/api/news?id=e62a6ad2c4c38228e18da0afcc8ed07df695c53057d47664c7a8102abc41d659",
-        "condition": "Patent cliff รุ่นถัดไป: Skyrizi/Rinvoq จะหมด exclusivity กลางทศวรรษ 2030s — concentration เดิมๆ กลับมา (เหมือน Humira) ต้องมี pipeline มาแทนอีกรอบ",
-        "detected_at": "2026-12-02T01:00:39.941527+00:00"
-      },
-      {
-        "headline": "Merck Is Up 37% This Year, but AbbVie Could Be the Better Income Investment",
-        "url": "https://finnhub.io/api/news?id=fabde1499626dcdbc13835f900620cadf63032e23e3fcb3a97ad10b313a766cb",
-        "condition": "หนี้สูง + พึ่ง M&A เติม pipeline — ถ้าดีลแพง/ล้มเหลว กระทบ ROIC และ balance sheet",
-        "detected_at": "2026-12-01T04:33:25.175627+00:00"
       }
     ],
     "ZETA": [
@@ -267,6 +267,18 @@
     ],
     "HEI.A": [
       {
+        "headline": "HEICO (HEI) Commands A Premium, Is It Fully Priced?",
+        "url": "https://finnhub.io/api/news?id=9c825b08e1631791c54dee7cf581ddeb0c646e92c62691130e6ba8c75db0a6c4",
+        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
+      {
+        "headline": "HEICO (HEI) Stock Looks In Line With Fair Value After Notes Offering",
+        "url": "https://finnhub.io/api/news?id=5e191e758e5a3a1221df587b69c09fcd962e2ea0b31b8c4a383780789a1d3995",
+        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
+      {
         "headline": "HEICO (HEI) Stock Looks In Line With Fair Value After Notes Offering",
         "url": "https://finnhub.io/api/news?id=5e191e758e5a3a1221df587b69c09fcd962e2ea0b31b8c4a383780789a1d3995",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
@@ -283,18 +295,6 @@
         "url": "https://finnhub.io/api/news?id=8875a015f79af4e77a74ebf0d016bbf953d61627b7d7b7b0cb813dd8a5dda1a2",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
         "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "Cathie Wood and 4 Other Big Funds Sold HEICO Last Quarter, While 7 Bought. Who’s Right?",
-        "url": "https://finnhub.io/api/news?id=8875a015f79af4e77a74ebf0d016bbf953d61627b7d7b7b0cb813dd8a5dda1a2",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-04T21:54:05.453977+00:00"
-      },
-      {
-        "headline": "Dow Jumps 300 Points, Nasdaq Pares Losses: Exelixis, Heico, Thermo Fisher In Focus",
-        "url": "https://finnhub.io/api/news?id=2e948dab8714ff25d0fb7b983cc7ee0e7017f253644fd32a2590a36a554591a5",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-03T16:23:45.428304+00:00"
       }
     ],
     "JNJ": [
@@ -534,7 +534,21 @@
         "headline": "GE Vernova Stock And 2 Power Infrastructure Picks For Faster US Grid Buildout",
         "url": "https://finnhub.io/api/news?id=7c9eeb30c32ef8e718bd91846244a25bffdbb1be66d3170549daff9c143f24d5",
         "condition": "ผูกกับวงจรการผลิตเครื่องบินพาณิชย์โดยตรง — ถ้า Boeing/Airbus ลด build rate (จากปัญหาการผลิต ดีมานด์เที่ยวบินตก หรือเศรษฐกิจถดถอยทำให้สายการบินเลื่อนรับเครื่องบินใหม่) รายได้เครื่องยนต์ใหม่จะกระทบทันที — นี่คือความเสี่ยงที่ตรงข้ามกับ criteria \"ไม่พังทันทีถ้าเศรษฐกิจแย่\" ของคุณ",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      },
+      {
+        "headline": "GE Vernova Stock And 2 Power Infrastructure Picks For Faster US Grid Buildout",
+        "url": "https://finnhub.io/api/news?id=7c9eeb30c32ef8e718bd91846244a25bffdbb1be66d3170549daff9c143f24d5",
+        "condition": "ผูกกับวงจรการผลิตเครื่องบินพาณิชย์โดยตรง — ถ้า Boeing/Airbus ลด build rate (จากปัญหาการผลิต ดีมานด์เที่ยวบินตก หรือเศรษฐกิจถดถอยทำให้สายการบินเลื่อนรับเครื่องบินใหม่) รายได้เครื่องยนต์ใหม่จะกระทบทันที — นี่คือความเสี่ยงที่ตรงข้ามกับ criteria \"ไม่พังทันทีถ้าเศรษฐกิจแย่\" ของคุณ",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
+      }
+    ],
+    "UNH": [
+      {
+        "headline": "How Raised Profit Guidance Will Impact UnitedHealth Stock",
+        "url": "https://finnhub.io/api/news?id=b6b3273f042f43ff2760077e21094161b8f4460760537131353bae86d4913310",
+        "condition": "Medical cost trend ควบคุมยาก — FY2025 พิสูจน์ว่าต้นทุนพุ่งเกินคาดได้เร็ว กดกำไรทันที (operating −41%); earnings predictability ต่ำกว่าที่เคยเชื่อ",
+        "detected_at": "2026-12-06T01:00:47.988336+00:00"
       }
     ]
   }
