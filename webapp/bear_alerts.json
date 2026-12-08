@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T01:00:38.538529+00:00",
+  "last_updated": "2026-12-08T01:00:52.515568+00:00",
   "alerts": {
     "AAPL": [
       {
@@ -99,6 +99,12 @@
     ],
     "LOW": [
       {
+        "headline": "Trump Says the Housing Market Is “Dead” Because of the Fed. That’s a Big Problem for Home Depot",
+        "url": "https://finnhub.io/api/news?id=0b181dc782f26da47b25786d831f95e2c0ba592482365792f29d084ff63527f0",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-08T01:00:52.515568+00:00"
+      },
+      {
         "headline": "18% Upside for Home Depot? TD Cowen Thinks So, and Here’s How",
         "url": "https://finnhub.io/api/news?id=b00e392406cbdcfb2c44470361d9aa07fb7660e6b202549ca6612550bb15c270",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
@@ -120,12 +126,6 @@
         "headline": "Lowe’s and Sherwin-Williams Have a Century of Combined Dividend Growth. Home Depot Is Still Catching Up",
         "url": "https://finnhub.io/api/news?id=07f6919c35a1b87c24f3fa67a487ab32e136c000ce5bad7d61b5db28d99b8e70",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "Should Earnings Beat Require Action From Lowe's (LOW) Investors?",
-        "url": "https://finnhub.io/api/news?id=0d7dcb5644807d74605e7274eb8c0ef9aee16680094273cf98113d7cd136dc11",
-        "condition": "Margin หดต่อเนื่อง 2 ปี — ต้องพิสูจน์ว่า Pro/M&A คืน ROIC ได้ ไม่ใช่แค่ซื้อ growth",
         "detected_at": "2026-12-05T01:00:38.594287+00:00"
       }
     ],
@@ -195,16 +195,16 @@
     ],
     "PG": [
       {
+        "headline": "The 2 Best Dividend Stocks to Buy Now and Hold Forever",
+        "url": "https://finnhub.io/api/news?id=2040762b757c85c6560d39e36c8539ec995290231b80feb76ff452dfc21a5058",
+        "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
+        "detected_at": "2026-12-08T01:00:52.515568+00:00"
+      },
+      {
         "headline": "Dividend Yield vs. Dividend Growth: Which Matters More in Retirement?",
         "url": "https://finnhub.io/api/news?id=fd37682863c515087f4e25e5b7c90ab0e662798cd716102973d130989b62062a",
         "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
         "detected_at": "2026-12-07T01:00:38.538529+00:00"
-      },
-      {
-        "headline": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
-        "url": "https://finnhub.io/api/news?id=973f555557678566b68212523032918356f91b3cf0b0d3e682233dfbaa293dfc",
-        "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
-        "detected_at": "2026-11-30T01:00:42.159227+00:00"
       }
     ],
     "ABBV": [
@@ -315,12 +315,6 @@
         "url": "https://finnhub.io/api/news?id=05b601c3119c2b44c5bd60aa1a3b288e39b8a4dd849e1448b4ddd7f25a84895d",
         "condition": "M&A พึ่งหนี้: net debt โต 2 เท่าใน 1 ปี ถ้าดีล (Intra-Cellular, Shockwave, Abiomed) ให้ ROIC ต่ำกว่าต้นทุนทุน จะกินกำไรหลายปี",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
-      },
-      {
-        "headline": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
-        "url": "https://finnhub.io/api/news?id=973f555557678566b68212523032918356f91b3cf0b0d3e682233dfbaa293dfc",
-        "condition": "M&A พึ่งหนี้: net debt โต 2 เท่าใน 1 ปี ถ้าดีล (Intra-Cellular, Shockwave, Abiomed) ให้ ROIC ต่ำกว่าต้นทุนทุน จะกินกำไรหลายปี",
-        "detected_at": "2026-11-30T01:00:42.159227+00:00"
       }
     ],
     "V": [
@@ -361,12 +355,6 @@
         "url": "https://finnhub.io/api/news?id=d4ec6ada00e78dc973cd3ba6667e16fb749833d0f0790ed0f44fd2a2da490681",
         "condition": "net earnings noisy จาก mark-to-market — ต้องเข้าใจว่าดู operating earnings; พอร์ตกระจุกที่ Apple",
         "detected_at": "2026-12-01T04:33:25.175627+00:00"
-      },
-      {
-        "headline": "Learn Why The Bull Case For Berkshire Hathaway (BRK.A) Could Change Following Operating Earnings Strength",
-        "url": "https://finnhub.io/api/news?id=d4ec6ada00e78dc973cd3ba6667e16fb749833d0f0790ed0f44fd2a2da490681",
-        "condition": "net earnings noisy จาก mark-to-market — ต้องเข้าใจว่าดู operating earnings; พอร์ตกระจุกที่ Apple",
-        "detected_at": "2026-12-01T01:00:45.016985+00:00"
       }
     ],
     "ANET": [
@@ -375,46 +363,6 @@
         "url": "https://finnhub.io/api/news?id=90f6a2076192d6259e15a65d82c0d86d46598d85933626a0d990e6a8fcebd378",
         "condition": "รายได้กระจุกตัวที่ hyperscaler 2-3 ราย — ถ้า Microsoft หรือ Meta ชะลอ capex ด้าน AI แม้แค่ปีเดียว รายได้ Arista จะกระทบทันทีเพราะไม่มีฐานลูกค้าที่กระจายพอ",
         "detected_at": "2026-12-01T04:33:25.175627+00:00"
-      },
-      {
-        "headline": "JPMorgan Sees Meta’s 2027 Capex Hitting $255 Billion, Up 78%. That’s a Big Problem for Its Free Cash Flow",
-        "url": "https://finnhub.io/api/news?id=90f6a2076192d6259e15a65d82c0d86d46598d85933626a0d990e6a8fcebd378",
-        "condition": "รายได้กระจุกตัวที่ hyperscaler 2-3 ราย — ถ้า Microsoft หรือ Meta ชะลอ capex ด้าน AI แม้แค่ปีเดียว รายได้ Arista จะกระทบทันทีเพราะไม่มีฐานลูกค้าที่กระจายพอ",
-        "detected_at": "2026-12-01T01:00:45.016985+00:00"
-      },
-      {
-        "headline": "Steve Eisman: A Slowdown Could Return Hyperscalers “to Positive Cash Flow by the End of 2027.” Good News for Meta",
-        "url": "https://finnhub.io/api/news?id=509f959aac28cebcd9c512a37e022d8d7c03d9b19d4dd21a26fae1a3d8cc9cc3",
-        "condition": "รายได้กระจุกตัวที่ hyperscaler 2-3 ราย — ถ้า Microsoft หรือ Meta ชะลอ capex ด้าน AI แม้แค่ปีเดียว รายได้ Arista จะกระทบทันทีเพราะไม่มีฐานลูกค้าที่กระจายพอ",
-        "detected_at": "2026-11-30T01:00:42.159227+00:00"
-      }
-    ],
-    "KO": [
-      {
-        "headline": "Coca-Cola vs. Starbucks: Two Iconic Brands, but One Generates Nearly 6 Times More Profit. Which Stock Wins in 2027?",
-        "url": "https://finnhub.io/api/news?id=ffe4b56d8a486c1ac5e17d1e249fb7f927600fa12553822649957b0f579b7ce1",
-        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
-        "detected_at": "2026-11-30T01:00:42.159227+00:00"
-      },
-      {
-        "headline": "How Much a $500,000 Dividend Growth Portfolio Pays Now, and What It Could Pay in 10 Years",
-        "url": "https://finnhub.io/api/news?id=973f555557678566b68212523032918356f91b3cf0b0d3e682233dfbaa293dfc",
-        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
-        "detected_at": "2026-11-30T01:00:42.159227+00:00"
-      },
-      {
-        "headline": "3 Great Dividend Stocks To Own In November 2026",
-        "url": "https://finnhub.io/api/news?id=1bef66f1dce1213642b59a2fb04b0e3789fba1edf5fb32c7a5b1d147baabb38a",
-        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
-        "detected_at": "2026-11-30T01:00:42.159227+00:00"
-      }
-    ],
-    "STAG": [
-      {
-        "headline": "$175,000 in These 4 Dividend Stocks Could Pay You Every Month of the Year",
-        "url": "https://finnhub.io/api/news?id=68b5aa7c29cbc5731774f78bff442049bcef4bfed4f5cdc2d3840dc8e28d1cac",
-        "condition": "การเปลี่ยน dividend จากรายเดือนเป็นรายไตรมาส อาจลดเสน่ห์สำหรับนักลงทุน income บางกลุ่ม",
-        "detected_at": "2026-11-30T01:00:42.159227+00:00"
       }
     ],
     "LEN": [
@@ -451,6 +399,12 @@
     ],
     "NUE": [
       {
+        "headline": "Broadcom Among 17 Dividend Growth Companies To Announce Annual Dividend Increases In Second Part Of December",
+        "url": "https://finnhub.io/api/news?id=890a67a2af0f205f2f359e4392a0cae23acfea5cf642d36ae6008bb7e509bac6",
+        "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
+        "detected_at": "2026-12-08T01:00:52.515568+00:00"
+      },
+      {
         "headline": "What Nucor (NUE)'s Earnings Preview Means For Shareholders",
         "url": "https://finnhub.io/api/news?id=1a997dbcb42d20e97a75eef80f135d3ef83a8fe4c8796cbe6cbb7bd460911c0a",
         "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
@@ -473,15 +427,15 @@
         "url": "https://finnhub.io/api/news?id=cf1f756309dcadae9c819e55994119542d9e2521195cd2470e7db4a331531111",
         "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
         "detected_at": "2026-12-04T01:00:58.188878+00:00"
-      },
-      {
-        "headline": "Can NUE's Capacity Expansion Power the Next Growth Wave?",
-        "url": "https://finnhub.io/api/news?id=cf1f756309dcadae9c819e55994119542d9e2521195cd2470e7db4a331531111",
-        "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
-        "detected_at": "2026-12-03T16:23:45.428304+00:00"
       }
     ],
     "RBRK": [
+      {
+        "headline": "Cybersecurity Stocks Have Their Own Vulnerabilities",
+        "url": "https://finnhub.io/api/news?id=7f69530a1d144b8d58ed563e9d19205831cc5ef59549b13a4bb2aab822fc66ea",
+        "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
+        "detected_at": "2026-12-08T01:00:52.515568+00:00"
+      },
       {
         "headline": "Cybersecurity Stock Rubrik Has Nearly Quadrupled Since Its IPO. Could It Still Make You a Millionaire?",
         "url": "https://finnhub.io/api/news?id=5135aad2295ffbeb1b4edee47ee1bab3ab7f60761b06731616da1352ffc7338b",
@@ -505,15 +459,15 @@
         "url": "https://finnhub.io/api/news?id=8d9093cf13a723e6df882f9fd9adb30bcad51bf7ef78456c05c59e588598db50",
         "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
         "detected_at": "2026-12-04T21:54:05.453977+00:00"
-      },
-      {
-        "headline": "What Triggered The Big Move In Rubrik Stock?",
-        "url": "https://finnhub.io/api/news?id=f18c4683d4901b3319feeca14c939632be0d56622c38608c42c88e8655dcba65",
-        "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
-        "detected_at": "2026-12-03T16:23:45.428304+00:00"
       }
     ],
     "ARM": [
+      {
+        "headline": "What Arm Holdings Short Seller Report Means For Shareholders",
+        "url": "https://finnhub.io/api/news?id=2714c899c5f56ddf8d5269c8cc9519ca1ec65aea7208d1b26cf40af7f3b74318",
+        "condition": "RISC-V (open-source ฟรี ไม่มี royalty) — ภัยคุกคามเชิงโครงสร้างต่อโมเดล licensing โดยตรง เริ่มจาก IoT/embedded",
+        "detected_at": "2026-12-08T01:00:52.515568+00:00"
+      },
       {
         "headline": "ARM's Annualized Contract Value Hits $1.79B: More Growth Ahead?",
         "url": "https://finnhub.io/api/news?id=7d0d99e40b3444a9a8add949d9c4c307031312c266e3804efad8ea5977627309",
@@ -556,6 +510,12 @@
       }
     ],
     "UNH": [
+      {
+        "headline": "Molina Healthcare Stock Beats the Industry: Is it Time to Buy or Hold?",
+        "url": "https://finnhub.io/api/news?id=29c05bc4cc079ff75d38fcd5936ad0c9b83e81833ca6e0a7dd2f9d9404994c09",
+        "condition": "Medical cost trend ควบคุมยาก — FY2025 พิสูจน์ว่าต้นทุนพุ่งเกินคาดได้เร็ว กดกำไรทันที (operating −41%); earnings predictability ต่ำกว่าที่เคยเชื่อ",
+        "detected_at": "2026-12-08T01:00:52.515568+00:00"
+      },
       {
         "headline": "How Raised Profit Guidance Will Impact UnitedHealth Stock",
         "url": "https://finnhub.io/api/news?id=b6b3273f042f43ff2760077e21094161b8f4460760537131353bae86d4913310",
