@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-08T01:00:52.515568+00:00",
+  "last_updated": "2026-12-09T00:35:51.399558+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Sysco and Keurig Dr Pepper Both Yield Less Than 3%. Here’s What $12,000 in Annual Income Takes",
+        "url": "https://finnhub.io/api/news?id=57d262a7c4cd438317bf8fa1e54fa2d0921674bf24a03825cd4fcb8fe71240b6",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-09T00:35:51.399558+00:00"
+      },
+      {
+        "headline": "20% Dividend Yield? Hear Me Out",
+        "url": "https://finnhub.io/api/news?id=d0eedbbe24f7172a856dab7e10a315cbed5065c5cbfd43ee79d4f9e3e929de4a",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-09T00:35:51.399558+00:00"
+      },
+      {
+        "headline": "If I Could Only Retire With 1 ETF, MLP, REIT, And BDC",
+        "url": "https://finnhub.io/api/news?id=56dc1c6e6abf6f9722ac8b701c27822146da9602043e37ef056896828ea81bb0",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-09T00:35:51.399558+00:00"
+      },
+      {
+        "headline": "Ares Capital Corporation (ARCC) Is a Trending Stock: Facts to Know Before Betting on It",
+        "url": "https://finnhub.io/api/news?id=53848de34686a7e101d66dccc825909b162937a728f55b21576c425412987ebf",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-09T00:35:51.399558+00:00"
+      },
       {
         "headline": "The Most Undervalued Dividend Stocks We Are Buying For 2027",
         "url": "https://finnhub.io/api/news?id=3a1983ae6243bb8029a2ea0c6b6dd2717cee81e08cf95d5b3a82f5d32547d6c7",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-08T01:00:52.515568+00:00"
-      },
-      {
-        "headline": "$620,000 in Kinder Morgan and Williams Could Pay You $20,000 a Year in Passive Income",
-        "url": "https://finnhub.io/api/news?id=f6b8ab4d08455f2a091e3c8dbea36871a561d607e9973af56179195de245187a",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-07T01:00:38.538529+00:00"
-      },
-      {
-        "headline": "$1,283,000: What It Takes to Collect $6,950 a Month at a 6.5% Yield Without Selling a Share",
-        "url": "https://finnhub.io/api/news?id=2887e93bd14b531921116cf9ba2c9a733829429f16c38e9753145638c52b3b85",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "A $435,000 Portfolio of These 2 REITs Could Pay $25,000 a Year in Dividends",
-        "url": "https://finnhub.io/api/news?id=7f610c8e4beb4e48a1ba89566f680da1f58d0670c45e79b7a0833241352a2342",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "Want Over $800 in Passive Income? Invest Just $2,500 Into These 4 Dividend Stocks",
-        "url": "https://finnhub.io/api/news?id=916c78e1a4b255c0630f403bd31d6cdc9b69ee8b0c7f1216fc54cdf4e42ec4c3",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
       }
     ],
     "PG": [
@@ -123,10 +123,24 @@
     ],
     "V": [
       {
+        "headline": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
+        "url": "https://finnhub.io/api/news?id=813f5855bfb17433d4e22e73fbc6131a7398f5b561f578c81e9efac1a03656ac",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-09T00:35:51.399558+00:00"
+      },
+      {
         "headline": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services",
         "url": "https://finnhub.io/api/news?id=2eedf5a76fa9a17a16b28eb6c9571b76369213d481091193928df734fb4bd4ab",
         "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
         "detected_at": "2026-12-04T21:54:05.453977+00:00"
+      }
+    ],
+    "LEN": [
+      {
+        "headline": "The Housing Market Is Struggling, but These 3 Homebuilder Stocks Keep Raising Their Dividends",
+        "url": "https://finnhub.io/api/news?id=b3f7dab0f3f923498f20039f580d63e6aedb2c9d9a317408d10695b8dcf5872d",
+        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
+        "detected_at": "2026-12-09T00:35:51.399558+00:00"
       }
     ]
   }
