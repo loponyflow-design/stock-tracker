@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-09T00:35:51.399558+00:00",
+  "last_updated": "2026-12-09T01:00:35.674369+00:00",
   "alerts": {
     "AAPL": [
+      {
+        "headline": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
+        "url": "https://finnhub.io/api/news?id=c6fc440e73d9af8a9c2a7b95b2b4e06b794535fc7fd02e1ce54a3c09d63f8e11",
+        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
       {
         "headline": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
         "url": "https://finnhub.io/api/news?id=c6fc440e73d9af8a9c2a7b95b2b4e06b794535fc7fd02e1ce54a3c09d63f8e11",
@@ -25,12 +31,6 @@
         "url": "https://finnhub.io/api/news?id=a968d99b0edd3df8ace2e1d08980e9764ba9f9f2a46b573d834d40b2ca3d7491",
         "condition": "App Store revenue model ถูก challenge พร้อมกันหลายทาง — EU DMA (ปรับ €500M แล้ว ยังมี Article 6(4)), DOJ antitrust, Epic injunction (ห้ามเก็บ commission นอก app) — ถ้า take rate ลดจริง Services margin กระทบโดยตรง",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "Why is Apple (AAPL) One of the Most Favored Dow Jones Names for Hedge Funds?",
-        "url": "https://finnhub.io/api/news?id=8cf4b08d35d1543430f7ae9577a90e28e06e9527e1e9a3157b6cec2a51f57efc",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-12-04T01:00:58.188878+00:00"
       }
     ],
     "TSLA": [
@@ -102,6 +102,12 @@
         "headline": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?",
         "url": "https://finnhub.io/api/news?id=25e292b0073b1474371e020521ea15444b33cac1644ac611100e581d39f9a8fa",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
+      {
+        "headline": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?",
+        "url": "https://finnhub.io/api/news?id=25e292b0073b1474371e020521ea15444b33cac1644ac611100e581d39f9a8fa",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
       },
       {
@@ -121,15 +127,15 @@
         "url": "https://finnhub.io/api/news?id=07f6919c35a1b87c24f3fa67a487ab32e136c000ce5bad7d61b5db28d99b8e70",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "Should Earnings Beat Require Action From Lowe's (LOW) Investors?",
-        "url": "https://finnhub.io/api/news?id=0d7dcb5644807d74605e7274eb8c0ef9aee16680094273cf98113d7cd136dc11",
-        "condition": "Margin หดต่อเนื่อง 2 ปี — ต้องพิสูจน์ว่า Pro/M&A คืน ROIC ได้ ไม่ใช่แค่ซื้อ growth",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
       }
     ],
     "COST": [
+      {
+        "headline": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
+        "url": "https://finnhub.io/api/news?id=bc542373ed9cfbecb15fb62f3ed2e6e07bba383071ab62f9e2949009aa20c1b1",
+        "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
       {
         "headline": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
         "url": "https://finnhub.io/api/news?id=bc542373ed9cfbecb15fb62f3ed2e6e07bba383071ab62f9e2949009aa20c1b1",
@@ -153,15 +159,27 @@
         "url": "https://finnhub.io/api/news?id=b5bf2c9fc321691821e7b3cbb40cf1f0434b6909e7ea046190d8d8d6553a68a2",
         "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
         "detected_at": "2026-12-04T01:00:58.188878+00:00"
-      },
-      {
-        "headline": "Costco's November Sales Surge as Its Value Strategy Pays Off",
-        "url": "https://finnhub.io/api/news?id=e6a53642a47e2c60cf4f00681e04af1abd72c15a513993184df5338d9addb054",
-        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
-        "detected_at": "2026-12-04T01:00:58.188878+00:00"
       }
     ],
     "TSM": [
+      {
+        "headline": "InspireSemi Thunderbird Chip in Production at TSMC as SC26 Launch Doubles Customer Pipeline",
+        "url": "https://finnhub.io/api/news?id=2e4b05df5bbcb44cc7b0595298da536cb612453751517a8d3f44ff20500348af",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
+      {
+        "headline": "TSMC breaks ground on fifth Arizona chip plant",
+        "url": "https://finnhub.io/api/news?id=1ee91c389daecec150fa6384fbf3c99d540d12b48dc0fcd245a52b0a9336d816",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
+      {
+        "headline": "Lutnick Says “50% of Our Demand” Will Be Built in America. TSMC Still Says $265 Billion, Not $365 Billion",
+        "url": "https://finnhub.io/api/news?id=edcc13e22e5934f13d9baca5b506263f48228ab3da7fdef058854a19a1cc29ca",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
       {
         "headline": "InspireSemi Thunderbird Chip in Production at TSMC as SC26 Launch Doubles Customer Pipeline",
         "url": "https://finnhub.io/api/news?id=2e4b05df5bbcb44cc7b0595298da536cb612453751517a8d3f44ff20500348af",
@@ -173,24 +191,6 @@
         "url": "https://finnhub.io/api/news?id=1ee91c389daecec150fa6384fbf3c99d540d12b48dc0fcd245a52b0a9336d816",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
-      },
-      {
-        "headline": "Lutnick Says “50% of Our Demand” Will Be Built in America. TSMC Still Says $265 Billion, Not $365 Billion",
-        "url": "https://finnhub.io/api/news?id=edcc13e22e5934f13d9baca5b506263f48228ab3da7fdef058854a19a1cc29ca",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-09T00:35:51.399558+00:00"
-      },
-      {
-        "headline": "Follow the Smart Money: Billionaire Investor George Soros Was Recently Buying These 4 AI Stocks",
-        "url": "https://finnhub.io/api/news?id=473645125790e167d5f07ab0f0167329ebd380dac370fd121fdfd15c4d36e2a5",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-07T01:00:38.538529+00:00"
-      },
-      {
-        "headline": "Lam Research Is Down 11% in a Month. TSMC’s CEO Tells Customers “I Don’t Have Any More Wafers to Share”",
-        "url": "https://finnhub.io/api/news?id=182b4f74b370ad07add46399b406fb6e3fceb27287a27d3c6bda45964e817430",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-06T01:00:47.988336+00:00"
       }
     ],
     "PG": [
@@ -276,6 +276,18 @@
         "headline": "HEICO Corporation (HEI) Among the Top Aerospace Stocks to Buy Heading Into 2027",
         "url": "https://finnhub.io/api/news?id=7071eea4a92d8d91ee6bd93ba0e76b9817d8fd7dcf73cb976860578a360758a0",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
+      {
+        "headline": "3 Aerospace-Defense Equipment Stocks With Solid Growth Prospects",
+        "url": "https://finnhub.io/api/news?id=ea24109dec44cce175b53aefbd5750dbf873590dced303a8b47ed7b03963bbc9",
+        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
+      {
+        "headline": "HEICO Corporation (HEI) Among the Top Aerospace Stocks to Buy Heading Into 2027",
+        "url": "https://finnhub.io/api/news?id=7071eea4a92d8d91ee6bd93ba0e76b9817d8fd7dcf73cb976860578a360758a0",
+        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
       },
       {
@@ -289,21 +301,15 @@
         "url": "https://finnhub.io/api/news?id=9c825b08e1631791c54dee7cf581ddeb0c646e92c62691130e6ba8c75db0a6c4",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
         "detected_at": "2026-12-06T01:00:47.988336+00:00"
-      },
-      {
-        "headline": "HEICO (HEI) Stock Looks In Line With Fair Value After Notes Offering",
-        "url": "https://finnhub.io/api/news?id=5e191e758e5a3a1221df587b69c09fcd962e2ea0b31b8c4a383780789a1d3995",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-06T01:00:47.988336+00:00"
-      },
-      {
-        "headline": "HEICO (HEI) Stock Looks In Line With Fair Value After Notes Offering",
-        "url": "https://finnhub.io/api/news?id=5e191e758e5a3a1221df587b69c09fcd962e2ea0b31b8c4a383780789a1d3995",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
       }
     ],
     "JNJ": [
+      {
+        "headline": "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
+        "url": "https://finnhub.io/api/news?id=c37510078890727e57cb2e15cb9eb61a43917945af6992b41d46af2779867a78",
+        "condition": "M&A พึ่งหนี้: net debt โต 2 เท่าใน 1 ปี ถ้าดีล (Intra-Cellular, Shockwave, Abiomed) ให้ ROIC ต่ำกว่าต้นทุนทุน จะกินกำไรหลายปี",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
       {
         "headline": "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
         "url": "https://finnhub.io/api/news?id=c37510078890727e57cb2e15cb9eb61a43917945af6992b41d46af2779867a78",
@@ -328,6 +334,18 @@
         "headline": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
         "url": "https://finnhub.io/api/news?id=a87ded6a10cc8990334600053fe8f1052d011d0ae308864f03a31cb72e3f72f6",
         "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
+      {
+        "headline": "Mastercard Stock Just Hit a Record While the Market Fell. Time to Take Profits?",
+        "url": "https://finnhub.io/api/news?id=5c431b92d4eba0b0e8f09cd7d3aaa8d0fb87bc56971a83076daa6ccda8bfaf61",
+        "condition": "Real-time/A2P payments (FedNow, Pix, UPI) อาจ bypass card network ในบางตลาด/use case ระยะยาว",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
+      {
+        "headline": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
+        "url": "https://finnhub.io/api/news?id=a87ded6a10cc8990334600053fe8f1052d011d0ae308864f03a31cb72e3f72f6",
+        "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
       },
       {
@@ -341,18 +359,6 @@
         "url": "https://finnhub.io/api/news?id=9f167103ab9a0c2864add49d10edaee6a00496bce845a2b62e887ef71c4a6ccc",
         "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "Mastercard vs. Visa: Which Payment Network Stock Is a Better Buy for 2027?",
-        "url": "https://finnhub.io/api/news?id=9f167103ab9a0c2864add49d10edaee6a00496bce845a2b62e887ef71c4a6ccc",
-        "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
-        "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "Can Visa Turn AI-Powered Fraud Protection Into Revenue Growth?",
-        "url": "https://finnhub.io/api/news?id=2f8343f5ee7d492857cfcfb1e7b05f87114521293ed209636285ec47830498a2",
-        "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
-        "detected_at": "2026-12-04T01:00:58.188878+00:00"
       }
     ],
     "LEN": [
@@ -392,6 +398,12 @@
         "headline": "Nucor Has Raised Its Dividend for 53 Straight Years. These 3 Steel Stocks Stand Out for 2027",
         "url": "https://finnhub.io/api/news?id=874fc4312a3a8c2fe0b185124c41c613d888533d53b10f5149cd4a597d202ada",
         "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
+      {
+        "headline": "Nucor Has Raised Its Dividend for 53 Straight Years. These 3 Steel Stocks Stand Out for 2027",
+        "url": "https://finnhub.io/api/news?id=874fc4312a3a8c2fe0b185124c41c613d888533d53b10f5149cd4a597d202ada",
+        "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
       },
       {
@@ -411,15 +423,15 @@
         "url": "https://finnhub.io/api/news?id=1a997dbcb42d20e97a75eef80f135d3ef83a8fe4c8796cbe6cbb7bd460911c0a",
         "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
         "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "What Nucor (NUE)'s Earnings Preview Means For Shareholders",
-        "url": "https://finnhub.io/api/news?id=1a997dbcb42d20e97a75eef80f135d3ef83a8fe4c8796cbe6cbb7bd460911c0a",
-        "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
-        "detected_at": "2026-12-04T21:54:05.453977+00:00"
       }
     ],
     "RBRK": [
+      {
+        "headline": "Rubrik: Patient Power And The Road To $500 Million In Free Cash Flow",
+        "url": "https://finnhub.io/api/news?id=5991c1005fd7058376f533f82fbc77a1b5d5ef37730b374f8dacec4f1fec642d",
+        "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
       {
         "headline": "Rubrik: Patient Power And The Road To $500 Million In Free Cash Flow",
         "url": "https://finnhub.io/api/news?id=5991c1005fd7058376f533f82fbc77a1b5d5ef37730b374f8dacec4f1fec642d",
@@ -441,12 +453,6 @@
       {
         "headline": "Cybersecurity Stock Rubrik Has Nearly Quadrupled Since Its IPO. Could It Still Make You a Millionaire?",
         "url": "https://finnhub.io/api/news?id=5135aad2295ffbeb1b4edee47ee1bab3ab7f60761b06731616da1352ffc7338b",
-        "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
-        "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "Why Is Rubrik (RBRK) Stock Going Up?",
-        "url": "https://finnhub.io/api/news?id=8d9093cf13a723e6df882f9fd9adb30bcad51bf7ef78456c05c59e588598db50",
         "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
         "detected_at": "2026-12-05T01:00:38.594287+00:00"
       }
@@ -500,6 +506,12 @@
       }
     ],
     "UNH": [
+      {
+        "headline": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
+        "url": "https://finnhub.io/api/news?id=b92b7caedbede595784b90036aa28802a6373eba511881bb2ec0e41d5e44bd33",
+        "condition": "Medical cost trend ควบคุมยาก — FY2025 พิสูจน์ว่าต้นทุนพุ่งเกินคาดได้เร็ว กดกำไรทันที (operating −41%); earnings predictability ต่ำกว่าที่เคยเชื่อ",
+        "detected_at": "2026-12-09T01:00:35.674369+00:00"
+      },
       {
         "headline": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
         "url": "https://finnhub.io/api/news?id=b92b7caedbede595784b90036aa28802a6373eba511881bb2ec0e41d5e44bd33",
