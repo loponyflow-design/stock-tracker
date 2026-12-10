@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-09T01:00:35.674369+00:00",
+  "last_updated": "2026-12-10T01:00:46.932704+00:00",
   "alerts": {
     "AAPL": [
+      {
+        "headline": "Why Is Apple Inc. (AAPL) Attracting Billionaire Investors Despite Its Expensive Valuation?",
+        "url": "https://finnhub.io/api/news?id=6ba1e7e76a92a3ade32dc323e8b419b8e8cb6edaf988bb2ab3dec1a9a28425d1",
+        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      },
       {
         "headline": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
         "url": "https://finnhub.io/api/news?id=c6fc440e73d9af8a9c2a7b95b2b4e06b794535fc7fd02e1ce54a3c09d63f8e11",
@@ -25,44 +31,38 @@
         "url": "https://finnhub.io/api/news?id=a968d99b0edd3df8ace2e1d08980e9764ba9f9f2a46b573d834d40b2ca3d7491",
         "condition": "App Store revenue model ถูก challenge พร้อมกันหลายทาง — EU DMA (ปรับ €500M แล้ว ยังมี Article 6(4)), DOJ antitrust, Epic injunction (ห้ามเก็บ commission นอก app) — ถ้า take rate ลดจริง Services margin กระทบโดยตรง",
         "detected_at": "2026-12-06T01:00:47.988336+00:00"
-      },
-      {
-        "headline": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
-        "url": "https://finnhub.io/api/news?id=a968d99b0edd3df8ace2e1d08980e9764ba9f9f2a46b573d834d40b2ca3d7491",
-        "condition": "App Store revenue model ถูก challenge พร้อมกันหลายทาง — EU DMA (ปรับ €500M แล้ว ยังมี Article 6(4)), DOJ antitrust, Epic injunction (ห้ามเก็บ commission นอก app) — ถ้า take rate ลดจริง Services margin กระทบโดยตรง",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
       }
     ],
     "TSLA": [
+      {
+        "headline": "Prediction: Tesla Stock Will Do This in 2027 (Hint: It's Not About Cars)",
+        "url": "https://finnhub.io/api/news?id=0018e9367e2059e947a92972ddbb41793cc50bc9c3f91d33debd23fbfc952eb7",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      },
+      {
+        "headline": "Tesla Promised “More Parking Improvements Coming.” FSD 15.0.3 Is Raising the Bar",
+        "url": "https://finnhub.io/api/news?id=fefa9a41fd1ad31ac4bb328b625336458603936f9800a4669cc5e9c182520741",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      },
+      {
+        "headline": "Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk",
+        "url": "https://finnhub.io/api/news?id=12e00aa1f40b1cdc33ebd7e03f0fdf48a7cf01cf9fd3adc2e224faee9fb2a5be",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      },
+      {
+        "headline": "Musk Calls Chinese Carmakers “Super Good.” BYD Is the Proof in Tesla’s Own Market",
+        "url": "https://finnhub.io/api/news?id=9204d4a21e496ba4840c7cf3e0bab9661fc2c62cedc587f5d4cea4666f079b5e",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      },
       {
         "headline": "Musk Says Anthropic’s Founders Left OpenAI Because They “Didn’t Trust Sam Altman for Good Reason.” Microsoft Backs OpenAI",
         "url": "https://finnhub.io/api/news?id=84c8996a70dbcebb330f9798289bccbf7fb7115ecd70193e556ab3698373e4b3",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-07T01:00:38.538529+00:00"
-      },
-      {
-        "headline": "Musk Says Robotaxi Is “Coming Soon” to Las Vegas and Arizona. Waymo Already Drives Phoenix",
-        "url": "https://finnhub.io/api/news?id=5aa0e234adc7eddb9490ae59dcdbe023729710b1a8a88026c393bbf4fbf73ae4",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-06T01:00:47.988336+00:00"
-      },
-      {
-        "headline": "Elon Musk Told Tesla Shareholders ‘Money Is So Necessary Today’ but Said 10 Years From Now, Currency in the Conventional Sense ‘Most Likely Will Not’ Be Relevant",
-        "url": "https://finnhub.io/api/news?id=fef64468d1ace469ce84526dfc2533806fa0c3d01b178409a2390dc655eca735",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-06T01:00:47.988336+00:00"
-      },
-      {
-        "headline": "Musk Says AI Won’t Shrink Tesla’s Software Team: Others Say It Will, “but That’s Not True of Us”",
-        "url": "https://finnhub.io/api/news?id=ccbcf1050307d82196184b7c6e49f22232512d4d0303568abf0551131ae71c52",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-06T01:00:47.988336+00:00"
-      },
-      {
-        "headline": "Musk Calls “a $2 Trillion Budget Deficit” Every Year “Pretty Significant.” Interest Now Tops Defense Spending",
-        "url": "https://finnhub.io/api/news?id=297e51b5b4706cec2cd386ffe93c18397bf49b737a5958be053e8da18a9a0ee9",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
       }
     ],
     "KBANK": [
@@ -131,6 +131,18 @@
     ],
     "COST": [
       {
+        "headline": "Is Costco Stock a Buy Ahead of Q1 Earnings?",
+        "url": "https://finnhub.io/api/news?id=994706dec9f95bd044aec18b06c6152ae0311e4d0f9060e31938062b6a177e97",
+        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      },
+      {
+        "headline": "How Investors Should Play Costco Stock Ahead of Q1 Earnings Report?",
+        "url": "https://finnhub.io/api/news?id=2a1548ad747833324397e0857e7a3a34c1f46d1ecf2dd7f382bccfe371d864e6",
+        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      },
+      {
         "headline": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
         "url": "https://finnhub.io/api/news?id=bc542373ed9cfbecb15fb62f3ed2e6e07bba383071ab62f9e2949009aa20c1b1",
         "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
@@ -147,18 +159,6 @@
         "url": "https://finnhub.io/api/news?id=943c4b1f01a3a6ba26c2bf9d1d7891dcab06abe58adfcb66f8a900bc7b94b36d",
         "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
         "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "COST Stock In Focus Ahead Of Earnings Next Week: RBC Expects Strong Comparable-Sales Growth, But Flags Costco’s Valuation",
-        "url": "https://finnhub.io/api/news?id=943c4b1f01a3a6ba26c2bf9d1d7891dcab06abe58adfcb66f8a900bc7b94b36d",
-        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
-        "detected_at": "2026-12-04T21:54:05.453977+00:00"
-      },
-      {
-        "headline": "Costco sales growth accelerates as Bank of America raises earnings forecasts",
-        "url": "https://finnhub.io/api/news?id=b5bf2c9fc321691821e7b3cbb40cf1f0434b6909e7ea046190d8d8d6553a68a2",
-        "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
-        "detected_at": "2026-12-04T01:00:58.188878+00:00"
       }
     ],
     "TSM": [
@@ -231,12 +231,6 @@
         "url": "https://finnhub.io/api/news?id=86312ee57bd219290bb39203098bac38caf68b000cd40ae6658319beb1b500f6",
         "condition": "Patent cliff รุ่นถัดไป: Skyrizi/Rinvoq จะหมด exclusivity กลางทศวรรษ 2030s — concentration เดิมๆ กลับมา (เหมือน Humira) ต้องมี pipeline มาแทนอีกรอบ",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Dividends for 50+ Years",
-        "url": "https://finnhub.io/api/news?id=e62a6ad2c4c38228e18da0afcc8ed07df695c53057d47664c7a8102abc41d659",
-        "condition": "Patent cliff รุ่นถัดไป: Skyrizi/Rinvoq จะหมด exclusivity กลางทศวรรษ 2030s — concentration เดิมๆ กลับมา (เหมือน Humira) ต้องมี pipeline มาแทนอีกรอบ",
-        "detected_at": "2026-12-02T12:20:50.636257+00:00"
       }
     ],
     "ZETA": [
@@ -257,18 +251,6 @@
         "url": "https://finnhub.io/api/news?id=e1af5e39620f037f9e3820eed8b25d5bcce20974082036a0c9c258ced3762077",
         "condition": "ไม่ตรง investment voice เลย — ยังขาดทุน GAAP, stock comp สูง (dilution), valuation multiple สูง = volatile, อ่อนไหวต่อ rate/sentiment; ตรงข้ามกับ \"พื้นฐานมั่นคง รายได้สม่ำเสมอ\"",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
-      },
-      {
-        "headline": "Exclusive: Zeta Global CEO on AI, sustaining growth and expanding beyond marketing",
-        "url": "https://finnhub.io/api/news?id=72aeb84532039cae03302ba5b0d152fcaee2eb47676c225d04584e13c8cd2792",
-        "condition": "ไม่ตรง investment voice เลย — ยังขาดทุน GAAP, stock comp สูง (dilution), valuation multiple สูง = volatile, อ่อนไหวต่อ rate/sentiment; ตรงข้ามกับ \"พื้นฐานมั่นคง รายได้สม่ำเสมอ\"",
-        "detected_at": "2026-12-02T12:20:50.636257+00:00"
-      },
-      {
-        "headline": "Exclusive: Zeta Global CEO on AI, sustaining growth and expanding beyond marketing",
-        "url": "https://finnhub.io/api/news?id=72aeb84532039cae03302ba5b0d152fcaee2eb47676c225d04584e13c8cd2792",
-        "condition": "ไม่ตรง investment voice เลย — ยังขาดทุน GAAP, stock comp สูง (dilution), valuation multiple สูง = volatile, อ่อนไหวต่อ rate/sentiment; ตรงข้ามกับ \"พื้นฐานมั่นคง รายได้สม่ำเสมอ\"",
-        "detected_at": "2026-12-02T01:00:39.941527+00:00"
       }
     ],
     "HEI.A": [
@@ -331,6 +313,12 @@
     ],
     "V": [
       {
+        "headline": "Visa (V) Stock Looks Near Fair Value Today",
+        "url": "https://finnhub.io/api/news?id=64fa0dd0bd60b0d230d58a8839dd4b6ecf22a29718561b9c430c607bb1a83439",
+        "condition": "Real-time/A2P payments (FedNow, Pix, UPI) อาจ bypass card network ในบางตลาด/use case ระยะยาว",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      },
+      {
         "headline": "Visa CEO: U.S. Payment Volume Up 10% as Consumer Spending Holds Firm",
         "url": "https://finnhub.io/api/news?id=a87ded6a10cc8990334600053fe8f1052d011d0ae308864f03a31cb72e3f72f6",
         "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
@@ -353,12 +341,6 @@
         "url": "https://finnhub.io/api/news?id=5c431b92d4eba0b0e8f09cd7d3aaa8d0fb87bc56971a83076daa6ccda8bfaf61",
         "condition": "Real-time/A2P payments (FedNow, Pix, UPI) อาจ bypass card network ในบางตลาด/use case ระยะยาว",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
-      },
-      {
-        "headline": "Mastercard vs. Visa: Which Payment Network Stock Is a Better Buy for 2027?",
-        "url": "https://finnhub.io/api/news?id=9f167103ab9a0c2864add49d10edaee6a00496bce845a2b62e887ef71c4a6ccc",
-        "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
-        "detected_at": "2026-12-05T21:49:07.461586+00:00"
       }
     ],
     "LEN": [
@@ -379,18 +361,6 @@
         "url": "https://finnhub.io/api/news?id=d36f6a2f604ec5de2cc0ffae8ee6d9c84915fd581414f1d7ef73320bdeacf1d5",
         "condition": "Millrose เป็นโมเดลใหม่ที่ยังต้องพิสูจน์",
         "detected_at": "2026-12-03T16:23:45.428304+00:00"
-      },
-      {
-        "headline": "Lennar (LEN) vs. DHI and NVR: Can Its Asset-Light Transformation Outperform Through the Next Housing Cycle?",
-        "url": "https://finnhub.io/api/news?id=8459dd83b9d4b1dbeada5c6ecb40ef0db9bb361767f622f34270b4bbc608da9b",
-        "condition": "ผูก housing cycle + ดอกเบี้ย (macro-coupled) — ขัดเงื่อนไข \"เลี่ยง macro\"; ถ้า rate ค้างสูง margin ฟื้นช้า",
-        "detected_at": "2026-12-03T01:00:39.975955+00:00"
-      },
-      {
-        "headline": "Lennar (LEN) vs. DHI and NVR: Can Its Asset-Light Transformation Outperform Through the Next Housing Cycle?",
-        "url": "https://finnhub.io/api/news?id=8459dd83b9d4b1dbeada5c6ecb40ef0db9bb361767f622f34270b4bbc608da9b",
-        "condition": "ผูก housing cycle + ดอกเบี้ย (macro-coupled) — ขัดเงื่อนไข \"เลี่ยง macro\"; ถ้า rate ค้างสูง margin ฟื้นช้า",
-        "detected_at": "2026-12-02T12:20:50.636257+00:00"
       }
     ],
     "NUE": [
@@ -529,6 +499,14 @@
         "url": "https://finnhub.io/api/news?id=b6b3273f042f43ff2760077e21094161b8f4460760537131353bae86d4913310",
         "condition": "Medical cost trend ควบคุมยาก — FY2025 พิสูจน์ว่าต้นทุนพุ่งเกินคาดได้เร็ว กดกำไรทันที (operating −41%); earnings predictability ต่ำกว่าที่เคยเชื่อ",
         "detected_at": "2026-12-06T01:00:47.988336+00:00"
+      }
+    ],
+    "AVGO": [
+      {
+        "headline": "Broadcom surges as AI chip growth drives stronger-than-expected outlook",
+        "url": "https://finnhub.io/api/news?id=dae217ffe265c89ec8c7ffcbcd459edacc46d8c0756f3f51b9a29f6691ac2932",
+        "condition": "รายได้ AI กระจุกตัวที่ลูกค้า 6 รายหลัก (hyperscaler) — ถ้าลูกค้ารายใหญ่ 2-3 รายชะลอ capex พร้อมกัน guidance ที่ตั้งไว้สูงมากจะพลาดทันที",
+        "detected_at": "2026-12-10T01:00:46.932704+00:00"
       }
     ]
   }
