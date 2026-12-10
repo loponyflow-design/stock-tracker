@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-10T01:00:46.932704+00:00",
+  "last_updated": "2026-12-10T04:58:03.829828+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Want $6,000 In Passive Income? Invest $20,000 In Each of These 4 Dividend Stocks",
+        "url": "https://finnhub.io/api/news?id=dcf8e5e11c8e201366ea4d68f65712bd5375dcd0afe0b313a9a0a20e6f433b64",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-10T04:58:03.829828+00:00"
+      },
       {
         "headline": "Sysco and Keurig Dr Pepper Both Yield Less Than 3%. Here’s What $12,000 in Annual Income Takes",
         "url": "https://finnhub.io/api/news?id=57d262a7c4cd438317bf8fa1e54fa2d0921674bf24a03825cd4fcb8fe71240b6",
@@ -25,15 +31,15 @@
         "url": "https://finnhub.io/api/news?id=53848de34686a7e101d66dccc825909b162937a728f55b21576c425412987ebf",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-09T01:00:35.674369+00:00"
-      },
-      {
-        "headline": "Sysco and Keurig Dr Pepper Both Yield Less Than 3%. Here’s What $12,000 in Annual Income Takes",
-        "url": "https://finnhub.io/api/news?id=57d262a7c4cd438317bf8fa1e54fa2d0921674bf24a03825cd4fcb8fe71240b6",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-09T00:35:51.399558+00:00"
       }
     ],
     "PG": [
+      {
+        "headline": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
+        "url": "https://finnhub.io/api/news?id=d3a25563c61050641412691fabe1b53e53958f4e9d4314900f971318a25fb2ee",
+        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
+        "detected_at": "2026-12-10T04:58:03.829828+00:00"
+      },
       {
         "headline": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
         "url": "https://finnhub.io/api/news?id=d3a25563c61050641412691fabe1b53e53958f4e9d4314900f971318a25fb2ee",
@@ -57,12 +63,6 @@
         "url": "https://finnhub.io/api/news?id=3c2672640b341e1ee5e5b60a27ece5968a60bce4e157d38516a5a29b9a3c1903",
         "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
         "detected_at": "2026-12-04T21:54:05.453977+00:00"
-      },
-      {
-        "headline": "A $4,000 Monthly Dividend Paycheck That Grows 6% a Year Becomes $7,160 After 10 Years. Here’s How to Build It",
-        "url": "https://finnhub.io/api/news?id=8dfb736bb4dd521eb28e4bcbc31eae5ab3cb1aa9c23ad7ac94e1b44e6d28c504",
-        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
-        "detected_at": "2026-12-04T01:00:58.188878+00:00"
       }
     ],
     "JNJ": [
@@ -74,6 +74,12 @@
       }
     ],
     "GE": [
+      {
+        "headline": "GE Aerospace Stocks Rise 2.6% After Evercore ISI Starts at Outperform With $390 Target",
+        "url": "https://finnhub.io/api/news?id=b829931d2ef07e57d7839f7e9b143b82e1e93f34cdee32ec36285f216f02e0c8",
+        "condition": "Cornered resource ด้าน installed base: เครื่องยนต์ LEAP ที่ติดตั้งไปแล้วนับหมื่นเครื่องต้องใช้อะไหล่/บริการจาก GE เท่านั้นตลอดอายุการใช้งาน 10-25 ปี — สร้างรายได้ recurring ที่คาดการณ์ได้จาก backlog $190.6B",
+        "detected_at": "2026-12-10T04:58:03.829828+00:00"
+      },
       {
         "headline": "GE Aerospace Stocks Rise 2.6% After Evercore ISI Starts at Outperform With $390 Target",
         "url": "https://finnhub.io/api/news?id=b829931d2ef07e57d7839f7e9b143b82e1e93f34cdee32ec36285f216f02e0c8",
@@ -114,6 +120,12 @@
       }
     ],
     "RBRK": [
+      {
+        "headline": "Inspira Enterprise Partners with Rubrik to Scale and Speed Organizations' Cyber Resilience",
+        "url": "https://finnhub.io/api/news?id=acf867b34d72518d35a6c6477f9b855fc53105798ff74bb40c5aaab60ddfb0ff",
+        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
+        "detected_at": "2026-12-10T04:58:03.829828+00:00"
+      },
       {
         "headline": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
         "url": "https://finnhub.io/api/news?id=478da2b11e28ba321f71d2547672cbc62fb5046b724e7302ed89360d6e2683f3",
