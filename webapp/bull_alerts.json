@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T04:58:03.829828+00:00",
+  "last_updated": "2026-12-11T01:00:41.433496+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -131,12 +131,6 @@
         "url": "https://finnhub.io/api/news?id=478da2b11e28ba321f71d2547672cbc62fb5046b724e7302ed89360d6e2683f3",
         "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
         "detected_at": "2026-12-04T01:00:58.188878+00:00"
-      },
-      {
-        "headline": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
-        "url": "https://finnhub.io/api/news?id=478da2b11e28ba321f71d2547672cbc62fb5046b724e7302ed89360d6e2683f3",
-        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
-        "detected_at": "2026-12-03T16:23:45.428304+00:00"
       }
     ],
     "V": [
@@ -160,6 +154,12 @@
       }
     ],
     "LEN": [
+      {
+        "headline": "Sell Nvidia? Buy these 6 stocks for 2027 instead",
+        "url": "https://finnhub.io/api/news?id=8fe2cdbe3f32b8c116febcdd6a657d215c139a083b9513de71cd8bd2a1730268",
+        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
+        "detected_at": "2026-12-11T01:00:41.433496+00:00"
+      },
       {
         "headline": "The Housing Market Is Struggling, but These 3 Homebuilder Stocks Keep Raising Their Dividends",
         "url": "https://finnhub.io/api/news?id=b3f7dab0f3f923498f20039f580d63e6aedb2c9d9a317408d10695b8dcf5872d",
