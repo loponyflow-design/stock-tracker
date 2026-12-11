@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-11T01:00:41.433496+00:00",
+  "last_updated": "2026-12-11T07:01:28.346381+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Ares Capital (ARCC) Stock Moves -1.51%: What You Should Know",
+        "url": "https://finnhub.io/api/news?id=4f83bd53691bc9e69208ad6d56c800c4a76f3daa9e99ace97fa26b6af00caca5",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-11T07:01:28.346381+00:00"
+      },
+      {
+        "headline": "2 Utility Dividend Stocks That Could Add $15,000 a Year to Your Social Security Income",
+        "url": "https://finnhub.io/api/news?id=23806bf45fd64371ac3202a6a3196bfcbd1a8467c5fe1ec28bb02329cec99ece",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-11T07:01:28.346381+00:00"
+      },
       {
         "headline": "Want $6,000 In Passive Income? Invest $20,000 In Each of These 4 Dividend Stocks",
         "url": "https://finnhub.io/api/news?id=dcf8e5e11c8e201366ea4d68f65712bd5375dcd0afe0b313a9a0a20e6f433b64",
@@ -17,18 +29,6 @@
       {
         "headline": "20% Dividend Yield? Hear Me Out",
         "url": "https://finnhub.io/api/news?id=d0eedbbe24f7172a856dab7e10a315cbed5065c5cbfd43ee79d4f9e3e929de4a",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-09T01:00:35.674369+00:00"
-      },
-      {
-        "headline": "If I Could Only Retire With 1 ETF, MLP, REIT, And BDC",
-        "url": "https://finnhub.io/api/news?id=56dc1c6e6abf6f9722ac8b701c27822146da9602043e37ef056896828ea81bb0",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-09T01:00:35.674369+00:00"
-      },
-      {
-        "headline": "Ares Capital Corporation (ARCC) Is a Trending Stock: Facts to Know Before Betting on It",
-        "url": "https://finnhub.io/api/news?id=53848de34686a7e101d66dccc825909b162937a728f55b21576c425412987ebf",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-09T01:00:35.674369+00:00"
       }
@@ -63,14 +63,6 @@
         "url": "https://finnhub.io/api/news?id=3c2672640b341e1ee5e5b60a27ece5968a60bce4e157d38516a5a29b9a3c1903",
         "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
         "detected_at": "2026-12-04T21:54:05.453977+00:00"
-      }
-    ],
-    "JNJ": [
-      {
-        "headline": "Gilead's Cancer-Treatment Data Unlikely to Outshine Rival Carvykti, RBC Says",
-        "url": "https://finnhub.io/api/news?id=93630553fe6eb3d5abe46f02511086325a7f8911f0fc3ecb4aac914e2c7a9d23",
-        "condition": "Scale Economies + Counter-Positioning ใน pipeline: TREMFYA โต +68% operational และ oncology (DARZALEX, CARVYKTI, RYBREVANT) กำลังขึ้นมาชดเชย STELARA — ถ้าทำได้ต่อเนื่องคือพิสูจน์ว่า R&D engine ยังเดินได้จริง",
-        "detected_at": "2026-12-04T01:00:58.188878+00:00"
       }
     ],
     "GE": [
@@ -125,12 +117,6 @@
         "url": "https://finnhub.io/api/news?id=acf867b34d72518d35a6c6477f9b855fc53105798ff74bb40c5aaab60ddfb0ff",
         "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
         "detected_at": "2026-12-10T04:58:03.829828+00:00"
-      },
-      {
-        "headline": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
-        "url": "https://finnhub.io/api/news?id=478da2b11e28ba321f71d2547672cbc62fb5046b724e7302ed89360d6e2683f3",
-        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
-        "detected_at": "2026-12-04T01:00:58.188878+00:00"
       }
     ],
     "V": [
@@ -154,6 +140,12 @@
       }
     ],
     "LEN": [
+      {
+        "headline": "Sell Nvidia? Buy these 6 stocks for 2027 instead",
+        "url": "https://finnhub.io/api/news?id=8fe2cdbe3f32b8c116febcdd6a657d215c139a083b9513de71cd8bd2a1730268",
+        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
+        "detected_at": "2026-12-11T07:01:28.346381+00:00"
+      },
       {
         "headline": "Sell Nvidia? Buy these 6 stocks for 2027 instead",
         "url": "https://finnhub.io/api/news?id=8fe2cdbe3f32b8c116febcdd6a657d215c139a083b9513de71cd8bd2a1730268",
