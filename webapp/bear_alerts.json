@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-12T01:00:36.508592+00:00",
+  "last_updated": "2026-12-12T06:59:30.849226+00:00",
   "alerts": {
     "AAPL": [
+      {
+        "headline": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+        "url": "https://finnhub.io/api/news?id=4dac73de81e827c5db67d0db9d11371bf07d59e9266a87e31d8c875e2f56f120",
+        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
       {
         "headline": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
         "url": "https://finnhub.io/api/news?id=4dac73de81e827c5db67d0db9d11371bf07d59e9266a87e31d8c875e2f56f120",
@@ -25,15 +31,21 @@
         "url": "https://finnhub.io/api/news?id=c6fc440e73d9af8a9c2a7b95b2b4e06b794535fc7fd02e1ce54a3c09d63f8e11",
         "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
         "detected_at": "2026-12-09T01:00:35.674369+00:00"
-      },
-      {
-        "headline": "Apple (AAPL), What Is Behind The Fresh Attention On This Stock?",
-        "url": "https://finnhub.io/api/news?id=c6fc440e73d9af8a9c2a7b95b2b4e06b794535fc7fd02e1ce54a3c09d63f8e11",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-12-09T00:35:51.399558+00:00"
       }
     ],
     "TSLA": [
+      {
+        "headline": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
+        "url": "https://finnhub.io/api/news?id=6a4ca6fbaf601af3d7dabea6bf6ffc10fad89bd6d4138614c3215fcc2d288773",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
+      {
+        "headline": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
+        "url": "https://finnhub.io/api/news?id=b618f86496a0f0791fb13e3dc112187f9c750e4a93843189ff67eb7a11a5fd7b",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
       {
         "headline": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
         "url": "https://finnhub.io/api/news?id=b618f86496a0f0791fb13e3dc112187f9c750e4a93843189ff67eb7a11a5fd7b",
@@ -51,18 +63,6 @@
         "url": "https://finnhub.io/api/news?id=768d442e8fe40c2147d41b9e6611f336c679556ffce968baf14bcdbdde6dc9b4",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-11T01:00:41.433496+00:00"
-      },
-      {
-        "headline": "Michael Dell sends urgent message on Elon Musk’s SpaceX stock giveaway",
-        "url": "https://finnhub.io/api/news?id=0d545fe6094810d89055be5bde3d03bd3f4497dfaaabfc20294d3880b3c16714",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-10T04:58:03.829828+00:00"
-      },
-      {
-        "headline": "Here's What $5,000 in SpaceX and $5,000 in Tesla Could Be Worth by 2035",
-        "url": "https://finnhub.io/api/news?id=a3ea2360bfc3b2be95dc65e1d22e2ea61aa1804b1b682c822650badd8a7c5ad0",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-10T04:58:03.829828+00:00"
       }
     ],
     "KBANK": [
@@ -70,34 +70,40 @@
         "headline": "SET พลิกบวกโค้งสุดท้าย หุ้นแบงก์ KTB TTB KBANK พยุงตลาด \n\n#หุ้น #หุ้นไทย #ktb #KBANK #ttb - Facebook",
         "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxOZXVZRlhfVGl0c1dYcHgzSXBJZC0zOG90R3R3MFFZYlhkRXNGYXhORTV6MGRaVEc0UVZ1c1ZvX1hfcVViYk5JUmstR0ZRb0pQUklWNkloazBVU3M5YXlBV1puWHQwZktpVmVVbHhjS0tkOUJicXNiWUh2X0EyblZ4RmlBbTcyME4tazlmQjh4aWxzdUlLNnZhLWwyb1ZfOW10TGgxUHRqb0d2cGdXbk05ZUtmM2VGRC00V3FUWHFaVmpSYUg0MVJNMF82SDNYNTNIME1qMkJvazVVaFFKeFJTQkplbno3Y3czYVdqR1pleFRrSXNGU20zMUI3OWwtc0tFVzJlcWpQdkh3Tkc2ZXpmN3F3djNPby1rRlRRaEluZFdYbTlVMmEycF93WjZzVUNfU1pySWRsZVFPTXc5TEdMcGplOUNYRFFKbHh1T1NLVk8zLUlreFFXdVZwaFJ6ekxtdlQ1N1YxNFk1NmdFS0FZb1ZPWExHTWlSaUE0UG1IOU5nS1NoQXNrT1lwOXZ2Vm5WRFFjYmVfa0FsdE1yUHlPYUVVNmRJU04tNi1hb0JPcnpRWlc0cE9RNUVQenA1ZWRhaXFJdlQxME55VGZsSDFHY29rU3UwZUxlemFpcnI4WFBNWmMyTjBwblVEdzdyNnJVZlA4NXZRVWFHOXdqTXpVUzdvb1Y3cXZ0N0o2cGdfcC0zRnhSVHVMTG43VGVBS2JVZzhhS2dmU0ZidTN5Q1pud0d0aTkzTm1ZTDFxazlsdVZ5NmFNb0lJU0dVQVh6VlhvSEFFX244bjVjSEQxd0sxY3FpLU9QaWhyNHZNejJ0VTdVTDdHd01kX0lrM0VFaFQySksyZGduRkFwX3Z0VXl2TUU3NGJ3eWJoNko3X1BBWnBwbnBiZl9ma3ZkOEZKRjU4YW5KemhjZURsVU5tVVdPUkNRVGpKUQ?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
-      },
-      {
-        "headline": "“บล.กรุงศรี” มอง SET ฟื้นตัว ชู DELTA-PTTGC-KBANK หุ้นเด่นสัปดาห์นี้ - ข่าวหุ้นธุรกิจออนไลน์",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GazNYNnVCOHJjOU1sLW41ZTZsQWtXZkFRN2ptNHU2TWRQYmRmQkVEV1JSZkJuYUFkSVZEWEtqaUxuQWtRMUFQT2lkbw?oc=5",
-        "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       },
       {
         "headline": "หุ้นเด่นวันนี้ DELTA, KBANK, KTB – SET 1,415 – 1,460 จุด คาด Sideways/Up - Thunhoon",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nNFQ2S0VIbE4xTHdxWGF0ejA4V2I5Q1BWSzNjRnZIbEpENFYxNTFBb0xjWFVwcU1rY2x5dGNKMXNmVUxtbWZQSUNiSGVJZzhMZXItd3hTOEVnWDA?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
+      {
+        "headline": "CGSI มอง SET ลุ้นรีบาวด์กรอบ 1,450-1,470 จุด ชู DELTA-KBANK หุ้นเด่น - ข่าวหุ้นธุรกิจออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1YODA4Q2hEVXNCYk1idk5MNFgxLVMwUVY1VE84ejJJWFdIYjczRkNYUE9TTGJka1ZZc0ZBTE1GOUlxczY3Q25JaF9tRQ?oc=5",
+        "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       },
       {
         "headline": "KBANK ส่องหุ้นร้อน 6 ส.ค. 69 - Share2Trade",
         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRG9EZVA5ZENtZXBneDA2Q29IcnJ3ZFBYdVVOQTFadTA5N1NXcmJsclAxcjFSSkZmTVpxZEVDV2xjd2x2VFJGdThCYnFZMzNBV3Z2MjVZSnRWOUNLNFdRNHZBd3VJTXMyRnlkVUFPYzdEcl8xZUtqVlVzdVI4dHNwcEZ2YXBGZzljZVFyMzFwMVNQOW1yWnpiZUJDbzJsc0c4NkktZnlmOUhNeE41elc0dDFHOGtabk1DZ21jLUwxazhTOWswdjNDYVFRSUtBcVh5VF90WXIyWGlaQms3ZXlySC1CT192cWMxbFVTeS1abUJINk9tQzhoUWFIQjVSN1ZsaWJWMEhPYXY?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       },
       {
-        "headline": "หุ้นไทยปิดลบ 8 จุด ต่างชาติขายหนัก 7.6 พันล้าน KBANK ร่วงเกือบ 4% - Thansettakij",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QLV9QZ20xN2Y2Vmg1UzJ0S25CTnBtQXpnMWpmWEowLXFTYmNYSWZvcUZjM0RtdlpRSjFiNmYyQldxLWF4cWg4QnNsbER5M1d4Q0txSjczenpBN2hQMC1VOTR5QTFWUQ?oc=5",
+        "headline": "“บล.กรุงศรี” มอง SET ฟื้นตัว ชู DELTA-PTTGC-KBANK หุ้นเด่นสัปดาห์นี้ | ข่าวหุ้นธุรกิจ - LINE TODAY",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMkdHdFFabzNXTDltMm9kMnIyN29nSXJ2a01jY0gyLWpaRFVNN3VwUWJDbjl0Y3p0QVR6bXVnczhMd21rSG1pMW1HeGNodEl0NEZHQ29MbVdsdWRsQlR3RTZxVWp2ZFBhYk5sc2FsdVpZeHNGNFlkOUIxVF92b05LVQ?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       }
     ],
     "LOW": [
+      {
+        "headline": "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign?",
+        "url": "https://finnhub.io/api/news?id=274d635753a168d37b65ceab123d2f0aec8294b5ae314cb44a1f5bd5678e59d8",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
       {
         "headline": "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign?",
         "url": "https://finnhub.io/api/news?id=274d635753a168d37b65ceab123d2f0aec8294b5ae314cb44a1f5bd5678e59d8",
@@ -121,15 +127,15 @@
         "url": "https://finnhub.io/api/news?id=07c9973dfb39de6176c748f17b3c03cb2767a42a23b49dba5e61b269c587c5bf",
         "condition": "Margin หดต่อเนื่อง 2 ปี — ต้องพิสูจน์ว่า Pro/M&A คืน ROIC ได้ ไม่ใช่แค่ซื้อ growth",
         "detected_at": "2026-12-11T01:00:41.433496+00:00"
-      },
-      {
-        "headline": "Can Home Depot Sustain Comps Growth Despite Weak Store Traffic?",
-        "url": "https://finnhub.io/api/news?id=25e292b0073b1474371e020521ea15444b33cac1644ac611100e581d39f9a8fa",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-09T01:00:35.674369+00:00"
       }
     ],
     "COST": [
+      {
+        "headline": "Costco (COST) Stock Cools As Q1 Results Meet Tariff And Valuation Risks",
+        "url": "https://finnhub.io/api/news?id=22ba68aa46570ef61a3187b5aba500e7bad37a7af00c1f89adae832ca27d7191",
+        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
       {
         "headline": "Costco (COST) Stock Cools As Q1 Results Meet Tariff And Valuation Risks",
         "url": "https://finnhub.io/api/news?id=22ba68aa46570ef61a3187b5aba500e7bad37a7af00c1f89adae832ca27d7191",
@@ -153,15 +159,21 @@
         "url": "https://finnhub.io/api/news?id=8bfef5116c09cd237f55f525064e116ecf581e18500a75c13eebcd9ae095eb64",
         "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
         "detected_at": "2026-12-11T01:00:41.433496+00:00"
-      },
-      {
-        "headline": "Costco Wholesale Corp (NASDAQ:COST) Posts In-Line Q1 as Strong Comparable Sales and Membership Growth Drive Relief Rally",
-        "url": "https://finnhub.io/api/news?id=32c5342b54947662fbc8a161a393e615a831c622396bc7ec6dd5743bf31a7d5a",
-        "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
-        "detected_at": "2026-12-11T01:00:41.433496+00:00"
       }
     ],
     "TSM": [
+      {
+        "headline": "TSMC (TSM) Exceeds Market Returns: Some Facts to Consider",
+        "url": "https://finnhub.io/api/news?id=12232474ca1b4295d9fdb544aa07519ac61e5944dcb68fddc22021d3ec65ef52",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
+      {
+        "headline": "Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix",
+        "url": "https://finnhub.io/api/news?id=614ddb25a2f5612c1e0b14d01b8b8ba5d5ef8b58be664e821cb990e7bd30679b",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
       {
         "headline": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
         "url": "https://finnhub.io/api/news?id=442d86cfabb84002b0c2376b9667f883343aa19294cba16b7b729f720116a0cf",
@@ -179,18 +191,6 @@
         "url": "https://finnhub.io/api/news?id=4f086890dfd480d1497ba733e5737e92ac2511e54ab1ca35f45be60cd76a9dbd",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
         "detected_at": "2026-12-11T01:00:41.433496+00:00"
-      },
-      {
-        "headline": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
-        "url": "https://finnhub.io/api/news?id=7805987964c52994b31f5a6316799173c129c4ea4a2b6161996fe25b0dd0d2ec",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-11T01:00:41.433496+00:00"
-      },
-      {
-        "headline": "East Asian tech stocks: outlook, valuations, and risks",
-        "url": "https://finnhub.io/api/news?id=23eed87f8db8f118aa8eff4dc0b4614010a47db35ddaa1f5c65648dd95aeef42",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-10T04:58:03.829828+00:00"
       }
     ],
     "PG": [
@@ -249,6 +249,18 @@
     ],
     "HEI.A": [
       {
+        "headline": "Curious about Heico (HEI) Q4 Performance? Explore Wall Street Estimates for Key Metrics",
+        "url": "https://finnhub.io/api/news?id=c10e58877d8c996990310adcd5760e850fe7a74d1b9228ec7abb1114dd37480f",
+        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
+      {
+        "headline": "HEICO: A Premium Stock Worth Buying Despite The Risks",
+        "url": "https://finnhub.io/api/news?id=b47b6e7cf0df747f2965272c186f093b12ca66b6d30ecbd37fcb650df62a9d6e",
+        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
+      {
         "headline": "HEICO: A Premium Stock Worth Buying Despite The Risks",
         "url": "https://finnhub.io/api/news?id=b47b6e7cf0df747f2965272c186f093b12ca66b6d30ecbd37fcb650df62a9d6e",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
@@ -265,21 +277,15 @@
         "url": "https://finnhub.io/api/news?id=c3cfdca32e4625288139258827af1d7263ed506cbd325ffe07324096733a0819",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
         "detected_at": "2026-12-11T07:01:28.346381+00:00"
-      },
-      {
-        "headline": "Red Hot Aerospace & Defense Industries: Vinson & Elkins Partner Sebastian Tiller, Live at Nasdaq",
-        "url": "https://finnhub.io/api/news?id=c6da9377cf55914545856e3304dc215b15b110b8532e1636ef6c5afcd36119bc",
-        "condition": "พึ่งการซื้อกิจการ + goodwill 60% ของสินทรัพย์ — ถ้าหาดีลดีราคาเหมาะไม่ได้ organic อาจไม่พอประคอง growth; impairment risk ถ้าดีลพลาด",
-        "detected_at": "2026-12-11T01:00:41.433496+00:00"
-      },
-      {
-        "headline": "Is Heico Stock Worth 60 Times Earnings?",
-        "url": "https://finnhub.io/api/news?id=c3cfdca32e4625288139258827af1d7263ed506cbd325ffe07324096733a0819",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-11T01:00:41.433496+00:00"
       }
     ],
     "JNJ": [
+      {
+        "headline": "Nanobiotix (ENXTPA:NANO) Stock Leaves Valuation Unclear As Shares Jumped 404%",
+        "url": "https://finnhub.io/api/news?id=b54d0d1c45932a4d40460252b7c65775b7103e053e3b6f0bcf441f444c98ae06",
+        "condition": "Talc litigation เปิด tail risk ไม่จำกัด: มิ.ย. 2026 มี 68,000 คดีค้าง, ศาลปัด bankruptcy รอบ 3, JNJ ถอนข้อเสนอ settlement ~$7B และประกาศสู้คดี — แพ้ 2 คดีแรก + โดน verdict $1.5B (Maryland) — เป็นความเสี่ยงที่ประเมินมูลค่าไม่ได้",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
       {
         "headline": "Nanobiotix (ENXTPA:NANO) Stock Leaves Valuation Unclear As Shares Jumped 404%",
         "url": "https://finnhub.io/api/news?id=b54d0d1c45932a4d40460252b7c65775b7103e053e3b6f0bcf441f444c98ae06",
@@ -303,12 +309,6 @@
         "url": "https://finnhub.io/api/news?id=c37510078890727e57cb2e15cb9eb61a43917945af6992b41d46af2779867a78",
         "condition": "M&A พึ่งหนี้: net debt โต 2 เท่าใน 1 ปี ถ้าดีล (Intra-Cellular, Shockwave, Abiomed) ให้ ROIC ต่ำกว่าต้นทุนทุน จะกินกำไรหลายปี",
         "detected_at": "2026-12-09T01:00:35.674369+00:00"
-      },
-      {
-        "headline": "Johnson & Johnson Just Promised Double-Digit Growth. Is the Dividend King a Buy?",
-        "url": "https://finnhub.io/api/news?id=c37510078890727e57cb2e15cb9eb61a43917945af6992b41d46af2779867a78",
-        "condition": "M&A พึ่งหนี้: net debt โต 2 เท่าใน 1 ปี ถ้าดีล (Intra-Cellular, Shockwave, Abiomed) ให้ ROIC ต่ำกว่าต้นทุนทุน จะกินกำไรหลายปี",
-        "detected_at": "2026-12-09T00:35:51.399558+00:00"
       }
     ],
     "V": [
@@ -344,6 +344,12 @@
       }
     ],
     "LEN": [
+      {
+        "headline": "Did Lennar's Fall Catch You Out? What Investors Missed",
+        "url": "https://finnhub.io/api/news?id=e34a0467296772624b3f31649f9df6c11519ab0589c202aa3f7a10d0fc754c82",
+        "condition": "ผูก housing cycle + ดอกเบี้ย (macro-coupled) — ขัดเงื่อนไข \"เลี่ยง macro\"; ถ้า rate ค้างสูง margin ฟื้นช้า",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
       {
         "headline": "Did Lennar's Fall Catch You Out? What Investors Missed",
         "url": "https://finnhub.io/api/news?id=e34a0467296772624b3f31649f9df6c11519ab0589c202aa3f7a10d0fc754c82",
@@ -387,15 +393,15 @@
         "url": "https://finnhub.io/api/news?id=1a997dbcb42d20e97a75eef80f135d3ef83a8fe4c8796cbe6cbb7bd460911c0a",
         "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "What Nucor (NUE)'s Earnings Preview Means For Shareholders",
-        "url": "https://finnhub.io/api/news?id=1a997dbcb42d20e97a75eef80f135d3ef83a8fe4c8796cbe6cbb7bd460911c0a",
-        "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
-        "detected_at": "2026-12-05T01:00:38.594287+00:00"
       }
     ],
     "RBRK": [
+      {
+        "headline": "3 Cybersecurity Stocks in Focus After Principal Financial Login Outage",
+        "url": "https://finnhub.io/api/news?id=ff9858dfea554c4eff77f1b84466aecdf06f8fa2d6a41cbe48ea9b225c8522b2",
+        "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      },
       {
         "headline": "What Triggered The Move In Rubrik Stock?",
         "url": "https://finnhub.io/api/news?id=2c90be4bfbba7012b44e6dfa948faef52b4ab3610a7c75d0f2eb6db745c0618f",
@@ -419,12 +425,6 @@
         "url": "https://finnhub.io/api/news?id=5991c1005fd7058376f533f82fbc77a1b5d5ef37730b374f8dacec4f1fec642d",
         "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
-      },
-      {
-        "headline": "Cybersecurity Stocks Have Their Own Vulnerabilities",
-        "url": "https://finnhub.io/api/news?id=7f69530a1d144b8d58ed563e9d19205831cc5ef59549b13a4bb2aab822fc66ea",
-        "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
-        "detected_at": "2026-12-08T01:00:52.515568+00:00"
       }
     ],
     "ARM": [
@@ -441,12 +441,6 @@
         "url": "https://finnhub.io/api/news?id=9cb11a7147fd522f59cb6cbd4fa54b36644719d793561553af76c78ed9c539e6",
         "condition": "รายได้กระจุกตัวที่ยาตัวเดียวสูงมาก — INGREZZA เป็น 81% ของยอดขาย ถ้ามีปัญหาด้านความปลอดภัยยา (safety signal) หรือคู่แข่งออกยาใหม่ที่ดีกว่า รายได้บริษัทจะกระทบทันที",
         "detected_at": "2026-12-05T21:49:07.461586+00:00"
-      },
-      {
-        "headline": "This Biotech Stock Flashes Buy Point With Bets On Blockbuster Drug Growth, Portfolio Expansion",
-        "url": "https://finnhub.io/api/news?id=9cb11a7147fd522f59cb6cbd4fa54b36644719d793561553af76c78ed9c539e6",
-        "condition": "รายได้กระจุกตัวที่ยาตัวเดียวสูงมาก — INGREZZA เป็น 81% ของยอดขาย ถ้ามีปัญหาด้านความปลอดภัยยา (safety signal) หรือคู่แข่งออกยาใหม่ที่ดีกว่า รายได้บริษัทจะกระทบทันที",
-        "detected_at": "2026-12-05T01:00:38.594287+00:00"
       }
     ],
     "GE": [
