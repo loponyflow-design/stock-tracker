@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-11T07:01:28.346381+00:00",
+  "last_updated": "2026-12-12T01:00:36.508592+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "How Just $4,000 In Each of These 4 Dividend Stocks Generates Over $1,400 a Year",
+        "url": "https://finnhub.io/api/news?id=738cee5249c794aacb8a6da2ea2ff6e5835522432c74b4f54ae4dc42a26a524a",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-12T01:00:36.508592+00:00"
+      },
       {
         "headline": "Ares Capital (ARCC) Stock Moves -1.51%: What You Should Know",
         "url": "https://finnhub.io/api/news?id=4f83bd53691bc9e69208ad6d56c800c4a76f3daa9e99ace97fa26b6af00caca5",
@@ -23,12 +29,6 @@
       {
         "headline": "Sysco and Keurig Dr Pepper Both Yield Less Than 3%. Here’s What $12,000 in Annual Income Takes",
         "url": "https://finnhub.io/api/news?id=57d262a7c4cd438317bf8fa1e54fa2d0921674bf24a03825cd4fcb8fe71240b6",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-09T01:00:35.674369+00:00"
-      },
-      {
-        "headline": "20% Dividend Yield? Hear Me Out",
-        "url": "https://finnhub.io/api/news?id=d0eedbbe24f7172a856dab7e10a315cbed5065c5cbfd43ee79d4f9e3e929de4a",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-09T01:00:35.674369+00:00"
       }
@@ -57,12 +57,6 @@
         "url": "https://finnhub.io/api/news?id=c397e01dbc15c4f4d3467aaebcf84aac6d9c0216c91d24556430a02676a46001",
         "condition": "Brand + Scale Economies — R&D/การตลาดต่อหน่วยถูกกว่าคู่แข่ง, pricing power สม่ำเสมอ, ครองชั้นวาง retailer",
         "detected_at": "2026-12-05T01:00:38.594287+00:00"
-      },
-      {
-        "headline": "These 5 Dividend Kings Have Raised Their Payouts for a Combined 302 Years",
-        "url": "https://finnhub.io/api/news?id=3c2672640b341e1ee5e5b60a27ece5968a60bce4e157d38516a5a29b9a3c1903",
-        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
-        "detected_at": "2026-12-04T21:54:05.453977+00:00"
       }
     ],
     "GE": [
@@ -131,12 +125,6 @@
         "url": "https://finnhub.io/api/news?id=813f5855bfb17433d4e22e73fbc6131a7398f5b561f578c81e9efac1a03656ac",
         "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
-      },
-      {
-        "headline": "Visa (V) Closes $2.4 Billion Fraud Intelligence Deal To Deepen Risk Services",
-        "url": "https://finnhub.io/api/news?id=2eedf5a76fa9a17a16b28eb6c9571b76369213d481091193928df734fb4bd4ab",
-        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
-        "detected_at": "2026-12-04T21:54:05.453977+00:00"
       }
     ],
     "LEN": [
@@ -163,6 +151,14 @@
         "url": "https://finnhub.io/api/news?id=b3f7dab0f3f923498f20039f580d63e6aedb2c9d9a317408d10695b8dcf5872d",
         "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
         "detected_at": "2026-12-09T00:35:51.399558+00:00"
+      }
+    ],
+    "AVGO": [
+      {
+        "headline": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
+        "url": "https://finnhub.io/api/news?id=3008a7c0cab091c9418ee0eecadc8861c66fab169e132c5458ee73a2793c70ea",
+        "condition": "Process power ในการออกแบบชิป custom silicon — ความเชี่ยวชาญออกแบบชิป AI เฉพาะทางให้ hyperscaler แต่ละรายสร้างมาหลายปี คู่แข่งใหม่เข้ามาแทนที่ยากในระยะสั้น",
+        "detected_at": "2026-12-12T01:00:36.508592+00:00"
       }
     ]
   }
