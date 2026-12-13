@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-13T01:00:47.602122+00:00",
+  "last_updated": "2026-12-13T05:32:53.595881+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Business Development Companies Pay Some of the Highest Yields on the Market. What $200,000 Across Four of Them Pays a Month, and What Can Go Wrong",
+        "url": "https://finnhub.io/api/news?id=43cac403eb36676c5c86d8e887b1787ab060ba694bf07462cc14abb0a7f4dbf9",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-13T05:32:53.595881+00:00"
+      },
       {
         "headline": "Business Development Companies Pay Some of the Highest Yields on the Market. What $200,000 Across Four of Them Pays a Month, and What Can Go Wrong",
         "url": "https://finnhub.io/api/news?id=43cac403eb36676c5c86d8e887b1787ab060ba694bf07462cc14abb0a7f4dbf9",
@@ -23,12 +29,6 @@
       {
         "headline": "Ares Capital (ARCC) Stock Moves -1.51%: What You Should Know",
         "url": "https://finnhub.io/api/news?id=4f83bd53691bc9e69208ad6d56c800c4a76f3daa9e99ace97fa26b6af00caca5",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
-      },
-      {
-        "headline": "2 Utility Dividend Stocks That Could Add $15,000 a Year to Your Social Security Income",
-        "url": "https://finnhub.io/api/news?id=23806bf45fd64371ac3202a6a3196bfcbd1a8467c5fe1ec28bb02329cec99ece",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-11T07:01:28.346381+00:00"
       }
@@ -73,12 +73,6 @@
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSmRlTlFkNjczbkxLZ2hNU1dVQmRDNDVUb0E1aVo2bUF0ZlhHcFRaMHJhQldjcmYxbWtXV2FKYzZhWXV1VU1nYjQwVUl4bGc?oc=5",
         "condition": "PTTEP (upstream subsidiary) มี production CAGR ~6% คาดการณ์ปี 2025–2028 (Morgan Stanley Overweight target 156 บาท) — ถ้า PTTEP เดินหน้าได้ PTT ได้ประโยชน์ผ่าน dividend",
         "detected_at": "2026-12-07T01:00:38.538529+00:00"
-      },
-      {
-        "headline": "SET ปิดเช้าบวก 2 จุด รับแรงซื้อ PTT-PTTEP หนุนตลาด บ่ายแกว่งไซด์เวย์ - ข่าวหุ้นธุรกิจออนไลน์",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSmRlTlFkNjczbkxLZ2hNU1dVQmRDNDVUb0E1aVo2bUF0ZlhHcFRaMHJhQldjcmYxbWtXV2FKYzZhWXV1VU1nYjQwVUl4bGc?oc=5",
-        "condition": "PTTEP (upstream subsidiary) มี production CAGR ~6% คาดการณ์ปี 2025–2028 (Morgan Stanley Overweight target 156 บาท) — ถ้า PTTEP เดินหน้าได้ PTT ได้ประโยชน์ผ่าน dividend",
-        "detected_at": "2026-12-06T01:00:47.988336+00:00"
       }
     ],
     "RBRK": [
@@ -90,6 +84,12 @@
       }
     ],
     "V": [
+      {
+        "headline": "Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets",
+        "url": "https://finnhub.io/api/news?id=59082f5da94bb2616f783b022861f1f87f3de15a7f8f55768391e2b18aa85205",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-13T05:32:53.595881+00:00"
+      },
       {
         "headline": "Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets",
         "url": "https://finnhub.io/api/news?id=59082f5da94bb2616f783b022861f1f87f3de15a7f8f55768391e2b18aa85205",
