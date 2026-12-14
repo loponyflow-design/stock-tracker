@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T05:32:53.595881+00:00",
+  "last_updated": "2026-12-14T01:00:35.260097+00:00",
   "alerts": {
     "AAPL": [
       {
@@ -35,6 +35,18 @@
     ],
     "TSLA": [
       {
+        "headline": "Opinion: Musk “Does Not Earn His Cost of Capital,” per George Noble. Tesla’s Returns Will Decide Who’s Right",
+        "url": "https://finnhub.io/api/news?id=f375fdb702c3a590ab17ec366afe366e79c04a6a63b52439acbceacb0f8c2157",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+      },
+      {
+        "headline": "Elon Musk and JPMorgan send blunt signal to Micron stock investors",
+        "url": "https://finnhub.io/api/news?id=a5949daf93dbfed4458a01344f6a13769f52d0dda7862899f81e06f27b265a2b",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+      },
+      {
         "headline": "Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter?",
         "url": "https://finnhub.io/api/news?id=c23963ef4286bcf7cfcfbdffef40f01e835a18c40328b70a8b31b392d76f7ab3",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
@@ -51,54 +63,48 @@
         "url": "https://finnhub.io/api/news?id=6a4ca6fbaf601af3d7dabea6bf6ffc10fad89bd6d4138614c3215fcc2d288773",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-12T06:59:30.849226+00:00"
-      },
-      {
-        "headline": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
-        "url": "https://finnhub.io/api/news?id=b618f86496a0f0791fb13e3dc112187f9c750e4a93843189ff67eb7a11a5fd7b",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-12T06:59:30.849226+00:00"
-      },
-      {
-        "headline": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
-        "url": "https://finnhub.io/api/news?id=b618f86496a0f0791fb13e3dc112187f9c750e4a93843189ff67eb7a11a5fd7b",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-12T01:00:36.508592+00:00"
       }
     ],
     "KBANK": [
       {
-        "headline": "“บล.กรุงศรี” มอง SET ฟื้นตัว ชู DELTA-PTTGC-KBANK หุ้นเด่นสัปดาห์นี้ - ข่าวหุ้นธุรกิจออนไลน์",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GazNYNnVCOHJjOU1sLW41ZTZsQWtXZkFRN2ptNHU2TWRQYmRmQkVEV1JSZkJuYUFkSVZEWEtqaUxuQWtRMUFQT2lkbw?oc=5",
+        "headline": "ส่อง 5 หุ้นต่างชาติขายสุทธิผ่าน NVDR พบ KBANK สูงสุด 304 ล้านบาท - ข่าวหุ้นธุรกิจออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42RDZsbWo5alI5WkZWcWJEV0VyRGdfOU1JalBsejBXQnhkZ0RDNW9GZlY3UUVYdmk3MFR4ejBwbzFndFg5UlY2am01MA?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
       },
       {
         "headline": "SET พลิกบวกโค้งสุดท้าย หุ้นแบงก์ KTB TTB KBANK พยุงตลาด \n\n#หุ้น #หุ้นไทย #ktb #KBANK #ttb - Facebook",
         "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxOZXVZRlhfVGl0c1dYcHgzSXBJZC0zOG90R3R3MFFZYlhkRXNGYXhORTV6MGRaVEc0UVZ1c1ZvX1hfcVViYk5JUmstR0ZRb0pQUklWNkloazBVU3M5YXlBV1puWHQwZktpVmVVbHhjS0tkOUJicXNiWUh2X0EyblZ4RmlBbTcyME4tazlmQjh4aWxzdUlLNnZhLWwyb1ZfOW10TGgxUHRqb0d2cGdXbk05ZUtmM2VGRC00V3FUWHFaVmpSYUg0MVJNMF82SDNYNTNIME1qMkJvazVVaFFKeFJTQkplbno3Y3czYVdqR1pleFRrSXNGU20zMUI3OWwtc0tFVzJlcWpQdkh3Tkc2ZXpmN3F3djNPby1rRlRRaEluZFdYbTlVMmEycF93WjZzVUNfU1pySWRsZVFPTXc5TEdMcGplOUNYRFFKbHh1T1NLVk8zLUlreFFXdVZwaFJ6ekxtdlQ1N1YxNFk1NmdFS0FZb1ZPWExHTWlSaUE0UG1IOU5nS1NoQXNrT1lwOXZ2Vm5WRFFjYmVfa0FsdE1yUHlPYUVVNmRJU04tNi1hb0JPcnpRWlc0cE9RNUVQenA1ZWRhaXFJdlQxME55VGZsSDFHY29rU3UwZUxlemFpcnI4WFBNWmMyTjBwblVEdzdyNnJVZlA4NXZRVWFHOXdqTXpVUzdvb1Y3cXZ0N0o2cGdfcC0zRnhSVHVMTG43VGVBS2JVZzhhS2dmU0ZidTN5Q1pud0d0aTkzTm1ZTDFxazlsdVZ5NmFNb0lJU0dVQVh6VlhvSEFFX244bjVjSEQxd0sxY3FpLU9QaWhyNHZNejJ0VTdVTDdHd01kX0lrM0VFaFQySksyZGduRkFwX3Z0VXl2TUU3NGJ3eWJoNko3X1BBWnBwbnBiZl9ma3ZkOEZKRjU4YW5KemhjZURsVU5tVVdPUkNRVGpKUQ?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
       },
       {
         "headline": "KBANK ส่องหุ้นร้อน 6 ส.ค. 69 - Share2Trade",
         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRG9EZVA5ZENtZXBneDA2Q29IcnJ3ZFBYdVVOQTFadTA5N1NXcmJsclAxcjFSSkZmTVpxZEVDV2xjd2x2VFJGdThCYnFZMzNBV3Z2MjVZSnRWOUNLNFdRNHZBd3VJTXMyRnlkVUFPYzdEcl8xZUtqVlVzdVI4dHNwcEZ2YXBGZzljZVFyMzFwMVNQOW1yWnpiZUJDbzJsc0c4NkktZnlmOUhNeE41elc0dDFHOGtabk1DZ21jLUwxazhTOWswdjNDYVFRSUtBcVh5VF90WXIyWGlaQms3ZXlySC1CT192cWMxbFVTeS1abUJINk9tQzhoUWFIQjVSN1ZsaWJWMEhPYXY?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
       },
       {
         "headline": "หุ้นไทยวันนี้ร่วงหนัก 35.29 จุด ขายบิ๊กแคป KBANK-KTB-DELTA - Thunhoon",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92eFlwNkZHLUd5R2hoMUh4TDV3MHVGZkZoN3BKYXBRRDRSWGU5ck9GVHRhS2NRa01sY1NNeEZHU3pHRmZ2OXVIUmlMN0pmZEpuQjVndk85cmVNOTlDOVMwcV9DZUZ1Zw?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
       },
       {
-        "headline": "SET พลิกบวกโค้งสุดท้าย หุ้นแบงก์ KTB TTB KBANK พยุงตลาด \n\n#หุ้น #หุ้นไทย #ktb #KBANK #ttb - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxOZXVZRlhfVGl0c1dYcHgzSXBJZC0zOG90R3R3MFFZYlhkRXNGYXhORTV6MGRaVEc0UVZ1c1ZvX1hfcVViYk5JUmstR0ZRb0pQUklWNkloazBVU3M5YXlBV1puWHQwZktpVmVVbHhjS0tkOUJicXNiWUh2X0EyblZ4RmlBbTcyME4tazlmQjh4aWxzdUlLNnZhLWwyb1ZfOW10TGgxUHRqb0d2cGdXbk05ZUtmM2VGRC00V3FUWHFaVmpSYUg0MVJNMF82SDNYNTNIME1qMkJvazVVaFFKeFJTQkplbno3Y3czYVdqR1pleFRrSXNGU20zMUI3OWwtc0tFVzJlcWpQdkh3Tkc2ZXpmN3F3djNPby1rRlRRaEluZFdYbTlVMmEycF93WjZzVUNfU1pySWRsZVFPTXc5TEdMcGplOUNYRFFKbHh1T1NLVk8zLUlreFFXdVZwaFJ6ekxtdlQ1N1YxNFk1NmdFS0FZb1ZPWExHTWlSaUE0UG1IOU5nS1NoQXNrT1lwOXZ2Vm5WRFFjYmVfa0FsdE1yUHlPYUVVNmRJU04tNi1hb0JPcnpRWlc0cE9RNUVQenA1ZWRhaXFJdlQxME55VGZsSDFHY29rU3UwZUxlemFpcnI4WFBNWmMyTjBwblVEdzdyNnJVZlA4NXZRVWFHOXdqTXpVUzdvb1Y3cXZ0N0o2cGdfcC0zRnhSVHVMTG43VGVBS2JVZzhhS2dmU0ZidTN5Q1pud0d0aTkzTm1ZTDFxazlsdVZ5NmFNb0lJU0dVQVh6VlhvSEFFX244bjVjSEQxd0sxY3FpLU9QaWhyNHZNejJ0VTdVTDdHd01kX0lrM0VFaFQySksyZGduRkFwX3Z0VXl2TUU3NGJ3eWJoNko3X1BBWnBwbnBiZl9ma3ZkOEZKRjU4YW5KemhjZURsVU5tVVdPUkNRVGpKUQ?oc=5",
+        "headline": "“บล.กรุงศรี” มอง SET ฟื้นตัว ชู DELTA-PTTGC-KBANK หุ้นเด่นสัปดาห์นี้ - ข่าวหุ้นธุรกิจออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GazNYNnVCOHJjOU1sLW41ZTZsQWtXZkFRN2ptNHU2TWRQYmRmQkVEV1JSZkJuYUFkSVZEWEtqaUxuQWtRMUFQT2lkbw?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-13T01:00:47.602122+00:00"
+        "detected_at": "2026-12-13T05:32:53.595881+00:00"
       }
     ],
     "LOW": [
       {
+        "headline": "Lowe’s AI Shoppers “Convert Three Times More,” Says Its CEO. Home Depot Has Catching Up to Do",
+        "url": "https://finnhub.io/api/news?id=be299aa69cb23b8f3b7f9d82663d757b135cb78437a33e70a0dd652fed076ef4",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+      },
+      {
         "headline": "Jim Cramer Just Sold Home Depot Stock at a 12% Loss",
         "url": "https://finnhub.io/api/news?id=871f95982d97aaa1350c6fba07bb5d884f14281672f897b91bb225022d21abc4",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
@@ -121,12 +127,6 @@
         "url": "https://finnhub.io/api/news?id=21d6c18842e8ef81cc2acb67e94c6e7bb846593c747cebdeeccbc3cfe3f8ce40",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
         "detected_at": "2026-12-13T01:00:47.602122+00:00"
-      },
-      {
-        "headline": "Home Depot Valuation Looks Expensive: Opportunity or Warning Sign?",
-        "url": "https://finnhub.io/api/news?id=274d635753a168d37b65ceab123d2f0aec8294b5ae314cb44a1f5bd5678e59d8",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       }
     ],
     "COST": [
@@ -163,6 +163,12 @@
     ],
     "TSM": [
       {
+        "headline": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027",
+        "url": "https://finnhub.io/api/news?id=008b94ee5648a10ae82583418494c0ea7ab3795aa6bbe3d042976a78e11a3f75",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+      },
+      {
         "headline": "A Taiwan Crisis Means “a $10 Trillion GDP Loss,” per a Hard Fork Guest. TSMC Holders Own That Risk",
         "url": "https://finnhub.io/api/news?id=fb8237b5acb0752e8fdbfe1c89fd3cf27fe94ec6750d43768a9253ff9dcc7460",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
@@ -185,15 +191,15 @@
         "url": "https://finnhub.io/api/news?id=614ddb25a2f5612c1e0b14d01b8b8ba5d5ef8b58be664e821cb990e7bd30679b",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
         "detected_at": "2026-12-12T06:59:30.849226+00:00"
-      },
-      {
-        "headline": "Lam Research Lost 16% in a Week. Citi Still Sees 88% Upside From Here",
-        "url": "https://finnhub.io/api/news?id=442d86cfabb84002b0c2376b9667f883343aa19294cba16b7b729f720116a0cf",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-12T01:00:36.508592+00:00"
       }
     ],
     "PG": [
+      {
+        "headline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
+        "url": "https://finnhub.io/api/news?id=dc96d356e84106632b4dacaa456e5f8a0a2869140edd9f8823a795777171b255",
+        "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+      },
       {
         "headline": "The 2 Best Dividend Stocks to Buy Now and Hold Forever",
         "url": "https://finnhub.io/api/news?id=2040762b757c85c6560d39e36c8539ec995290231b80feb76ff452dfc21a5058",
@@ -263,6 +269,12 @@
     ],
     "JNJ": [
       {
+        "headline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
+        "url": "https://finnhub.io/api/news?id=dc96d356e84106632b4dacaa456e5f8a0a2869140edd9f8823a795777171b255",
+        "condition": "M&A พึ่งหนี้: net debt โต 2 เท่าใน 1 ปี ถ้าดีล (Intra-Cellular, Shockwave, Abiomed) ให้ ROIC ต่ำกว่าต้นทุนทุน จะกินกำไรหลายปี",
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+      },
+      {
         "headline": "Johnson & Johnson reports deep, durable responses with DARZALEX FASPRO (daratumumab and hyaluronidase-fihj)-based quadruplet regimen in newly diagnosed multiple myeloma after nearly seven years of follow up",
         "url": "https://finnhub.io/api/news?id=c17cea71de6f57e177f6df2358d61c4de2733d04a2c3fd58f8cae19e73a72dc8",
         "condition": "DARZALEX = 15% ของรายได้ patent หมด US ปี 2029 — อยู่ในกรอบเวลาถือ 3 ปีพอดี เป็น revenue cliff ก้อนใหญ่ที่ biosimilar จะเข้ามากัด",
@@ -285,12 +297,6 @@
         "url": "https://finnhub.io/api/news?id=b54d0d1c45932a4d40460252b7c65775b7103e053e3b6f0bcf441f444c98ae06",
         "condition": "Talc litigation เปิด tail risk ไม่จำกัด: มิ.ย. 2026 มี 68,000 คดีค้าง, ศาลปัด bankruptcy รอบ 3, JNJ ถอนข้อเสนอ settlement ~$7B และประกาศสู้คดี — แพ้ 2 คดีแรก + โดน verdict $1.5B (Maryland) — เป็นความเสี่ยงที่ประเมินมูลค่าไม่ได้",
         "detected_at": "2026-12-12T01:00:36.508592+00:00"
-      },
-      {
-        "headline": "Johnson & Johnson receives FDA approval for TALVEY (talquetamab-tgvs) plus DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), the first and only GPRC5D-targeted regimen, as early as second-line relapsed or refractory multiple myeloma",
-        "url": "https://finnhub.io/api/news?id=c2031583bdcd1494e230dc0248d7a4a38f79046a8733c2872414d83a3885b513",
-        "condition": "DARZALEX = 15% ของรายได้ patent หมด US ปี 2029 — อยู่ในกรอบเวลาถือ 3 ปีพอดี เป็น revenue cliff ก้อนใหญ่ที่ biosimilar จะเข้ามากัด",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
       }
     ],
     "V": [
@@ -443,6 +449,14 @@
         "url": "https://finnhub.io/api/news?id=dae217ffe265c89ec8c7ffcbcd459edacc46d8c0756f3f51b9a29f6691ac2932",
         "condition": "รายได้ AI กระจุกตัวที่ลูกค้า 6 รายหลัก (hyperscaler) — ถ้าลูกค้ารายใหญ่ 2-3 รายชะลอ capex พร้อมกัน guidance ที่ตั้งไว้สูงมากจะพลาดทันที",
         "detected_at": "2026-12-10T01:00:46.932704+00:00"
+      }
+    ],
+    "KO": [
+      {
+        "headline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
+        "url": "https://finnhub.io/api/news?id=dc96d356e84106632b4dacaa456e5f8a0a2869140edd9f8823a795777171b255",
+        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
       }
     ]
   }
