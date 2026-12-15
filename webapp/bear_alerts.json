@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-14T01:00:35.260097+00:00",
+  "last_updated": "2026-12-15T01:00:38.714666+00:00",
   "alerts": {
     "AAPL": [
+      {
+        "headline": "Apple Inks First Offshore Wind Deal, Trailing Microsoft, Alphabet and Amazon",
+        "url": "https://finnhub.io/api/news?id=028ce14b48e9ed84d39db663e3d98e6028ad2a638ef831014fb0607a1cfd5ea2",
+        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
+      },
       {
         "headline": "Warren Buffett Called Apple ‘a Better Business Than Any We Own,’ Then Sold 75% of It. Here’s What That Sale Cost Berkshire as AAPL Stock Hits $5 Trillion.",
         "url": "https://finnhub.io/api/news?id=c311bd126a0e917a20572542c5576a3a2457575088b78fa8d88d3d60e1e170fb",
@@ -25,15 +31,21 @@
         "url": "https://finnhub.io/api/news?id=425abf721ba2f689477033f8c00e4d05ac04afe6d6e052e4d10f869761338e9d",
         "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
         "detected_at": "2026-12-13T01:00:47.602122+00:00"
-      },
-      {
-        "headline": "Gemini “Has Reached More Retail Consumers” Than Any Other Model, per Sebastian Mallaby. OpenAI Can’t Match Alphabet’s Reach",
-        "url": "https://finnhub.io/api/news?id=75ca32b30111594ae85336d19bef3ef0e6b2c68d2bddac5dbe09c91041ff8d97",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-12-13T01:00:47.602122+00:00"
       }
     ],
     "TSLA": [
+      {
+        "headline": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
+        "url": "https://finnhub.io/api/news?id=cecaf73c57a8eb044ae63a7cdf50ee3eac6e8fbc1bfcc9915c8afae6c8d415d3",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
+      },
+      {
+        "headline": "Elon Musk Calls Nvidia's Chips \"the Best.\" So Why Is He Building His Own?",
+        "url": "https://finnhub.io/api/news?id=e20c612978a2e26e42280bdb724f76ebdd194de0c36475ce97c32487aacfc783",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
+      },
       {
         "headline": "Opinion: Musk “Does Not Earn His Cost of Capital,” per George Noble. Tesla’s Returns Will Decide Who’s Right",
         "url": "https://finnhub.io/api/news?id=f375fdb702c3a590ab17ec366afe366e79c04a6a63b52439acbceacb0f8c2157",
@@ -51,50 +63,38 @@
         "url": "https://finnhub.io/api/news?id=c23963ef4286bcf7cfcfbdffef40f01e835a18c40328b70a8b31b392d76f7ab3",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-13T05:32:53.595881+00:00"
-      },
-      {
-        "headline": "Musk: AI Has Been in “Recursive Self-Improvement for a While.” That Keeps Nvidia’s Biggest Customers Spending",
-        "url": "https://finnhub.io/api/news?id=d173bd33c50e0a2b75cee48938301f8bb3f47d74e14e5f3346e205b0403ff57d",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
-      },
-      {
-        "headline": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off.",
-        "url": "https://finnhub.io/api/news?id=6a4ca6fbaf601af3d7dabea6bf6ffc10fad89bd6d4138614c3215fcc2d288773",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       }
     ],
     "KBANK": [
       {
-        "headline": "ส่อง 5 หุ้นต่างชาติขายสุทธิผ่าน NVDR พบ KBANK สูงสุด 304 ล้านบาท - ข่าวหุ้นธุรกิจออนไลน์",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42RDZsbWo5alI5WkZWcWJEV0VyRGdfOU1JalBsejBXQnhkZ0RDNW9GZlY3UUVYdmk3MFR4ejBwbzFndFg5UlY2am01MA?oc=5",
+        "headline": "CGSI คาด SET ลุ้นฟื้นกรอบ 1,430-1,455 จุด รับหุ้นเทคฯสหรัฐ รีบาวด์ ชู DELTA-KBANK - ข่าวหุ้นธุรกิจออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE82Q2N5WFZqZVFwaVRpVTZCSDUwQVJtYS1uZzQ5T2RlTmp4M1hJcjJCRk41cmh3ajRfenY5S0ZIaHhtakZaaHd1dUNVaw?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
       },
       {
-        "headline": "SET พลิกบวกโค้งสุดท้าย หุ้นแบงก์ KTB TTB KBANK พยุงตลาด \n\n#หุ้น #หุ้นไทย #ktb #KBANK #ttb - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMixgVBVV95cUxOZXVZRlhfVGl0c1dYcHgzSXBJZC0zOG90R3R3MFFZYlhkRXNGYXhORTV6MGRaVEc0UVZ1c1ZvX1hfcVViYk5JUmstR0ZRb0pQUklWNkloazBVU3M5YXlBV1puWHQwZktpVmVVbHhjS0tkOUJicXNiWUh2X0EyblZ4RmlBbTcyME4tazlmQjh4aWxzdUlLNnZhLWwyb1ZfOW10TGgxUHRqb0d2cGdXbk05ZUtmM2VGRC00V3FUWHFaVmpSYUg0MVJNMF82SDNYNTNIME1qMkJvazVVaFFKeFJTQkplbno3Y3czYVdqR1pleFRrSXNGU20zMUI3OWwtc0tFVzJlcWpQdkh3Tkc2ZXpmN3F3djNPby1rRlRRaEluZFdYbTlVMmEycF93WjZzVUNfU1pySWRsZVFPTXc5TEdMcGplOUNYRFFKbHh1T1NLVk8zLUlreFFXdVZwaFJ6ekxtdlQ1N1YxNFk1NmdFS0FZb1ZPWExHTWlSaUE0UG1IOU5nS1NoQXNrT1lwOXZ2Vm5WRFFjYmVfa0FsdE1yUHlPYUVVNmRJU04tNi1hb0JPcnpRWlc0cE9RNUVQenA1ZWRhaXFJdlQxME55VGZsSDFHY29rU3UwZUxlemFpcnI4WFBNWmMyTjBwblVEdzdyNnJVZlA4NXZRVWFHOXdqTXpVUzdvb1Y3cXZ0N0o2cGdfcC0zRnhSVHVMTG43VGVBS2JVZzhhS2dmU0ZidTN5Q1pud0d0aTkzTm1ZTDFxazlsdVZ5NmFNb0lJU0dVQVh6VlhvSEFFX244bjVjSEQxd0sxY3FpLU9QaWhyNHZNejJ0VTdVTDdHd01kX0lrM0VFaFQySksyZGduRkFwX3Z0VXl2TUU3NGJ3eWJoNko3X1BBWnBwbnBiZl9ma3ZkOEZKRjU4YW5KemhjZURsVU5tVVdPUkNRVGpKUQ?oc=5",
+        "headline": "KBANK ปันผลระหว่างกาล 2 บาท\n\n#KBANK #ปันผล #หุ้นไทย #หุ้น #set - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOSktMVncwYk01d09Ed2pwczEwWjBZWTlwVlBrQXVwOTlzUWVRQVVXLXkxVFdzaHlxREM3VmU3UDVjNW1pU1VnMzNURWU5VkdaTElaRFVuLXMtRzNGellfOFRQSmlGZHJyc1FMWnplUThxc2FsdlhLRDVNZXlyS1dKcG5RZlRmaWRmTGdLMFhxQmVzRUJneDEyNUMyY0NUM3BFbk1Bd2s1aVAxU19RcFc0dWhpaGZKdFlxeTJULU42TVVkYTRmV2lTcmlFZGxERW44c1AxQXktNUhac1lBQVpGSUhEdzdZdmFIZ1FfVmw4ejVmQlI3U2VJZFctcFFoLXU1QjZ3U3RHVjZENk9GWEV3OVlSSzZoTV8zZWZkSloxN1ktTlFzVVhkLUhySWh2S1FDdWZyT2lYN3k5aFJhUW1pT01QS29uV1B2THlZS213MThTS0Zhd0k0Mzh1ZkxaM0syLW9hTExnbkFHb2d4RkE3TTNxZnhtemRURWdtTFVpNU41N1BITS1ndmplR2RUTHBBbHh0VGhvOUR5dmxCN0locFg1WldRakxnU0pCTTVabS1Dc2REQl92NWdBelpmcXI2a0pYT0ZjWVRQMnE2UzFRZnR4eFRnOFFLZzMyZ1R1Qy1IbnhYNG5vMEhMaW5XbV9nSjNmVDFleHh6N184OWt3OGZ4MzFmWlN3bXZRaWFfczIxbnlmRDRsM2tLcE1iM2VWQmUwS2R3?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
+      },
+      {
+        "headline": "หุ้นไทยวันนี้พลิกเป็นบวก 1.15 จุด ซื้อ KBANK-TRUE ขาย DELTA - Thunhoon",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0R2x0VjZFcC0xdDFoSlZQRDdUeUhrbV95OTEzRXBlVDJHa3c3dk4ySlBTZHZzaXZab2JKLUxCbHBfdWl2Q1owdFkzNFVMdXM0QWswa0RBRWRsb3l4RmhMWXVRMU1oYzg?oc=5",
+        "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
       },
       {
         "headline": "KBANK ส่องหุ้นร้อน 6 ส.ค. 69 - Share2Trade",
         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRG9EZVA5ZENtZXBneDA2Q29IcnJ3ZFBYdVVOQTFadTA5N1NXcmJsclAxcjFSSkZmTVpxZEVDV2xjd2x2VFJGdThCYnFZMzNBV3Z2MjVZSnRWOUNLNFdRNHZBd3VJTXMyRnlkVUFPYzdEcl8xZUtqVlVzdVI4dHNwcEZ2YXBGZzljZVFyMzFwMVNQOW1yWnpiZUJDbzJsc0c4NkktZnlmOUhNeE41elc0dDFHOGtabk1DZ21jLUwxazhTOWswdjNDYVFRSUtBcVh5VF90WXIyWGlaQms3ZXlySC1CT192cWMxbFVTeS1abUJINk9tQzhoUWFIQjVSN1ZsaWJWMEhPYXY?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
       },
       {
-        "headline": "หุ้นไทยวันนี้ร่วงหนัก 35.29 จุด ขายบิ๊กแคป KBANK-KTB-DELTA - Thunhoon",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92eFlwNkZHLUd5R2hoMUh4TDV3MHVGZkZoN3BKYXBRRDRSWGU5ck9GVHRhS2NRa01sY1NNeEZHU3pHRmZ2OXVIUmlMN0pmZEpuQjVndk85cmVNOTlDOVMwcV9DZUZ1Zw?oc=5",
+        "headline": "ส่อง 5 หุ้นต่างชาติขายสุทธิผ่าน NVDR พบ KBANK สูงสุด 304 ล้านบาท - ข่าวหุ้นธุรกิจออนไลน์",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE42RDZsbWo5alI5WkZWcWJEV0VyRGdfOU1JalBsejBXQnhkZ0RDNW9GZlY3UUVYdmk3MFR4ejBwbzFndFg5UlY2am01MA?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
         "detected_at": "2026-12-14T01:00:35.260097+00:00"
-      },
-      {
-        "headline": "“บล.กรุงศรี” มอง SET ฟื้นตัว ชู DELTA-PTTGC-KBANK หุ้นเด่นสัปดาห์นี้ - ข่าวหุ้นธุรกิจออนไลน์",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GazNYNnVCOHJjOU1sLW41ZTZsQWtXZkFRN2ptNHU2TWRQYmRmQkVEV1JSZkJuYUFkSVZEWEtqaUxuQWtRMUFQT2lkbw?oc=5",
-        "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
       }
     ],
     "LOW": [
@@ -195,6 +195,12 @@
     ],
     "PG": [
       {
+        "headline": "Clorox Is Up 11% in 2026: Is Its Dividend Still Worth Buying?",
+        "url": "https://finnhub.io/api/news?id=f68829cb4d63e8e2299f291428ffd4e36eb99bd0bba7205d515280273eff5ea8",
+        "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
+      },
+      {
         "headline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
         "url": "https://finnhub.io/api/news?id=dc96d356e84106632b4dacaa456e5f8a0a2869140edd9f8823a795777171b255",
         "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
@@ -205,12 +211,6 @@
         "url": "https://finnhub.io/api/news?id=2040762b757c85c6560d39e36c8539ec995290231b80feb76ff452dfc21a5058",
         "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
         "detected_at": "2026-12-08T01:00:52.515568+00:00"
-      },
-      {
-        "headline": "Dividend Yield vs. Dividend Growth: Which Matters More in Retirement?",
-        "url": "https://finnhub.io/api/news?id=fd37682863c515087f4e25e5b7c90ab0e662798cd716102973d130989b62062a",
-        "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
-        "detected_at": "2026-12-07T01:00:38.538529+00:00"
       }
     ],
     "ABBV": [
@@ -419,6 +419,12 @@
     ],
     "UNH": [
       {
+        "headline": "UnitedHealth's Medicaid Exposure: Could Funding Gaps Squeeze Margins?",
+        "url": "https://finnhub.io/api/news?id=86768a860f73e53107938dd1744d49e9879a203977071c3023d5fd6c000314ad",
+        "condition": "Medical cost trend ควบคุมยาก — FY2025 พิสูจน์ว่าต้นทุนพุ่งเกินคาดได้เร็ว กดกำไรทันที (operating −41%); earnings predictability ต่ำกว่าที่เคยเชื่อ",
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
+      },
+      {
         "headline": "How Humana's Increased Reinsurance Use Is Improving Capital Efficiency",
         "url": "https://finnhub.io/api/news?id=b92b7caedbede595784b90036aa28802a6373eba511881bb2ec0e41d5e44bd33",
         "condition": "Medical cost trend ควบคุมยาก — FY2025 พิสูจน์ว่าต้นทุนพุ่งเกินคาดได้เร็ว กดกำไรทันที (operating −41%); earnings predictability ต่ำกว่าที่เคยเชื่อ",
@@ -457,6 +463,22 @@
         "url": "https://finnhub.io/api/news?id=dc96d356e84106632b4dacaa456e5f8a0a2869140edd9f8823a795777171b255",
         "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
         "detected_at": "2026-12-14T01:00:35.260097+00:00"
+      }
+    ],
+    "BRK.B": [
+      {
+        "headline": "Berkshire Hathaway: BNSF Vs. Every Class I Railroad Using Buffett's Framework",
+        "url": "https://finnhub.io/api/news?id=6adbf9c6bec6c315d51732837a8955ae0ab9a1881093c82639a77b0dc289ae84",
+        "condition": "net earnings noisy จาก mark-to-market — ต้องเข้าใจว่าดู operating earnings; พอร์ตกระจุกที่ Apple",
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
+      }
+    ],
+    "NBIX": [
+      {
+        "headline": "Neurocrine Biosciences: The Market May Be Underestimating Its Potential",
+        "url": "https://finnhub.io/api/news?id=126a6add251d7e461b5f9d818480b0a26ef4df7e130ebd1c5834a0f536502f1c",
+        "condition": "รายได้กระจุกตัวที่ยาตัวเดียวสูงมาก — INGREZZA เป็น 81% ของยอดขาย ถ้ามีปัญหาด้านความปลอดภัยยา (safety signal) หรือคู่แข่งออกยาใหม่ที่ดีกว่า รายได้บริษัทจะกระทบทันที",
+        "detected_at": "2026-12-15T01:00:38.714666+00:00"
       }
     ]
   }
