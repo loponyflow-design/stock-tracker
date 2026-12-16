@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T01:00:38.714666+00:00",
+  "last_updated": "2026-12-16T01:00:46.348854+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -61,14 +61,6 @@
         "detected_at": "2026-12-10T01:00:46.932704+00:00"
       }
     ],
-    "PTT": [
-      {
-        "headline": "SET ปิดเช้าบวก 2 จุด รับแรงซื้อ PTT-PTTEP หนุนตลาด บ่ายแกว่งไซด์เวย์ - ข่าวหุ้นธุรกิจออนไลน์",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vSmRlTlFkNjczbkxLZ2hNU1dVQmRDNDVUb0E1aVo2bUF0ZlhHcFRaMHJhQldjcmYxbWtXV2FKYzZhWXV1VU1nYjQwVUl4bGc?oc=5",
-        "condition": "PTTEP (upstream subsidiary) มี production CAGR ~6% คาดการณ์ปี 2025–2028 (Morgan Stanley Overweight target 156 บาท) — ถ้า PTTEP เดินหน้าได้ PTT ได้ประโยชน์ผ่าน dividend",
-        "detected_at": "2026-12-08T01:00:52.515568+00:00"
-      }
-    ],
     "RBRK": [
       {
         "headline": "Inspira Enterprise Partners with Rubrik to Scale and Speed Organizations' Cyber Resilience",
@@ -101,12 +93,6 @@
         "url": "https://finnhub.io/api/news?id=59082f5da94bb2616f783b022861f1f87f3de15a7f8f55768391e2b18aa85205",
         "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
         "detected_at": "2026-12-12T06:59:30.849226+00:00"
-      },
-      {
-        "headline": "Visa vs. Mastercard pairs trade spread: valuation, quality, and momentum compared",
-        "url": "https://finnhub.io/api/news?id=813f5855bfb17433d4e22e73fbc6131a7398f5b561f578c81e9efac1a03656ac",
-        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
-        "detected_at": "2026-12-09T01:00:35.674369+00:00"
       }
     ],
     "LEN": [
@@ -121,18 +107,6 @@
         "url": "https://finnhub.io/api/news?id=8fe2cdbe3f32b8c116febcdd6a657d215c139a083b9513de71cd8bd2a1730268",
         "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
         "detected_at": "2026-12-11T01:00:41.433496+00:00"
-      },
-      {
-        "headline": "The Housing Market Is Struggling, but These 3 Homebuilder Stocks Keep Raising Their Dividends",
-        "url": "https://finnhub.io/api/news?id=b3f7dab0f3f923498f20039f580d63e6aedb2c9d9a317408d10695b8dcf5872d",
-        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
-        "detected_at": "2026-12-09T01:00:35.674369+00:00"
-      },
-      {
-        "headline": "The Housing Market Is Struggling, but These 3 Homebuilder Stocks Keep Raising Their Dividends",
-        "url": "https://finnhub.io/api/news?id=b3f7dab0f3f923498f20039f580d63e6aedb2c9d9a317408d10695b8dcf5872d",
-        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
-        "detected_at": "2026-12-09T00:35:51.399558+00:00"
       }
     ],
     "AVGO": [
