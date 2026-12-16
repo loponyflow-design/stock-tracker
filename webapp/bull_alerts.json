@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-16T01:00:46.348854+00:00",
+  "last_updated": "2026-12-16T22:07:17.199008+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Hercules Capital Is Down 20% in 2026. Is Its Dividend Yield a Bargain Now?",
+        "url": "https://finnhub.io/api/news?id=3e2f15441b1de712ee9afa602947a9a05e4fafee221056af2ce1c014489fec2a",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-16T22:07:17.199008+00:00"
+      },
+      {
+        "headline": "This 10.4%-Yielding Dividend Stock Trades Below Book Value -- and the Fed Just Handed It a 2027 Tailwind",
+        "url": "https://finnhub.io/api/news?id=0dbe4b63f6538b0de1769f32946f771b57a3d886f5dc9502aa1096ba6d235d19",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-16T22:07:17.199008+00:00"
+      },
       {
         "headline": "Business Development Companies Pay Some of the Highest Yields on the Market. What $200,000 Across Four of Them Pays a Month, and What Can Go Wrong",
         "url": "https://finnhub.io/api/news?id=43cac403eb36676c5c86d8e887b1787ab060ba694bf07462cc14abb0a7f4dbf9",
@@ -19,18 +31,6 @@
         "url": "https://finnhub.io/api/news?id=738cee5249c794aacb8a6da2ea2ff6e5835522432c74b4f54ae4dc42a26a524a",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-12T06:59:30.849226+00:00"
-      },
-      {
-        "headline": "How Just $4,000 In Each of These 4 Dividend Stocks Generates Over $1,400 a Year",
-        "url": "https://finnhub.io/api/news?id=738cee5249c794aacb8a6da2ea2ff6e5835522432c74b4f54ae4dc42a26a524a",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-12T01:00:36.508592+00:00"
-      },
-      {
-        "headline": "Ares Capital (ARCC) Stock Moves -1.51%: What You Should Know",
-        "url": "https://finnhub.io/api/news?id=4f83bd53691bc9e69208ad6d56c800c4a76f3daa9e99ace97fa26b6af00caca5",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
       }
     ],
     "PG": [
@@ -121,6 +121,22 @@
         "url": "https://finnhub.io/api/news?id=3008a7c0cab091c9418ee0eecadc8861c66fab169e132c5458ee73a2793c70ea",
         "condition": "Process power ในการออกแบบชิป custom silicon — ความเชี่ยวชาญออกแบบชิป AI เฉพาะทางให้ hyperscaler แต่ละรายสร้างมาหลายปี คู่แข่งใหม่เข้ามาแทนที่ยากในระยะสั้น",
         "detected_at": "2026-12-12T01:00:36.508592+00:00"
+      }
+    ],
+    "ABBV": [
+      {
+        "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Payouts for 50+ Years",
+        "url": "https://finnhub.io/api/news?id=6fbc1202b64cd16a741b3e5d2132e07cd5641deedccdd9438082bc2f919a2133",
+        "condition": "demand ยาทน recession (คนป่วยต้องรักษา) — ตรงสไตล์ \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\"",
+        "detected_at": "2026-12-16T22:07:17.199008+00:00"
+      }
+    ],
+    "STZ": [
+      {
+        "headline": "Constellation Brands (STZ) Stock Looks Reasonable With Earnings In Focus",
+        "url": "https://finnhub.io/api/news?id=e44775fdd25bd3df8e602f7e73b3c22bf5ab6d0c412cfe02f9196e31002a67fe",
+        "condition": "Brand power ที่ลูกค้าเหนียวแน่นในกลุ่มเบียร์นำเข้า — Modelo แซง Bud Light ขึ้นเป็นเบียร์ขายดีสุดในสหรัฐฯ มาหลายปี ความภักดีต่อแบรนด์ในกลุ่มผู้บริโภคเบียร์นำเข้าสูง เปลี่ยนพฤติกรรมยาก",
+        "detected_at": "2026-12-16T22:07:17.199008+00:00"
       }
     ]
   }
