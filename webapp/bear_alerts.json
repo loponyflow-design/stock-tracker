@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T22:07:17.199008+00:00",
+  "last_updated": "2026-12-17T01:00:42.021533+00:00",
   "alerts": {
     "AAPL": [
       {
@@ -35,6 +35,18 @@
     ],
     "TSLA": [
       {
+        "headline": "Did Robotaxi Competition Just Shift Uber Stock's Investment Narrative?",
+        "url": "https://finnhub.io/api/news?id=dcf21812d4a84c8a0f1a57127591d18cdcff9964080b9a670b4d8ea53fa8104b",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+        "url": "https://finnhub.io/api/news?id=0bd672a8e5ba4434212e0ebeb4cc527ee842b7f400b542204a5665a2d6f3fa51",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
         "headline": "Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron",
         "url": "https://finnhub.io/api/news?id=f1016b3a65080bddda277e469e1ab37ea90269c94d2d2b914c55b77463ac8080",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
@@ -51,18 +63,6 @@
         "url": "https://finnhub.io/api/news?id=f6ed9b2ddc2a3f3cee005a64d948e1b8bfc1194da50ee54418f5cd7cb74eced2",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-16T01:00:46.348854+00:00"
-      },
-      {
-        "headline": "Musk Thanks the EU, Which “Voted Overwhelmingly” to Approve FSD. Is Europe Worth $1 Billion a Year to Tesla?",
-        "url": "https://finnhub.io/api/news?id=f15ad81caeb7669475137fc035ab7a26a960e0aa69b960814f35b17dc9360bfb",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-16T01:00:46.348854+00:00"
-      },
-      {
-        "headline": "Elon Musk Frames Robotaxi Use As Cheaper Alternative To Vehicle Ownership Even As Tesla Eyes Selling Its Cybercabs",
-        "url": "https://finnhub.io/api/news?id=cecaf73c57a8eb044ae63a7cdf50ee3eac6e8fbc1bfcc9915c8afae6c8d415d3",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-15T01:00:38.714666+00:00"
       }
     ],
     "KBANK": [
@@ -134,6 +134,24 @@
         "headline": "Costco (COST) Stock Looks Overvalued Following Its 101% Run",
         "url": "https://finnhub.io/api/news?id=41702b3bb74ae9f333c31f5a4a4a801ef83c088d829a324b425b60f330cf695f",
         "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Thirty-Minute Delivery Reaches 300 Cities as Retailers Head Into the Holiday Finish",
+        "url": "https://finnhub.io/api/news?id=1a9e50e6345d756b2b8e9060f7bc84b24862d6d15eb6aafbe513eb22e99e42a2",
+        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retailer",
+        "url": "https://finnhub.io/api/news?id=0ba1ac634e07b8aafc06c25979a4709fc7bafa7de98483a490be04fc5347902f",
+        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Costco (COST) Stock Looks Overvalued Following Its 101% Run",
+        "url": "https://finnhub.io/api/news?id=41702b3bb74ae9f333c31f5a4a4a801ef83c088d829a324b425b60f330cf695f",
+        "condition": "Growth พึ่งการเปิด warehouse + ขึ้นค่าสมาชิก — runway ยังมีแต่ไม่ใช่หุ้นโตเร็วแบบ tech",
         "detected_at": "2026-12-16T22:07:17.199008+00:00"
       },
       {
@@ -141,27 +159,15 @@
         "url": "https://finnhub.io/api/news?id=1a9e50e6345d756b2b8e9060f7bc84b24862d6d15eb6aafbe513eb22e99e42a2",
         "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
         "detected_at": "2026-12-16T22:07:17.199008+00:00"
-      },
-      {
-        "headline": "Costco Wins Big From Gas Customers and Doomsday Preppers: How Toilet Paper, Bottled Water Help Retailer",
-        "url": "https://finnhub.io/api/news?id=0ba1ac634e07b8aafc06c25979a4709fc7bafa7de98483a490be04fc5347902f",
-        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
-        "detected_at": "2026-12-16T22:07:17.199008+00:00"
-      },
-      {
-        "headline": "Costco's $30 Dividend Is Paid—Now Investors May Get a Better Entry Point",
-        "url": "https://finnhub.io/api/news?id=057354e0a2235d26d12e28b6fa69cdcdeb0cd6a097eaa4dd217d256e8be7ffd9",
-        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
-      },
-      {
-        "headline": "Costco's $30 Dividend Is Paid—Now Investors May Get a Better Entry Point",
-        "url": "https://finnhub.io/api/news?id=057354e0a2235d26d12e28b6fa69cdcdeb0cd6a097eaa4dd217d256e8be7ffd9",
-        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
-        "detected_at": "2026-12-13T01:00:47.602122+00:00"
       }
     ],
     "TSM": [
+      {
+        "headline": "Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”",
+        "url": "https://finnhub.io/api/news?id=255980be12afc9d5dc2ba51a2fb4d8066cf4fe88e0c4b77f10d9c5b6da3a2f22",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
       {
         "headline": "Taiwan Semiconductor Manufacturing Company Limited Shareholders’ Meeting Resolutions of TSMC Arizona Corporation, a major subsidiary of TSMC",
         "url": "https://finnhub.io/api/news?id=dcc1b538c1f433db55a0dc635678208a8783987937e5ac18f7afe80478acee8a",
@@ -185,12 +191,6 @@
         "url": "https://finnhub.io/api/news?id=00186c1dd33fd3a769f41aa33071e6305559c3659b300a394b4625b71144bc19",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
         "detected_at": "2026-12-16T22:07:17.199008+00:00"
-      },
-      {
-        "headline": "Taiwan's TSMC reaches record 74% global foundry market share",
-        "url": "https://finnhub.io/api/news?id=b3399172bf5f2def331e0dc574a0a03481bdd7d63d551961478d6f3f034a9dee",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-16T01:00:46.348854+00:00"
       }
     ],
     "PG": [
@@ -235,6 +235,12 @@
     ],
     "ZETA": [
       {
+        "headline": "Zeta Global stock rises on $400M share repurchase program",
+        "url": "https://finnhub.io/api/news?id=02c126ab420903fb745f48b48c46f6bfc685c5b4857c683760590d1cb023ee6a",
+        "condition": "ไม่ตรง investment voice เลย — ยังขาดทุน GAAP, stock comp สูง (dilution), valuation multiple สูง = volatile, อ่อนไหวต่อ rate/sentiment; ตรงข้ามกับ \"พื้นฐานมั่นคง รายได้สม่ำเสมอ\"",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
         "headline": "Here's Why Investors Should Retain CRAI Stock in Their Portfolios",
         "url": "https://finnhub.io/api/news?id=a3bb4c71a807af87cc8a34ed52151ee68bc42fe0712279806578a6a71343acf1",
         "condition": "ไม่ตรง investment voice เลย — ยังขาดทุน GAAP, stock comp สูง (dilution), valuation multiple สูง = volatile, อ่อนไหวต่อ rate/sentiment; ตรงข้ามกับ \"พื้นฐานมั่นคง รายได้สม่ำเสมอ\"",
@@ -242,6 +248,18 @@
       }
     ],
     "HEI.A": [
+      {
+        "headline": "HEICO Corporation (HEI) Q4 2026 Earnings Call Transcript",
+        "url": "https://finnhub.io/api/news?id=8aabc3cd058aa885bc30fcdb71c0f28ff6c348ecaf476646d10ba19607fe1f33",
+        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "HEICO: A High-Flying Business With An Even Higher Valuation",
+        "url": "https://finnhub.io/api/news?id=36bbd6de7e5bba00b8de09f785f0ed73f82ea61341f655d750b68438ba3f6639",
+        "condition": "พึ่งการซื้อกิจการ + goodwill 60% ของสินทรัพย์ — ถ้าหาดีลดีราคาเหมาะไม่ได้ organic อาจไม่พอประคอง growth; impairment risk ถ้าดีลพลาด",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
       {
         "headline": "HEICO: A High-Flying Business With An Even Higher Valuation",
         "url": "https://finnhub.io/api/news?id=36bbd6de7e5bba00b8de09f785f0ed73f82ea61341f655d750b68438ba3f6639",
@@ -259,18 +277,6 @@
         "url": "https://finnhub.io/api/news?id=072ef5493f31bd07b60273b009ace409db280a81cc0b74c64e5f8785f239e202",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
         "detected_at": "2026-12-16T22:07:17.199008+00:00"
-      },
-      {
-        "headline": "Heico Earnings Didn’t Calm Investors Worried About ‘Peak Aftermarket’",
-        "url": "https://finnhub.io/api/news?id=0c74ee56016799d665379118700361c0918844370c3309b201a7daba1a046a82",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-16T22:07:17.199008+00:00"
-      },
-      {
-        "headline": "Curious about Heico (HEI) Q4 Performance? Explore Wall Street Estimates for Key Metrics",
-        "url": "https://finnhub.io/api/news?id=c10e58877d8c996990310adcd5760e850fe7a74d1b9228ec7abb1114dd37480f",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       }
     ],
     "JNJ": [
@@ -432,6 +438,12 @@
         "headline": "How Pipeline Expansion At Neurocrine Biosciences (NBIX) Has Changed Its Investment Story",
         "url": "https://finnhub.io/api/news?id=7b1bb70c7943473971f61471e660074cbb2edc070de71152f3ec685aa7a85185",
         "condition": "รายได้กระจุกตัวที่ยาตัวเดียวสูงมาก — INGREZZA เป็น 81% ของยอดขาย ถ้ามีปัญหาด้านความปลอดภัยยา (safety signal) หรือคู่แข่งออกยาใหม่ที่ดีกว่า รายได้บริษัทจะกระทบทันที",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "How Pipeline Expansion At Neurocrine Biosciences (NBIX) Has Changed Its Investment Story",
+        "url": "https://finnhub.io/api/news?id=7b1bb70c7943473971f61471e660074cbb2edc070de71152f3ec685aa7a85185",
+        "condition": "รายได้กระจุกตัวที่ยาตัวเดียวสูงมาก — INGREZZA เป็น 81% ของยอดขาย ถ้ามีปัญหาด้านความปลอดภัยยา (safety signal) หรือคู่แข่งออกยาใหม่ที่ดีกว่า รายได้บริษัทจะกระทบทันที",
         "detected_at": "2026-12-16T22:07:17.199008+00:00"
       },
       {
@@ -454,6 +466,18 @@
         "headline": "Nordson Q4 Earnings Call Highlights",
         "url": "https://finnhub.io/api/news?id=adf74fe37db084728fd770e5860ec2f3b55a1e5d91f68ce475f7ed18a513f592",
         "condition": "โตด้วยการซื้อกิจการมากกว่าธุรกิจเดิม — FY2025 organic ติดลบ ถ้าไม่มีดีลใหม่มาช่วย รายได้เดิมอาจนิ่งหรือหดตัวได้",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Nordson Corp (NDSN) (Q4 2026) Earnings Call Highlights: Record Quarterly Sales of $848 Million ...",
+        "url": "https://finnhub.io/api/news?id=94ff7623770167891bed9f3ed0c83365bac2020e9149724f1b5f8f8808f14c41",
+        "condition": "โตด้วยการซื้อกิจการมากกว่าธุรกิจเดิม — FY2025 organic ติดลบ ถ้าไม่มีดีลใหม่มาช่วย รายได้เดิมอาจนิ่งหรือหดตัวได้",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Nordson Q4 Earnings Call Highlights",
+        "url": "https://finnhub.io/api/news?id=adf74fe37db084728fd770e5860ec2f3b55a1e5d91f68ce475f7ed18a513f592",
+        "condition": "โตด้วยการซื้อกิจการมากกว่าธุรกิจเดิม — FY2025 organic ติดลบ ถ้าไม่มีดีลใหม่มาช่วย รายได้เดิมอาจนิ่งหรือหดตัวได้",
         "detected_at": "2026-12-16T22:07:17.199008+00:00"
       },
       {
@@ -467,6 +491,14 @@
         "url": "https://finnhub.io/api/news?id=f93118d296dcd0217bbd15c11a9cc17ffb41ffc832b9bacfb44140799f622ace",
         "condition": "โตด้วยการซื้อกิจการมากกว่าธุรกิจเดิม — FY2025 organic ติดลบ ถ้าไม่มีดีลใหม่มาช่วย รายได้เดิมอาจนิ่งหรือหดตัวได้",
         "detected_at": "2026-12-16T01:00:46.348854+00:00"
+      }
+    ],
+    "ANET": [
+      {
+        "headline": "Meta Met Its 2026 Data Center Capacity Target Early and Is Already Building for 2027. That’s Great News for Nvidia",
+        "url": "https://finnhub.io/api/news?id=70625c1b39b3774a3325fa68fd6cdf2a7374b3535bad7235a5af49cc40be9186",
+        "condition": "รายได้กระจุกตัวที่ hyperscaler 2-3 ราย — ถ้า Microsoft หรือ Meta ชะลอ capex ด้าน AI แม้แค่ปีเดียว รายได้ Arista จะกระทบทันทีเพราะไม่มีฐานลูกค้าที่กระจายพอ",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
       }
     ]
   }
