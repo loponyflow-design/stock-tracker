@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T01:00:42.021533+00:00",
+  "last_updated": "2026-12-18T01:00:42.664039+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -31,42 +31,6 @@
         "url": "https://finnhub.io/api/news?id=738cee5249c794aacb8a6da2ea2ff6e5835522432c74b4f54ae4dc42a26a524a",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-12T06:59:30.849226+00:00"
-      }
-    ],
-    "PG": [
-      {
-        "headline": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
-        "url": "https://finnhub.io/api/news?id=d3a25563c61050641412691fabe1b53e53958f4e9d4314900f971318a25fb2ee",
-        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
-        "detected_at": "2026-12-10T04:58:03.829828+00:00"
-      },
-      {
-        "headline": "She’ll Inherit $400,000 From Her Mother at 60. Here’s the Monthly Dividend Paycheck It Can Add Without Touching the Principal",
-        "url": "https://finnhub.io/api/news?id=d3a25563c61050641412691fabe1b53e53958f4e9d4314900f971318a25fb2ee",
-        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
-        "detected_at": "2026-12-10T01:00:46.932704+00:00"
-      }
-    ],
-    "GE": [
-      {
-        "headline": "GE Aerospace Stocks Rise 2.6% After Evercore ISI Starts at Outperform With $390 Target",
-        "url": "https://finnhub.io/api/news?id=b829931d2ef07e57d7839f7e9b143b82e1e93f34cdee32ec36285f216f02e0c8",
-        "condition": "Cornered resource ด้าน installed base: เครื่องยนต์ LEAP ที่ติดตั้งไปแล้วนับหมื่นเครื่องต้องใช้อะไหล่/บริการจาก GE เท่านั้นตลอดอายุการใช้งาน 10-25 ปี — สร้างรายได้ recurring ที่คาดการณ์ได้จาก backlog $190.6B",
-        "detected_at": "2026-12-10T04:58:03.829828+00:00"
-      },
-      {
-        "headline": "GE Aerospace Stocks Rise 2.6% After Evercore ISI Starts at Outperform With $390 Target",
-        "url": "https://finnhub.io/api/news?id=b829931d2ef07e57d7839f7e9b143b82e1e93f34cdee32ec36285f216f02e0c8",
-        "condition": "Cornered resource ด้าน installed base: เครื่องยนต์ LEAP ที่ติดตั้งไปแล้วนับหมื่นเครื่องต้องใช้อะไหล่/บริการจาก GE เท่านั้นตลอดอายุการใช้งาน 10-25 ปี — สร้างรายได้ recurring ที่คาดการณ์ได้จาก backlog $190.6B",
-        "detected_at": "2026-12-10T01:00:46.932704+00:00"
-      }
-    ],
-    "RBRK": [
-      {
-        "headline": "Inspira Enterprise Partners with Rubrik to Scale and Speed Organizations' Cyber Resilience",
-        "url": "https://finnhub.io/api/news?id=acf867b34d72518d35a6c6477f9b855fc53105798ff74bb40c5aaab60ddfb0ff",
-        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
-        "detected_at": "2026-12-10T04:58:03.829828+00:00"
       }
     ],
     "V": [
@@ -113,12 +77,6 @@
         "url": "https://finnhub.io/api/news?id=8fe2cdbe3f32b8c116febcdd6a657d215c139a083b9513de71cd8bd2a1730268",
         "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
         "detected_at": "2026-12-11T07:01:28.346381+00:00"
-      },
-      {
-        "headline": "Sell Nvidia? Buy these 6 stocks for 2027 instead",
-        "url": "https://finnhub.io/api/news?id=8fe2cdbe3f32b8c116febcdd6a657d215c139a083b9513de71cd8bd2a1730268",
-        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
-        "detected_at": "2026-12-11T01:00:41.433496+00:00"
       }
     ],
     "AVGO": [
@@ -167,6 +125,14 @@
         "url": "https://finnhub.io/api/news?id=e44775fdd25bd3df8e602f7e73b3c22bf5ab6d0c412cfe02f9196e31002a67fe",
         "condition": "Brand power ที่ลูกค้าเหนียวแน่นในกลุ่มเบียร์นำเข้า — Modelo แซง Bud Light ขึ้นเป็นเบียร์ขายดีสุดในสหรัฐฯ มาหลายปี ความภักดีต่อแบรนด์ในกลุ่มผู้บริโภคเบียร์นำเข้าสูง เปลี่ยนพฤติกรรมยาก",
         "detected_at": "2026-12-16T22:07:17.199008+00:00"
+      }
+    ],
+    "DHI": [
+      {
+        "headline": "Lennar Stock At $65: Buy After A 97% Profit Drop?",
+        "url": "https://finnhub.io/api/news?id=6c5b6fedf3e4c7075986d9fe163b682510b4da7f4272c0fc7ca7defbe648425c",
+        "condition": "Balance sheet อนุรักษ์นิยม — net debt/cap 11%, FCF แข็ง → ซื้อหุ้นคืน + รอด down-cycle ได้",
+        "detected_at": "2026-12-18T01:00:42.664039+00:00"
       }
     ]
   }
