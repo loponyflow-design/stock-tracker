@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T01:00:42.664039+00:00",
+  "last_updated": "2026-12-18T18:42:55.332384+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -35,6 +35,18 @@
     ],
     "V": [
       {
+        "headline": "Hedge Fund Billionaire Chris Hohn’s TCI Added 37% More Martin Marietta to a $49.6 Billion Stock Portfolio",
+        "url": "https://finnhub.io/api/news?id=177d6ef5dca911e04e407c2f1c4d66f89db2a59209222d7fe3d7a82baec83405",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-18T18:42:55.332384+00:00"
+      },
+      {
+        "headline": "How Investors Are Reacting To Visa (V) AI Payments Expansion",
+        "url": "https://finnhub.io/api/news?id=4ab2ef6aa72e6c46066ee564503624931e2bc70841b8b9ee3985ddbdd225a8f1",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-18T18:42:55.332384+00:00"
+      },
+      {
         "headline": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
         "url": "https://finnhub.io/api/news?id=c402602fab397d8a36bb809e43b10176601762be5497fc8794839c72d09061fe",
         "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
@@ -51,15 +63,15 @@
         "url": "https://finnhub.io/api/news?id=59082f5da94bb2616f783b022861f1f87f3de15a7f8f55768391e2b18aa85205",
         "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
         "detected_at": "2026-12-13T01:00:47.602122+00:00"
-      },
-      {
-        "headline": "Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets",
-        "url": "https://finnhub.io/api/news?id=59082f5da94bb2616f783b022861f1f87f3de15a7f8f55768391e2b18aa85205",
-        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
-        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       }
     ],
     "LEN": [
+      {
+        "headline": "LEN's Q4 Earnings Call Highlights Demand & Margin Pressure",
+        "url": "https://finnhub.io/api/news?id=b8c14b06f24227d1acc410aecf2ab69ceb9c127139d4776e47b991020b4d1cde",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-18T18:42:55.332384+00:00"
+      },
       {
         "headline": "Lennar Stock Sinks as Housing Freeze and Land Strategy Hit Earnings",
         "url": "https://finnhub.io/api/news?id=6fc4eab681734a24a9aa6a13946eecfb8ae25e0bdd393213da92bd49a87172e5",
@@ -71,12 +83,6 @@
         "url": "https://finnhub.io/api/news?id=e71da602278c0abe78479e928e6436539e866cac0849350afde361e568f891f6",
         "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
         "detected_at": "2026-12-17T01:00:42.021533+00:00"
-      },
-      {
-        "headline": "Sell Nvidia? Buy these 6 stocks for 2027 instead",
-        "url": "https://finnhub.io/api/news?id=8fe2cdbe3f32b8c116febcdd6a657d215c139a083b9513de71cd8bd2a1730268",
-        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
-        "detected_at": "2026-12-11T07:01:28.346381+00:00"
       }
     ],
     "AVGO": [
@@ -133,6 +139,14 @@
         "url": "https://finnhub.io/api/news?id=6c5b6fedf3e4c7075986d9fe163b682510b4da7f4272c0fc7ca7defbe648425c",
         "condition": "Balance sheet อนุรักษ์นิยม — net debt/cap 11%, FCF แข็ง → ซื้อหุ้นคืน + รอด down-cycle ได้",
         "detected_at": "2026-12-18T01:00:42.664039+00:00"
+      }
+    ],
+    "RBRK": [
+      {
+        "headline": "Data Protection and Replication Software Market Forecast to Grow from $7.74 Billion (2026) to $10.61 Billion by 2030, Profiling Commvault, Rubrik, Veeam & 21 Other Key Players",
+        "url": "https://finnhub.io/api/news?id=cd1cfac89c4385b51711d05be4b0d5c07f1ad4a727873e5a53d654742697f533",
+        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
+        "detected_at": "2026-12-18T18:42:55.332384+00:00"
       }
     ]
   }
