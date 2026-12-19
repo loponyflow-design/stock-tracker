@@ -1,0 +1,153 @@
+{
+  "last_updated": "2026-12-19T01:00:41.660633+00:00",
+  "alerts": {
+    "ARCC": [
+      {
+        "headline": "Hercules Capital Is Down 20% in 2026. Is Its Dividend Yield a Bargain Now?",
+        "url": "https://finnhub.io/api/news?id=3e2f15441b1de712ee9afa602947a9a05e4fafee221056af2ce1c014489fec2a",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-16T22:07:17.199008+00:00"
+      },
+      {
+        "headline": "This 10.4%-Yielding Dividend Stock Trades Below Book Value -- and the Fed Just Handed It a 2027 Tailwind",
+        "url": "https://finnhub.io/api/news?id=0dbe4b63f6538b0de1769f32946f771b57a3d886f5dc9502aa1096ba6d235d19",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-16T22:07:17.199008+00:00"
+      },
+      {
+        "headline": "Business Development Companies Pay Some of the Highest Yields on the Market. What $200,000 Across Four of Them Pays a Month, and What Can Go Wrong",
+        "url": "https://finnhub.io/api/news?id=43cac403eb36676c5c86d8e887b1787ab060ba694bf07462cc14abb0a7f4dbf9",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-13T05:32:53.595881+00:00"
+      },
+      {
+        "headline": "Business Development Companies Pay Some of the Highest Yields on the Market. What $200,000 Across Four of Them Pays a Month, and What Can Go Wrong",
+        "url": "https://finnhub.io/api/news?id=43cac403eb36676c5c86d8e887b1787ab060ba694bf07462cc14abb0a7f4dbf9",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-13T01:00:47.602122+00:00"
+      },
+      {
+        "headline": "How Just $4,000 In Each of These 4 Dividend Stocks Generates Over $1,400 a Year",
+        "url": "https://finnhub.io/api/news?id=738cee5249c794aacb8a6da2ea2ff6e5835522432c74b4f54ae4dc42a26a524a",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      }
+    ],
+    "V": [
+      {
+        "headline": "Hedge Fund Billionaire Chris Hohn’s TCI Added 37% More Martin Marietta to a $49.6 Billion Stock Portfolio",
+        "url": "https://finnhub.io/api/news?id=177d6ef5dca911e04e407c2f1c4d66f89db2a59209222d7fe3d7a82baec83405",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-18T18:42:55.332384+00:00"
+      },
+      {
+        "headline": "How Investors Are Reacting To Visa (V) AI Payments Expansion",
+        "url": "https://finnhub.io/api/news?id=4ab2ef6aa72e6c46066ee564503624931e2bc70841b8b9ee3985ddbdd225a8f1",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-18T18:42:55.332384+00:00"
+      },
+      {
+        "headline": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
+        "url": "https://finnhub.io/api/news?id=c402602fab397d8a36bb809e43b10176601762be5497fc8794839c72d09061fe",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-14T01:00:35.260097+00:00"
+      },
+      {
+        "headline": "Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets",
+        "url": "https://finnhub.io/api/news?id=59082f5da94bb2616f783b022861f1f87f3de15a7f8f55768391e2b18aa85205",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-13T05:32:53.595881+00:00"
+      },
+      {
+        "headline": "Visa (V) Stock Sees Modest Fair Value Lift After Higher Analyst Targets",
+        "url": "https://finnhub.io/api/news?id=59082f5da94bb2616f783b022861f1f87f3de15a7f8f55768391e2b18aa85205",
+        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
+        "detected_at": "2026-12-13T01:00:47.602122+00:00"
+      }
+    ],
+    "LEN": [
+      {
+        "headline": "LEN's Q4 Earnings Call Highlights Demand & Margin Pressure",
+        "url": "https://finnhub.io/api/news?id=b8c14b06f24227d1acc410aecf2ab69ceb9c127139d4776e47b991020b4d1cde",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-19T01:00:41.660633+00:00"
+      },
+      {
+        "headline": "LEN's Q4 Earnings Call Highlights Demand & Margin Pressure",
+        "url": "https://finnhub.io/api/news?id=b8c14b06f24227d1acc410aecf2ab69ceb9c127139d4776e47b991020b4d1cde",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-18T18:42:55.332384+00:00"
+      },
+      {
+        "headline": "Lennar Stock Sinks as Housing Freeze and Land Strategy Hit Earnings",
+        "url": "https://finnhub.io/api/news?id=6fc4eab681734a24a9aa6a13946eecfb8ae25e0bdd393213da92bd49a87172e5",
+        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Lennar Sinks 8% on Steep Q4 Miss as CEO Says Market “Continued to Materially Deteriorate”",
+        "url": "https://finnhub.io/api/news?id=e71da602278c0abe78479e928e6436539e866cac0849350afde361e568f891f6",
+        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      }
+    ],
+    "AVGO": [
+      {
+        "headline": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
+        "url": "https://finnhub.io/api/news?id=0bd672a8e5ba4434212e0ebeb4cc527ee842b7f400b542204a5665a2d6f3fa51",
+        "condition": "Process power ในการออกแบบชิป custom silicon — ความเชี่ยวชาญออกแบบชิป AI เฉพาะทางให้ hyperscaler แต่ละรายสร้างมาหลายปี คู่แข่งใหม่เข้ามาแทนที่ยากในระยะสั้น",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
+        "url": "https://finnhub.io/api/news?id=3008a7c0cab091c9418ee0eecadc8861c66fab169e132c5458ee73a2793c70ea",
+        "condition": "Process power ในการออกแบบชิป custom silicon — ความเชี่ยวชาญออกแบบชิป AI เฉพาะทางให้ hyperscaler แต่ละรายสร้างมาหลายปี คู่แข่งใหม่เข้ามาแทนที่ยากในระยะสั้น",
+        "detected_at": "2026-12-12T06:59:30.849226+00:00"
+      }
+    ],
+    "ABBV": [
+      {
+        "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Payouts for 50+ Years",
+        "url": "https://finnhub.io/api/news?id=6fbc1202b64cd16a741b3e5d2132e07cd5641deedccdd9438082bc2f919a2133",
+        "condition": "demand ยาทน recession (คนป่วยต้องรักษา) — ตรงสไตล์ \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\"",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Payouts for 50+ Years",
+        "url": "https://finnhub.io/api/news?id=6fbc1202b64cd16a741b3e5d2132e07cd5641deedccdd9438082bc2f919a2133",
+        "condition": "demand ยาทน recession (คนป่วยต้องรักษา) — ตรงสไตล์ \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\"",
+        "detected_at": "2026-12-16T22:07:17.199008+00:00"
+      }
+    ],
+    "STZ": [
+      {
+        "headline": "Constellation Brands (STZ) Stock Looks Reasonable With Earnings In Focus",
+        "url": "https://finnhub.io/api/news?id=e44775fdd25bd3df8e602f7e73b3c22bf5ab6d0c412cfe02f9196e31002a67fe",
+        "condition": "Brand power ที่ลูกค้าเหนียวแน่นในกลุ่มเบียร์นำเข้า — Modelo แซง Bud Light ขึ้นเป็นเบียร์ขายดีสุดในสหรัฐฯ มาหลายปี ความภักดีต่อแบรนด์ในกลุ่มผู้บริโภคเบียร์นำเข้าสูง เปลี่ยนพฤติกรรมยาก",
+        "detected_at": "2026-12-17T01:00:42.021533+00:00"
+      },
+      {
+        "headline": "Constellation Brands (STZ) Stock Looks Reasonable With Earnings In Focus",
+        "url": "https://finnhub.io/api/news?id=e44775fdd25bd3df8e602f7e73b3c22bf5ab6d0c412cfe02f9196e31002a67fe",
+        "condition": "Brand power ที่ลูกค้าเหนียวแน่นในกลุ่มเบียร์นำเข้า — Modelo แซง Bud Light ขึ้นเป็นเบียร์ขายดีสุดในสหรัฐฯ มาหลายปี ความภักดีต่อแบรนด์ในกลุ่มผู้บริโภคเบียร์นำเข้าสูง เปลี่ยนพฤติกรรมยาก",
+        "detected_at": "2026-12-16T22:07:17.199008+00:00"
+      }
+    ],
+    "DHI": [
+      {
+        "headline": "Lennar Stock At $65: Buy After A 97% Profit Drop?",
+        "url": "https://finnhub.io/api/news?id=6c5b6fedf3e4c7075986d9fe163b682510b4da7f4272c0fc7ca7defbe648425c",
+        "condition": "Balance sheet อนุรักษ์นิยม — net debt/cap 11%, FCF แข็ง → ซื้อหุ้นคืน + รอด down-cycle ได้",
+        "detected_at": "2026-12-18T01:00:42.664039+00:00"
+      }
+    ],
+    "RBRK": [
+      {
+        "headline": "Data Protection and Replication Software Market Forecast to Grow from $7.74 Billion (2026) to $10.61 Billion by 2030, Profiling Commvault, Rubrik, Veeam & 21 Other Key Players",
+        "url": "https://finnhub.io/api/news?id=cd1cfac89c4385b51711d05be4b0d5c07f1ad4a727873e5a53d654742697f533",
+        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
+        "detected_at": "2026-12-18T18:42:55.332384+00:00"
+      }
+    ]
+  }
+}
