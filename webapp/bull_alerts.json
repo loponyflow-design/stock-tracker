@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-19T01:00:41.660633+00:00",
+  "last_updated": "2026-12-19T18:10:51.790846+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Hercules Capital Is Down 19% From Its High. Is Its Dividend Yield a Bargain Now?",
+        "url": "https://finnhub.io/api/news?id=00ed3c958cb19038d0cba88ec55f163d0eaa4ad64fd89bfa2e7727f82db28509",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-19T18:10:51.790846+00:00"
+      },
+      {
+        "headline": "Want $900 in Passive Income? Invest $3,000 Into These 4 Dividend Stocks.",
+        "url": "https://finnhub.io/api/news?id=0fa3041754782ad4c377eb01e34c1c2af8439f3ac2547f91f7c2826309981c8d",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-19T18:10:51.790846+00:00"
+      },
       {
         "headline": "Hercules Capital Is Down 20% in 2026. Is Its Dividend Yield a Bargain Now?",
         "url": "https://finnhub.io/api/news?id=3e2f15441b1de712ee9afa602947a9a05e4fafee221056af2ce1c014489fec2a",
@@ -19,18 +31,6 @@
         "url": "https://finnhub.io/api/news?id=43cac403eb36676c5c86d8e887b1787ab060ba694bf07462cc14abb0a7f4dbf9",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-13T05:32:53.595881+00:00"
-      },
-      {
-        "headline": "Business Development Companies Pay Some of the Highest Yields on the Market. What $200,000 Across Four of Them Pays a Month, and What Can Go Wrong",
-        "url": "https://finnhub.io/api/news?id=43cac403eb36676c5c86d8e887b1787ab060ba694bf07462cc14abb0a7f4dbf9",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-13T01:00:47.602122+00:00"
-      },
-      {
-        "headline": "How Just $4,000 In Each of These 4 Dividend Stocks Generates Over $1,400 a Year",
-        "url": "https://finnhub.io/api/news?id=738cee5249c794aacb8a6da2ea2ff6e5835522432c74b4f54ae4dc42a26a524a",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       }
     ],
     "V": [
@@ -97,12 +97,6 @@
         "url": "https://finnhub.io/api/news?id=0bd672a8e5ba4434212e0ebeb4cc527ee842b7f400b542204a5665a2d6f3fa51",
         "condition": "Process power ในการออกแบบชิป custom silicon — ความเชี่ยวชาญออกแบบชิป AI เฉพาะทางให้ hyperscaler แต่ละรายสร้างมาหลายปี คู่แข่งใหม่เข้ามาแทนที่ยากในระยะสั้น",
         "detected_at": "2026-12-17T01:00:42.021533+00:00"
-      },
-      {
-        "headline": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’",
-        "url": "https://finnhub.io/api/news?id=3008a7c0cab091c9418ee0eecadc8861c66fab169e132c5458ee73a2793c70ea",
-        "condition": "Process power ในการออกแบบชิป custom silicon — ความเชี่ยวชาญออกแบบชิป AI เฉพาะทางให้ hyperscaler แต่ละรายสร้างมาหลายปี คู่แข่งใหม่เข้ามาแทนที่ยากในระยะสั้น",
-        "detected_at": "2026-12-12T06:59:30.849226+00:00"
       }
     ],
     "ABBV": [
@@ -147,6 +141,22 @@
         "url": "https://finnhub.io/api/news?id=cd1cfac89c4385b51711d05be4b0d5c07f1ad4a727873e5a53d654742697f533",
         "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
         "detected_at": "2026-12-18T18:42:55.332384+00:00"
+      }
+    ],
+    "LAMR": [
+      {
+        "headline": "Dividend Announcements: December 5-11, 2026 (Part 2 Of 2)",
+        "url": "https://finnhub.io/api/news?id=fbee1e3dcc5c2096f56591e27e2dae869827ca6c72e2c99b81d70bade00b9a72",
+        "condition": "AFFO + dividend โตสม่ำเสมอ + yield ~5% — เหมาะถือเพื่อ income ระยะยาว; digital billboard conversion เป็น growth lever (เปลี่ยน 1 ป้ายให้โฆษณาหลายราย)",
+        "detected_at": "2026-12-19T18:10:51.790846+00:00"
+      }
+    ],
+    "LOW": [
+      {
+        "headline": "Johnson & Johnson or Lowe’s: The One Dividend Stock I’d Hold for the Next 20 Years",
+        "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ]
   }
