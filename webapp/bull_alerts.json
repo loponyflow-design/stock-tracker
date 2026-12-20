@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T18:10:51.790846+00:00",
+  "last_updated": "2026-12-20T01:00:39.011062+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -152,6 +152,12 @@
       }
     ],
     "LOW": [
+      {
+        "headline": "Johnson & Johnson or Lowe’s: The One Dividend Stock I’d Hold for the Next 20 Years",
+        "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-20T01:00:39.011062+00:00"
+      },
       {
         "headline": "Johnson & Johnson or Lowe’s: The One Dividend Stock I’d Hold for the Next 20 Years",
         "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
