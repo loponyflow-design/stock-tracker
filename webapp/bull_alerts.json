@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-21T01:00:42.394702+00:00",
+  "last_updated": "2026-12-21T21:58:43.801631+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
+        "url": "https://finnhub.io/api/news?id=65a4869b60777da319d4c33dbdfd621bbf9cc83ec71efd51ee6668414f96af73",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-21T21:58:43.801631+00:00"
+      },
       {
         "headline": "Hercules Capital Is Down 19% From Its High. Is Its Dividend Yield a Bargain Now?",
         "url": "https://finnhub.io/api/news?id=00ed3c958cb19038d0cba88ec55f163d0eaa4ad64fd89bfa2e7727f82db28509",
@@ -112,6 +118,12 @@
       }
     ],
     "RBRK": [
+      {
+        "headline": "Rubrik (RBRK) Virtual Vault Launch Keeps Valuation Questions In Play",
+        "url": "https://finnhub.io/api/news?id=dd653b3964fe062733cc53d7540a76654f7062c10d8d405fba8ae081345aef42",
+        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
+        "detected_at": "2026-12-21T21:58:43.801631+00:00"
+      },
       {
         "headline": "Data Protection and Replication Software Market Forecast to Grow from $7.74 Billion (2026) to $10.61 Billion by 2030, Profiling Commvault, Rubrik, Veeam & 21 Other Key Players",
         "url": "https://finnhub.io/api/news?id=cd1cfac89c4385b51711d05be4b0d5c07f1ad4a727873e5a53d654742697f533",
