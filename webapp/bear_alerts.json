@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T01:00:39.011062+00:00",
+  "last_updated": "2026-12-21T01:00:42.394702+00:00",
   "alerts": {
     "AAPL": [
       {
@@ -70,31 +70,31 @@
         "headline": "หุ้นไทยวันนี้ร่วง 8.94 จุด ขาย KBANK-SCB-DELTA - Thunhoon",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Zb0VMRjJIUjdQeVpmZ2pKRWZMcGNhYWhVTEdZa0VOaF9xc0FPYkNhako0SkdJY2puenZZMEdFeEo3NmUxdi0tM1BmWUZPd3J2b01GWUVoR28yeVRZSngyT3JnaFFMdw?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
+        "detected_at": "2026-12-21T01:00:42.394702+00:00"
       },
       {
         "headline": "CGSI ชี้ SET ฟื้นตัว รับแรงซื้อหุ้นเทคฯ-ต่ออายุ Uptick ชู DELTA-KBANK - ข่าวหุ้นธุรกิจออนไลน์",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVeUsyQlh2dmVoSjNUalEzc2V6eFZ3bjVyQW0zUXlHcG03Ykg3Z0hJR241TFhBSlVHQW9oV2poOEwyQmpOdFJ6aG5DVQ?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
-      },
-      {
-        "headline": "หุ้นไทยพักเที่ยงร่วง 8.93 จุด ขาย KBANK-DELTA ซื้อ IVL - Thunhoon",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13WGRaSXBGZjlQQTNkbm02Mjd5Ulk4aFVBaXEyeld3WlJFcjZLeEVCYVBXUjNWMU9QWDJDaDBBcjY3dUxhYUJNWHdoTmtlQklfZTR5bEcxU3dBc2owcnc?oc=5",
-        "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
+        "detected_at": "2026-12-21T01:00:42.394702+00:00"
       },
       {
         "headline": "KBANK ปันผลระหว่างกาล 2 บาท\n\n#KBANK #ปันผล #หุ้นไทย #หุ้น #set - Facebook",
         "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOSktMVncwYk01d09Ed2pwczEwWjBZWTlwVlBrQXVwOTlzUWVRQVVXLXkxVFdzaHlxREM3VmU3UDVjNW1pU1VnMzNURWU5VkdaTElaRFVuLXMtRzNGellfOFRQSmlGZHJyc1FMWnplUThxc2FsdlhLRDVNZXlyS1dKcG5RZlRmaWRmTGdLMFhxQmVzRUJneDEyNUMyY0NUM3BFbk1Bd2s1aVAxU19RcFc0dWhpaGZKdFlxeTJULU42TVVkYTRmV2lTcmlFZGxERW44c1AxQXktNUhac1lBQVpGSUhEdzdZdmFIZ1FfVmw4ejVmQlI3U2VJZFctcFFoLXU1QjZ3U3RHVjZENk9GWEV3OVlSSzZoTV8zZWZkSloxN1ktTlFzVVhkLUhySWh2S1FDdWZyT2lYN3k5aFJhUW1pT01QS29uV1B2THlZS213MThTS0Zhd0k0Mzh1ZkxaM0syLW9hTExnbkFHb2d4RkE3TTNxZnhtemRURWdtTFVpNU41N1BITS1ndmplR2RUTHBBbHh0VGhvOUR5dmxCN0locFg1WldRakxnU0pCTTVabS1Dc2REQl92NWdBelpmcXI2a0pYT0ZjWVRQMnE2UzFRZnR4eFRnOFFLZzMyZ1R1Qy1IbnhYNG5vMEhMaW5XbV9nSjNmVDFleHh6N184OWt3OGZ4MzFmWlN3bXZRaWFfczIxbnlmRDRsM2tLcE1iM2VWQmUwS2R3?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
+        "detected_at": "2026-12-21T01:00:42.394702+00:00"
+      },
+      {
+        "headline": "KBANK ส่องหุ้นร้อน 6 ส.ค. 69 - Share2Trade",
+        "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRG9EZVA5ZENtZXBneDA2Q29IcnJ3ZFBYdVVOQTFadTA5N1NXcmJsclAxcjFSSkZmTVpxZEVDV2xjd2x2VFJGdThCYnFZMzNBV3Z2MjVZSnRWOUNLNFdRNHZBd3VJTXMyRnlkVUFPYzdEcl8xZUtqVlVzdVI4dHNwcEZ2YXBGZzljZVFyMzFwMVNQOW1yWnpiZUJDbzJsc0c4NkktZnlmOUhNeE41elc0dDFHOGtabk1DZ21jLUwxazhTOWswdjNDYVFRSUtBcVh5VF90WXIyWGlaQms3ZXlySC1CT192cWMxbFVTeS1abUJINk9tQzhoUWFIQjVSN1ZsaWJWMEhPYXY?oc=5",
+        "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
+        "detected_at": "2026-12-21T01:00:42.394702+00:00"
       },
       {
         "headline": "หุ้นไทยวันนี้ร่วง 8.94 จุด ขาย KBANK-SCB-DELTA - Thunhoon",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Zb0VMRjJIUjdQeVpmZ2pKRWZMcGNhYWhVTEdZa0VOaF9xc0FPYkNhako0SkdJY2puenZZMEdFeEo3NmUxdi0tM1BmWUZPd3J2b01GWUVoR28yeVRZSngyT3JnaFFMdw?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-19T01:00:41.660633+00:00"
+        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ],
     "LOW": [
@@ -315,12 +315,6 @@
         "url": "https://finnhub.io/api/news?id=8e26f47a462fd4c76de5de09c72a8258a6372799fc06dcb26ae80ed0b0e9e7df",
         "condition": "Talc litigation เปิด tail risk ไม่จำกัด: มิ.ย. 2026 มี 68,000 คดีค้าง, ศาลปัด bankruptcy รอบ 3, JNJ ถอนข้อเสนอ settlement ~$7B และประกาศสู้คดี — แพ้ 2 คดีแรก + โดน verdict $1.5B (Maryland) — เป็นความเสี่ยงที่ประเมินมูลค่าไม่ได้",
         "detected_at": "2026-12-18T01:00:42.664039+00:00"
-      },
-      {
-        "headline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
-        "url": "https://finnhub.io/api/news?id=dc96d356e84106632b4dacaa456e5f8a0a2869140edd9f8823a795777171b255",
-        "condition": "M&A พึ่งหนี้: net debt โต 2 เท่าใน 1 ปี ถ้าดีล (Intra-Cellular, Shockwave, Abiomed) ให้ ROIC ต่ำกว่าต้นทุนทุน จะกินกำไรหลายปี",
-        "detected_at": "2026-12-14T01:00:35.260097+00:00"
       }
     ],
     "V": [
@@ -329,32 +323,6 @@
         "url": "https://finnhub.io/api/news?id=75e85293b0e51d4f184b06ad745789a380a0fb0dbd633552a398614c766622de",
         "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
         "detected_at": "2026-12-18T01:00:42.664039+00:00"
-      },
-      {
-        "headline": "Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise",
-        "url": "https://finnhub.io/api/news?id=2508d3aca689bf572a2165ba2472430d7bc1455982acfc10b4f33301e11e0ab3",
-        "condition": "Valuation premium สูงเรื้อรัง — คุณภาพถูก price in แล้ว; ถ้าซื้อแพงเกิน upside จำกัด แม้ธุรกิจดี",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
-      },
-      {
-        "headline": "Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise",
-        "url": "https://finnhub.io/api/news?id=2508d3aca689bf572a2165ba2472430d7bc1455982acfc10b4f33301e11e0ab3",
-        "condition": "Valuation premium สูงเรื้อรัง — คุณภาพถูก price in แล้ว; ถ้าซื้อแพงเกิน upside จำกัด แม้ธุรกิจดี",
-        "detected_at": "2026-12-13T01:00:47.602122+00:00"
-      }
-    ],
-    "RBRK": [
-      {
-        "headline": "3 Cybersecurity Stocks in Focus After Principal Financial Login Outage",
-        "url": "https://finnhub.io/api/news?id=ff9858dfea554c4eff77f1b84466aecdf06f8fa2d6a41cbe48ea9b225c8522b2",
-        "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
-      },
-      {
-        "headline": "3 Cybersecurity Stocks in Focus After Principal Financial Login Outage",
-        "url": "https://finnhub.io/api/news?id=ff9858dfea554c4eff77f1b84466aecdf06f8fa2d6a41cbe48ea9b225c8522b2",
-        "condition": "ไม่ตรง investment voice — ยังขาดทุน GAAP, stock comp สูง (dilution), IPO ใหม่ valuation multiple สูง = volatile มาก",
-        "detected_at": "2026-12-13T01:00:47.602122+00:00"
       }
     ],
     "UNH": [
@@ -363,14 +331,6 @@
         "url": "https://finnhub.io/api/news?id=86768a860f73e53107938dd1744d49e9879a203977071c3023d5fd6c000314ad",
         "condition": "Medical cost trend ควบคุมยาก — FY2025 พิสูจน์ว่าต้นทุนพุ่งเกินคาดได้เร็ว กดกำไรทันที (operating −41%); earnings predictability ต่ำกว่าที่เคยเชื่อ",
         "detected_at": "2026-12-15T01:00:38.714666+00:00"
-      }
-    ],
-    "AVGO": [
-      {
-        "headline": "Broadcom CEO Expects AI Customers to Outgrow Its Financial 'Crutches'",
-        "url": "https://finnhub.io/api/news?id=cd0fd53c1aee4bf135063f139873bf06855cfe5f8d6142a4004f0852687d04b7",
-        "condition": "รายได้ AI กระจุกตัวที่ลูกค้า 6 รายหลัก (hyperscaler) — ถ้าลูกค้ารายใหญ่ 2-3 รายชะลอ capex พร้อมกัน guidance ที่ตั้งไว้สูงมากจะพลาดทันที",
-        "detected_at": "2026-12-13T05:32:53.595881+00:00"
       }
     ],
     "KO": [
@@ -385,12 +345,6 @@
         "url": "https://finnhub.io/api/news?id=2f6a724e6a20b238a6b21e263c0ebedf3a9fe2ef1e50fb89787f7c676fb3b1ef",
         "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
         "detected_at": "2026-12-18T01:00:42.664039+00:00"
-      },
-      {
-        "headline": "A 58-Year-Old Will Buy Dividend Growth Stocks Now for Income at 67. Here’s What $300,000 Could Pay a Month by Then If the Raises Keep Coming",
-        "url": "https://finnhub.io/api/news?id=dc96d356e84106632b4dacaa456e5f8a0a2869140edd9f8823a795777171b255",
-        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
-        "detected_at": "2026-12-14T01:00:35.260097+00:00"
       }
     ],
     "BRK.B": [
