@@ -1,7 +1,19 @@
 {
-  "last_updated": "2026-12-21T21:58:43.801631+00:00",
+  "last_updated": "2026-12-22T01:00:49.657020+00:00",
   "alerts": {
     "AAPL": [
+      {
+        "headline": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+        "url": "https://finnhub.io/api/news?id=46049abc8d013006ee02d558cd642a8d32fc9b481bbeb9442ffa650dae21a01e",
+        "condition": "App Store revenue model ถูก challenge พร้อมกันหลายทาง — EU DMA (ปรับ €500M แล้ว ยังมี Article 6(4)), DOJ antitrust, Epic injunction (ห้ามเก็บ commission นอก app) — ถ้า take rate ลดจริง Services margin กระทบโดยตรง",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
+      {
+        "headline": "What Could Apple (AAPL) Opening iPhone Replies to Rival Watches Mean in Japan?",
+        "url": "https://finnhub.io/api/news?id=a46c9bbae51da273974d4aacb243c6d85cd5be2dcdc99a6a2928a4d4e8c6e0e4",
+        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
       {
         "headline": "System-on-a-Chip (SoC) - Global Strategic Business Report 2026: Secure Share of a $126.6B Revenue Surge by 2032 with Apple, NVIDIA, Qualcomm, Samsung, and Intel",
         "url": "https://finnhub.io/api/news?id=60e0bb1a3c3ef1b104f832712b1c6d7d7da79c065001c254869f519ed2fd5b67",
@@ -19,21 +31,21 @@
         "url": "https://finnhub.io/api/news?id=ed49a45949d0adc4cb0a37c5d535ce1ebf3950f861d847455ca1a9b57904b0c6",
         "condition": "App Store revenue model ถูก challenge พร้อมกันหลายทาง — EU DMA (ปรับ €500M แล้ว ยังมี Article 6(4)), DOJ antitrust, Epic injunction (ห้ามเก็บ commission นอก app) — ถ้า take rate ลดจริง Services margin กระทบโดยตรง",
         "detected_at": "2026-12-18T01:00:42.664039+00:00"
-      },
-      {
-        "headline": "Here's Why Apple (AAPL) Fell More Than Broader Market",
-        "url": "https://finnhub.io/api/news?id=5b4bee5f2ef353a6ea1362d4f4836457aa194d007ea98709e8cc589da2971c22",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-12-16T01:00:46.348854+00:00"
-      },
-      {
-        "headline": "Why the creators of Apple iOS Shortcuts left to create OpenAI's Skydive",
-        "url": "https://finnhub.io/api/news?id=fb49667dfc5befbdafb86c6219b903dea777dceead9fb7ec4df051dc2cdbf143",
-        "condition": "AAPL ร่วงจาก all-time high $317 เหลือ ~$290 ภายในสัปดาห์หลัง WWDC — ตลาดอาจสะท้อนความกังวลเรื่อง EU/China exclusion แล้วบางส่วน",
-        "detected_at": "2026-12-16T01:00:46.348854+00:00"
       }
     ],
     "TSLA": [
+      {
+        "headline": "SpaceX launches Starship 16 following fuel leak delay",
+        "url": "https://finnhub.io/api/news?id=a1b3d469fcb0da30ccec1745c8347a846e053f5471128e77f1e92ab15e083d89",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
+      {
+        "headline": "Tesla lands $40M state grant for $8B chipmaking expansion at Austin Gigafactory",
+        "url": "https://finnhub.io/api/news?id=602cda14198ff2a6af7dabbcb0b3f256eef068309342fa6ac22f17a050635f70",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
       {
         "headline": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
         "url": "https://finnhub.io/api/news?id=3c68e4945621eb72b3066acc0206b1f99165d66399c8e39bc58f86d2352fb302",
@@ -51,18 +63,6 @@
         "url": "https://finnhub.io/api/news?id=46d2f0d076f0c5c6bd575b86722baacabb533fa44161947001fb29af639233d6",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-19T01:00:41.660633+00:00"
-      },
-      {
-        "headline": "Elon Musk Gives Update on Plan for SpaceX and Personal Shares He’s Donating to Trump Accounts for Kids",
-        "url": "https://finnhub.io/api/news?id=ba4b0ac4d3aac6f3a39cf6fe691458c4035c2ce0b77d7c691060060bb58f9b82",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-18T18:42:55.332384+00:00"
-      },
-      {
-        "headline": "Elon Musk Says “Not True” on SpaceX AI Chip Deal With Broadcom. Wall Street Has Good Reason to Think Otherwise.",
-        "url": "https://finnhub.io/api/news?id=b43cf7762b2436a6c3d79aa89d86d0f022b9105bd01e790067e654f8e07c2f06",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-18T18:42:55.332384+00:00"
       }
     ],
     "KBANK": [
@@ -102,6 +102,18 @@
         "headline": "Home Depot's Roofing Business Faces Pressure: Can SRS Rebound?",
         "url": "https://finnhub.io/api/news?id=eafdfc655068bffdde07a07c75570a4477a8553aeba61ffda07f683db80c99c4",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
+      {
+        "headline": "Peter Schiff Predicts a Housing Collapse Bigger Than 2008. Should You Buy Home Depot or Lowe's Stock?",
+        "url": "https://finnhub.io/api/news?id=da50736bfcb89feac57d24403007e244b3abcf9b1359ce3fcf3e83f78928df23",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
+      {
+        "headline": "Home Depot's Roofing Business Faces Pressure: Can SRS Rebound?",
+        "url": "https://finnhub.io/api/news?id=eafdfc655068bffdde07a07c75570a4477a8553aeba61ffda07f683db80c99c4",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
         "detected_at": "2026-12-21T21:58:43.801631+00:00"
       },
       {
@@ -115,21 +127,15 @@
         "url": "https://finnhub.io/api/news?id=db28c45556a3e34f845d2571ec87a2813dda5ffc5c061c7ec12dab3b5efb0d37",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
         "detected_at": "2026-12-20T01:00:39.011062+00:00"
-      },
-      {
-        "headline": "Mortgages Are “Never Going Back to Three Percent,” Says BofA’s Savita Subramanian. That Could Unlock Home Depot",
-        "url": "https://finnhub.io/api/news?id=db28c45556a3e34f845d2571ec87a2813dda5ffc5c061c7ec12dab3b5efb0d37",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
-      },
-      {
-        "headline": "Home Depot vs. Lowe's: Which Retail Stock Has More Upside for 2027?",
-        "url": "https://finnhub.io/api/news?id=ab7fc388b7ae6361093b46864f85a9586f845ebb7433d864347a5f0338688d56",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ],
     "COST": [
+      {
+        "headline": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?",
+        "url": "https://finnhub.io/api/news?id=ceeb6cd718579e0119611d9b8a403adfe4e889844c90f20399418dd42bb2d5d9",
+        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
       {
         "headline": "Should You Buy Walmart for Digital Growth Despite Its Premium Price?",
         "url": "https://finnhub.io/api/news?id=ceeb6cd718579e0119611d9b8a403adfe4e889844c90f20399418dd42bb2d5d9",
@@ -153,15 +159,15 @@
         "url": "https://finnhub.io/api/news?id=c49fd6cc968d516c5856129a498a96a0f281212ecf7aae99efc4fcfb4ecec608",
         "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
         "detected_at": "2026-12-18T18:42:55.332384+00:00"
-      },
-      {
-        "headline": "Albertson's: Sales & Balance Sheet Deterioration Concerns (Rating Downgrade)",
-        "url": "https://finnhub.io/api/news?id=66e122369f9db2519f742d75d7b974819ecc0c98a4475676ffccd204c293ff03",
-        "condition": "Valuation premium สูงมาก — บริษัทเองเตือนว่าราคาหุ้นสะท้อนความคาดหวังสูง; ความเสี่ยงหลักคือราคา ไม่ใช่ธุรกิจ — ถ้า comp/EPS พลาดเล็กน้อย ราคาร่วงแรง",
-        "detected_at": "2026-12-18T01:00:42.664039+00:00"
       }
     ],
     "TSM": [
+      {
+        "headline": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
+        "url": "https://finnhub.io/api/news?id=392c919c960354e90e962db50ba888ac62790a9e393028985effc99563868cfc",
+        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
       {
         "headline": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
         "url": "https://finnhub.io/api/news?id=594f432fe2076416121510aadc30ad038c1e4b043543a5a7ff4a8fa3c12f6315",
@@ -183,12 +189,6 @@
       {
         "headline": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
         "url": "https://finnhub.io/api/news?id=6a447e8b51bf6b0fea08da4309e2e1baac4cada4f8d7e1d2d7469cfd2911cf97",
-        "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
-        "detected_at": "2026-12-19T01:00:41.660633+00:00"
-      },
-      {
-        "headline": "Taiwan Semiconductor Manufacturing (TSM) Plans $23 Billion Texas Chip Campus With State Grants",
-        "url": "https://finnhub.io/api/news?id=6321e900a6e74e9791dc44713bfb3f0906b2eeacb20907d3a0751dd3a1fdd963",
         "condition": "ความเสี่ยงไต้หวัน-จีน = existential — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro/geopolitics แย่\" อย่างรุนแรง: ความขัดแย้งทางทหารกระทบ supply chain ชิปโลกและ TSMC โดยตรง",
         "detected_at": "2026-12-19T01:00:41.660633+00:00"
       }
@@ -227,6 +227,12 @@
     ],
     "ABBV": [
       {
+        "headline": "Here’s What $300,000 in 3 Big Pharma Dividend Stocks Pays Retirees Each Month in 2027",
+        "url": "https://finnhub.io/api/news?id=128fa5b1857652b754bcee4311d4b96191d6fa71c844f4820368ce361f260794",
+        "condition": "Patent cliff รุ่นถัดไป: Skyrizi/Rinvoq จะหมด exclusivity กลางทศวรรษ 2030s — concentration เดิมๆ กลับมา (เหมือน Humira) ต้องมี pipeline มาแทนอีกรอบ",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
+      {
         "headline": "Their House Is Paid Off and Two Pensions Cover the Bills. A $350,000 Dividend Portfolio Is Their Travel Fund",
         "url": "https://finnhub.io/api/news?id=99b4b4a8d4ff3c460c55ae1ef881db127a84d58d40e53b287e9dfecf67f3cf5c",
         "condition": "หนี้สูง + พึ่ง M&A เติม pipeline — ถ้าดีลแพง/ล้มเหลว กระทบ ROIC และ balance sheet",
@@ -261,6 +267,12 @@
     ],
     "HEI.A": [
       {
+        "headline": "Before You Buy Heico Stock, Settle This",
+        "url": "https://finnhub.io/api/news?id=8ec80c3117217d2186e6a4d707aab8b84294ebab41a696579812fb1dee244a42",
+        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
+      {
         "headline": "What Did Heico's Quarter Change For Its Stock?",
         "url": "https://finnhub.io/api/news?id=ff631e1fe7fb268ea641de8e4d66d260b5752e61d829603a9b3e2c87c4b04b20",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
@@ -283,15 +295,15 @@
         "url": "https://finnhub.io/api/news?id=b1e8f7ccc7b8d48d8815eaf551752f834b6f53639e8c25397650382c74bf6fd3",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
         "detected_at": "2026-12-18T18:42:55.332384+00:00"
-      },
-      {
-        "headline": "Heico Bullish on Demand Pipeline as Investors Focus on Incremental M&A, RBC Capital Markets Says",
-        "url": "https://finnhub.io/api/news?id=21c960a7562b9d92897f40abc1d194d58c9b417ce0d23f8c25597d7486681596",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-18T01:00:42.664039+00:00"
       }
     ],
     "JNJ": [
+      {
+        "headline": "Here’s What $300,000 in 3 Big Pharma Dividend Stocks Pays Retirees Each Month in 2027",
+        "url": "https://finnhub.io/api/news?id=128fa5b1857652b754bcee4311d4b96191d6fa71c844f4820368ce361f260794",
+        "condition": "Talc litigation เปิด tail risk ไม่จำกัด: มิ.ย. 2026 มี 68,000 คดีค้าง, ศาลปัด bankruptcy รอบ 3, JNJ ถอนข้อเสนอ settlement ~$7B และประกาศสู้คดี — แพ้ 2 คดีแรก + โดน verdict $1.5B (Maryland) — เป็นความเสี่ยงที่ประเมินมูลค่าไม่ได้",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
       {
         "headline": "Their House Is Paid Off and Two Pensions Cover the Bills. A $350,000 Dividend Portfolio Is Their Travel Fund",
         "url": "https://finnhub.io/api/news?id=99b4b4a8d4ff3c460c55ae1ef881db127a84d58d40e53b287e9dfecf67f3cf5c",
@@ -322,6 +334,12 @@
         "headline": "If Visa Stock Looks Expensive, You Need To Read This",
         "url": "https://finnhub.io/api/news?id=91ff9a0421ea148b3c370d1102aa0cfe34364519b5fa868a61b2e71b97a1b4ef",
         "condition": "Real-time/A2P payments (FedNow, Pix, UPI) อาจ bypass card network ในบางตลาด/use case ระยะยาว",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
+      {
+        "headline": "If Visa Stock Looks Expensive, You Need To Read This",
+        "url": "https://finnhub.io/api/news?id=91ff9a0421ea148b3c370d1102aa0cfe34364519b5fa868a61b2e71b97a1b4ef",
+        "condition": "Real-time/A2P payments (FedNow, Pix, UPI) อาจ bypass card network ในบางตลาด/use case ระยะยาว",
         "detected_at": "2026-12-21T21:58:43.801631+00:00"
       },
       {
@@ -329,14 +347,6 @@
         "url": "https://finnhub.io/api/news?id=75e85293b0e51d4f184b06ad745789a380a0fb0dbd633552a398614c766622de",
         "condition": "Regulatory/antitrust เป็นความเสี่ยงหลัก — interchange regulation (EU/US merchant litigation) อาจกด take rate; เป็น overhang ถาวร",
         "detected_at": "2026-12-18T01:00:42.664039+00:00"
-      }
-    ],
-    "UNH": [
-      {
-        "headline": "UnitedHealth's Medicaid Exposure: Could Funding Gaps Squeeze Margins?",
-        "url": "https://finnhub.io/api/news?id=86768a860f73e53107938dd1744d49e9879a203977071c3023d5fd6c000314ad",
-        "condition": "Medical cost trend ควบคุมยาก — FY2025 พิสูจน์ว่าต้นทุนพุ่งเกินคาดได้เร็ว กดกำไรทันที (operating −41%); earnings predictability ต่ำกว่าที่เคยเชื่อ",
-        "detected_at": "2026-12-15T01:00:38.714666+00:00"
       }
     ],
     "KO": [
@@ -353,14 +363,6 @@
         "detected_at": "2026-12-18T01:00:42.664039+00:00"
       }
     ],
-    "BRK.B": [
-      {
-        "headline": "Berkshire Hathaway: BNSF Vs. Every Class I Railroad Using Buffett's Framework",
-        "url": "https://finnhub.io/api/news?id=6adbf9c6bec6c315d51732837a8955ae0ab9a1881093c82639a77b0dc289ae84",
-        "condition": "net earnings noisy จาก mark-to-market — ต้องเข้าใจว่าดู operating earnings; พอร์ตกระจุกที่ Apple",
-        "detected_at": "2026-12-15T01:00:38.714666+00:00"
-      }
-    ],
     "NBIX": [
       {
         "headline": "How Pipeline Expansion At Neurocrine Biosciences (NBIX) Has Changed Its Investment Story",
@@ -373,12 +375,6 @@
         "url": "https://finnhub.io/api/news?id=7b1bb70c7943473971f61471e660074cbb2edc070de71152f3ec685aa7a85185",
         "condition": "รายได้กระจุกตัวที่ยาตัวเดียวสูงมาก — INGREZZA เป็น 81% ของยอดขาย ถ้ามีปัญหาด้านความปลอดภัยยา (safety signal) หรือคู่แข่งออกยาใหม่ที่ดีกว่า รายได้บริษัทจะกระทบทันที",
         "detected_at": "2026-12-16T22:07:17.199008+00:00"
-      },
-      {
-        "headline": "Neurocrine Biosciences: The Market May Be Underestimating Its Potential",
-        "url": "https://finnhub.io/api/news?id=126a6add251d7e461b5f9d818480b0a26ef4df7e130ebd1c5834a0f536502f1c",
-        "condition": "รายได้กระจุกตัวที่ยาตัวเดียวสูงมาก — INGREZZA เป็น 81% ของยอดขาย ถ้ามีปัญหาด้านความปลอดภัยยา (safety signal) หรือคู่แข่งออกยาใหม่ที่ดีกว่า รายได้บริษัทจะกระทบทันที",
-        "detected_at": "2026-12-15T01:00:38.714666+00:00"
       }
     ],
     "GE": [
@@ -508,6 +504,12 @@
       }
     ],
     "AMZN": [
+      {
+        "headline": "Why I’m Bearish on Anthropic (ANT) Despite Claude’s Growth",
+        "url": "https://finnhub.io/api/news?id=cf8b55c936583623610711cfab2c2b998f2e7fa8910447070cbd97f4d8f4d5ef",
+        "condition": "Capex AI สูงกว่ารายได้ AI ที่เกิดขึ้นจริงมาก — AWS AI revenue run rate $15B เทียบ capex ปีนี้ $200B เป็นช่องว่างใหญ่ ถ้าดีมานด์ AI ไม่โตทันการลงทุน จะกดดัน FCF และ ROIC ในระยะกลาง",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      },
       {
         "headline": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
         "url": "https://finnhub.io/api/news?id=261a4e15da2c472bc35e0d56edebd70d7c58ec42162129122ca637d8ae58be15",
