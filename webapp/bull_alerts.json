@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-22T01:00:49.657020+00:00",
+  "last_updated": "2026-12-22T20:17:17.458350+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Invest $50,000 Once, Collect Over $4,600 Every Year: 4 High-Yield Dividend Stocks to Buy Now",
+        "url": "https://finnhub.io/api/news?id=574ca91ce24b5c1f2ba5f16d8b18ceca114d6be479a21c1a46efba25b916b239",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-22T20:17:17.458350+00:00"
+      },
       {
         "headline": "Invest $50,000 Once, Collect Over $4,600 Every Year: 4 High-Yield Dividend Stocks to Buy Now",
         "url": "https://finnhub.io/api/news?id=574ca91ce24b5c1f2ba5f16d8b18ceca114d6be479a21c1a46efba25b916b239",
@@ -25,12 +31,6 @@
         "url": "https://finnhub.io/api/news?id=0fa3041754782ad4c377eb01e34c1c2af8439f3ac2547f91f7c2826309981c8d",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-19T18:10:51.790846+00:00"
-      },
-      {
-        "headline": "Hercules Capital Is Down 20% in 2026. Is Its Dividend Yield a Bargain Now?",
-        "url": "https://finnhub.io/api/news?id=3e2f15441b1de712ee9afa602947a9a05e4fafee221056af2ce1c014489fec2a",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-16T22:07:17.199008+00:00"
       }
     ],
     "V": [
@@ -54,6 +54,12 @@
       }
     ],
     "LEN": [
+      {
+        "headline": "Lennar Stock Dives 29% in Past 6 Months: Should Investors Steer Clear?",
+        "url": "https://finnhub.io/api/news?id=0d378f2db8881c791d27e7f3033cdc02352949abb0334a4cac917bad628fc723",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-22T20:17:17.458350+00:00"
+      },
       {
         "headline": "LEN's Q4 Earnings Call Highlights Demand & Margin Pressure",
         "url": "https://finnhub.io/api/news?id=b8c14b06f24227d1acc410aecf2ab69ceb9c127139d4776e47b991020b4d1cde",
@@ -146,6 +152,12 @@
       }
     ],
     "LOW": [
+      {
+        "headline": "Best Dividend Kings For 2027",
+        "url": "https://finnhub.io/api/news?id=e52f38c7ad844fc9d3e20aefa34ebabbaec9487c676f7a8e18c2eeb47cac2d3c",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-22T20:17:17.458350+00:00"
+      },
       {
         "headline": "Johnson & Johnson or Lowe’s: The One Dividend Stock I’d Hold for the Next 20 Years",
         "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
