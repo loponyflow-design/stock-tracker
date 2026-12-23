@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-23T01:01:07.812474+00:00",
+  "last_updated": "2026-12-23T19:51:24.311820+00:00",
   "alerts": {
     "ARCC": [
       {
         "headline": "4 Dividend Stocks Yielding Over 6% That Every Roth Should Hold in 2027",
         "url": "https://finnhub.io/api/news?id=e35aaa5853b5c5b5e631f076afe4a3ba8255543ad4ed1d7f2bd4dcf224be8be4",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
       },
       {
         "headline": "How to Build $1,000 a Month in Dividend Income With Ares Capital and Main Street Capital",
         "url": "https://finnhub.io/api/news?id=5cb6eb33ef8d53599bf146e660fd7a6cf160e3ac4f577b3379fe5d9c644537c3",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
       },
       {
         "headline": "How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From",
         "url": "https://finnhub.io/api/news?id=92660265e1dedadf634b35d56ef8769dfd733b34d6a49a533d7b8f45de9ea17c",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
       },
       {
         "headline": "Ares Capital Corporation (ARCC) is Attracting Investor Attention: Here is What You Should Know",
         "url": "https://finnhub.io/api/news?id=e3486fa34fadb7f115fae72ff5ba313a77bf3bb801ff88b9c05ec141c46725d2",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
       },
       {
-        "headline": "Invest $50,000 Once, Collect Over $4,600 Every Year: 4 High-Yield Dividend Stocks to Buy Now",
-        "url": "https://finnhub.io/api/news?id=574ca91ce24b5c1f2ba5f16d8b18ceca114d6be479a21c1a46efba25b916b239",
+        "headline": "4 Dividend Stocks Yielding Over 6% That Every Roth Should Hold in 2027",
+        "url": "https://finnhub.io/api/news?id=e35aaa5853b5c5b5e631f076afe4a3ba8255543ad4ed1d7f2bd4dcf224be8be4",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-22T20:17:17.458350+00:00"
+        "detected_at": "2026-12-23T01:01:07.812474+00:00"
       }
     ],
     "V": [
@@ -153,6 +153,12 @@
     ],
     "LOW": [
       {
+        "headline": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
+        "url": "https://finnhub.io/api/news?id=9f728786f3467d6aa13b99dbbc0400739463ba5845eaf0e2ee8a9bb65c460245",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
+      },
+      {
         "headline": "Best Dividend Kings For 2027",
         "url": "https://finnhub.io/api/news?id=e52f38c7ad844fc9d3e20aefa34ebabbaec9487c676f7a8e18c2eeb47cac2d3c",
         "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
@@ -169,6 +175,14 @@
         "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
         "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
         "detected_at": "2026-12-19T18:10:51.790846+00:00"
+      }
+    ],
+    "JNJ": [
+      {
+        "headline": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
+        "url": "https://finnhub.io/api/news?id=07789b015e93dcba329a573a45094d0bf79b6bbeb3365e39d4ebb339aa08a1d0",
+        "condition": "Scale Economies + Counter-Positioning ใน pipeline: TREMFYA โต +68% operational และ oncology (DARZALEX, CARVYKTI, RYBREVANT) กำลังขึ้นมาชดเชย STELARA — ถ้าทำได้ต่อเนื่องคือพิสูจน์ว่า R&D engine ยังเดินได้จริง",
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
       }
     ]
   }
