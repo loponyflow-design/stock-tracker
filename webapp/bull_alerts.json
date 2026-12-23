@@ -1,36 +1,36 @@
 {
-  "last_updated": "2026-12-22T20:17:17.458350+00:00",
+  "last_updated": "2026-12-23T01:01:07.812474+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "4 Dividend Stocks Yielding Over 6% That Every Roth Should Hold in 2027",
+        "url": "https://finnhub.io/api/news?id=e35aaa5853b5c5b5e631f076afe4a3ba8255543ad4ed1d7f2bd4dcf224be8be4",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+      },
+      {
+        "headline": "How to Build $1,000 a Month in Dividend Income With Ares Capital and Main Street Capital",
+        "url": "https://finnhub.io/api/news?id=5cb6eb33ef8d53599bf146e660fd7a6cf160e3ac4f577b3379fe5d9c644537c3",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+      },
+      {
+        "headline": "How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From",
+        "url": "https://finnhub.io/api/news?id=92660265e1dedadf634b35d56ef8769dfd733b34d6a49a533d7b8f45de9ea17c",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+      },
+      {
+        "headline": "Ares Capital Corporation (ARCC) is Attracting Investor Attention: Here is What You Should Know",
+        "url": "https://finnhub.io/api/news?id=e3486fa34fadb7f115fae72ff5ba313a77bf3bb801ff88b9c05ec141c46725d2",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+      },
       {
         "headline": "Invest $50,000 Once, Collect Over $4,600 Every Year: 4 High-Yield Dividend Stocks to Buy Now",
         "url": "https://finnhub.io/api/news?id=574ca91ce24b5c1f2ba5f16d8b18ceca114d6be479a21c1a46efba25b916b239",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-22T20:17:17.458350+00:00"
-      },
-      {
-        "headline": "Invest $50,000 Once, Collect Over $4,600 Every Year: 4 High-Yield Dividend Stocks to Buy Now",
-        "url": "https://finnhub.io/api/news?id=574ca91ce24b5c1f2ba5f16d8b18ceca114d6be479a21c1a46efba25b916b239",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-22T01:00:49.657020+00:00"
-      },
-      {
-        "headline": "Wall Street's \"Shadow Banks\" Are Quietly Paying Up to 11% in Dividends. Did the Fed Just Give Them a 2027 Tailwind?",
-        "url": "https://finnhub.io/api/news?id=65a4869b60777da319d4c33dbdfd621bbf9cc83ec71efd51ee6668414f96af73",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-21T21:58:43.801631+00:00"
-      },
-      {
-        "headline": "Hercules Capital Is Down 19% From Its High. Is Its Dividend Yield a Bargain Now?",
-        "url": "https://finnhub.io/api/news?id=00ed3c958cb19038d0cba88ec55f163d0eaa4ad64fd89bfa2e7727f82db28509",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
-      },
-      {
-        "headline": "Want $900 in Passive Income? Invest $3,000 Into These 4 Dividend Stocks.",
-        "url": "https://finnhub.io/api/news?id=0fa3041754782ad4c377eb01e34c1c2af8439f3ac2547f91f7c2826309981c8d",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ],
     "V": [
@@ -57,6 +57,12 @@
       {
         "headline": "Lennar Stock Dives 29% in Past 6 Months: Should Investors Steer Clear?",
         "url": "https://finnhub.io/api/news?id=0d378f2db8881c791d27e7f3033cdc02352949abb0334a4cac917bad628fc723",
+        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
+        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+      },
+      {
+        "headline": "Lennar Stock Dives 29% in Past 6 Months: Should Investors Steer Clear?",
+        "url": "https://finnhub.io/api/news?id=0d378f2db8881c791d27e7f3033cdc02352949abb0334a4cac917bad628fc723",
         "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
         "detected_at": "2026-12-22T20:17:17.458350+00:00"
       },
@@ -75,12 +81,6 @@
       {
         "headline": "Lennar Stock Sinks as Housing Freeze and Land Strategy Hit Earnings",
         "url": "https://finnhub.io/api/news?id=6fc4eab681734a24a9aa6a13946eecfb8ae25e0bdd393213da92bd49a87172e5",
-        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
-        "detected_at": "2026-12-17T01:00:42.021533+00:00"
-      },
-      {
-        "headline": "Lennar Sinks 8% on Steep Q4 Miss as CEO Says Market “Continued to Materially Deteriorate”",
-        "url": "https://finnhub.io/api/news?id=e71da602278c0abe78479e928e6436539e866cac0849350afde361e568f891f6",
         "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
         "detected_at": "2026-12-17T01:00:42.021533+00:00"
       }
