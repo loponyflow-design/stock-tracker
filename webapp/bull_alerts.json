@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T01:00:48.471077+00:00",
+  "last_updated": "2026-12-24T19:52:20.324411+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -54,6 +54,12 @@
       }
     ],
     "LEN": [
+      {
+        "headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
+        "url": "https://finnhub.io/api/news?id=f9bc1e83cb1c547ecdd63f33d58c38fc9b64dd35bca8dc67c1c0a9d12151e483",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-24T19:52:20.324411+00:00"
+      },
       {
         "headline": "Lennar Stock Dives 29% in Past 6 Months: Should Investors Steer Clear?",
         "url": "https://finnhub.io/api/news?id=0d378f2db8881c791d27e7f3033cdc02352949abb0334a4cac917bad628fc723",
@@ -114,6 +120,12 @@
         "headline": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
         "url": "https://finnhub.io/api/news?id=9f728786f3467d6aa13b99dbbc0400739463ba5845eaf0e2ee8a9bb65c460245",
         "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-24T19:52:20.324411+00:00"
+      },
+      {
+        "headline": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
+        "url": "https://finnhub.io/api/news?id=9f728786f3467d6aa13b99dbbc0400739463ba5845eaf0e2ee8a9bb65c460245",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
         "detected_at": "2026-12-24T01:00:48.471077+00:00"
       },
       {
@@ -133,12 +145,6 @@
         "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
         "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
         "detected_at": "2026-12-20T01:00:39.011062+00:00"
-      },
-      {
-        "headline": "Johnson & Johnson or Lowe’s: The One Dividend Stock I’d Hold for the Next 20 Years",
-        "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
-        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ],
     "JNJ": [
@@ -147,6 +153,14 @@
         "url": "https://finnhub.io/api/news?id=07789b015e93dcba329a573a45094d0bf79b6bbeb3365e39d4ebb339aa08a1d0",
         "condition": "Scale Economies + Counter-Positioning ใน pipeline: TREMFYA โต +68% operational และ oncology (DARZALEX, CARVYKTI, RYBREVANT) กำลังขึ้นมาชดเชย STELARA — ถ้าทำได้ต่อเนื่องคือพิสูจน์ว่า R&D engine ยังเดินได้จริง",
         "detected_at": "2026-12-23T19:51:24.311820+00:00"
+      }
+    ],
+    "BRK.B": [
+      {
+        "headline": "Five Years in Occidental Petroleum Turned $1,000 Into More Than $1,800. Ten Years Turned It Into Less Than $1,000",
+        "url": "https://finnhub.io/api/news?id=4b467e0b63c4471826e8239e4fe49ea5dad1b49b3877552fc38dda6fb9a76732",
+        "condition": "Fortress balance sheet + anti-fragile — เงินสด $397B + ธุรกิจกระจาย ทำให้ รอด (และได้ประโยชน์) เมื่อ macro แย่ — ตรงสไตล์ \"เลี่ยงหุ้นที่พังเมื่อเศรษฐกิจแย่\" อย่างยิ่ง (Berkshire ซื้อตอนคนอื่นกลัว)",
+        "detected_at": "2026-12-24T19:52:20.324411+00:00"
       }
     ]
   }
