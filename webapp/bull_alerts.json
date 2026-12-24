@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T19:51:24.311820+00:00",
+  "last_updated": "2026-12-24T01:00:48.471077+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -77,48 +77,6 @@
         "url": "https://finnhub.io/api/news?id=b8c14b06f24227d1acc410aecf2ab69ceb9c127139d4776e47b991020b4d1cde",
         "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
         "detected_at": "2026-12-18T18:42:55.332384+00:00"
-      },
-      {
-        "headline": "Lennar Stock Sinks as Housing Freeze and Land Strategy Hit Earnings",
-        "url": "https://finnhub.io/api/news?id=6fc4eab681734a24a9aa6a13946eecfb8ae25e0bdd393213da92bd49a87172e5",
-        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
-        "detected_at": "2026-12-17T01:00:42.021533+00:00"
-      }
-    ],
-    "AVGO": [
-      {
-        "headline": "SpaceX partners with Broadcom to develop custom AI chip, Reuters reports",
-        "url": "https://finnhub.io/api/news?id=0bd672a8e5ba4434212e0ebeb4cc527ee842b7f400b542204a5665a2d6f3fa51",
-        "condition": "Process power ในการออกแบบชิป custom silicon — ความเชี่ยวชาญออกแบบชิป AI เฉพาะทางให้ hyperscaler แต่ละรายสร้างมาหลายปี คู่แข่งใหม่เข้ามาแทนที่ยากในระยะสั้น",
-        "detected_at": "2026-12-17T01:00:42.021533+00:00"
-      }
-    ],
-    "ABBV": [
-      {
-        "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Payouts for 50+ Years",
-        "url": "https://finnhub.io/api/news?id=6fbc1202b64cd16a741b3e5d2132e07cd5641deedccdd9438082bc2f919a2133",
-        "condition": "demand ยาทน recession (คนป่วยต้องรักษา) — ตรงสไตล์ \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\"",
-        "detected_at": "2026-12-17T01:00:42.021533+00:00"
-      },
-      {
-        "headline": "Retirees: 4 Unstoppable Dividend King Healthcare Stocks That Have Raised Payouts for 50+ Years",
-        "url": "https://finnhub.io/api/news?id=6fbc1202b64cd16a741b3e5d2132e07cd5641deedccdd9438082bc2f919a2133",
-        "condition": "demand ยาทน recession (คนป่วยต้องรักษา) — ตรงสไตล์ \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\"",
-        "detected_at": "2026-12-16T22:07:17.199008+00:00"
-      }
-    ],
-    "STZ": [
-      {
-        "headline": "Constellation Brands (STZ) Stock Looks Reasonable With Earnings In Focus",
-        "url": "https://finnhub.io/api/news?id=e44775fdd25bd3df8e602f7e73b3c22bf5ab6d0c412cfe02f9196e31002a67fe",
-        "condition": "Brand power ที่ลูกค้าเหนียวแน่นในกลุ่มเบียร์นำเข้า — Modelo แซง Bud Light ขึ้นเป็นเบียร์ขายดีสุดในสหรัฐฯ มาหลายปี ความภักดีต่อแบรนด์ในกลุ่มผู้บริโภคเบียร์นำเข้าสูง เปลี่ยนพฤติกรรมยาก",
-        "detected_at": "2026-12-17T01:00:42.021533+00:00"
-      },
-      {
-        "headline": "Constellation Brands (STZ) Stock Looks Reasonable With Earnings In Focus",
-        "url": "https://finnhub.io/api/news?id=e44775fdd25bd3df8e602f7e73b3c22bf5ab6d0c412cfe02f9196e31002a67fe",
-        "condition": "Brand power ที่ลูกค้าเหนียวแน่นในกลุ่มเบียร์นำเข้า — Modelo แซง Bud Light ขึ้นเป็นเบียร์ขายดีสุดในสหรัฐฯ มาหลายปี ความภักดีต่อแบรนด์ในกลุ่มผู้บริโภคเบียร์นำเข้าสูง เปลี่ยนพฤติกรรมยาก",
-        "detected_at": "2026-12-16T22:07:17.199008+00:00"
       }
     ],
     "DHI": [
@@ -152,6 +110,12 @@
       }
     ],
     "LOW": [
+      {
+        "headline": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
+        "url": "https://finnhub.io/api/news?id=9f728786f3467d6aa13b99dbbc0400739463ba5845eaf0e2ee8a9bb65c460245",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-24T01:00:48.471077+00:00"
+      },
       {
         "headline": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
         "url": "https://finnhub.io/api/news?id=9f728786f3467d6aa13b99dbbc0400739463ba5845eaf0e2ee8a9bb65c460245",
