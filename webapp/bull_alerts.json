@@ -1,7 +1,13 @@
 {
-  "last_updated": "2026-12-25T01:00:41.153342+00:00",
+  "last_updated": "2026-12-25T19:40:03.170340+00:00",
   "alerts": {
     "ARCC": [
+      {
+        "headline": "Ares Capital (ARCC) Beats Stock Market Upswing: What Investors Need to Know",
+        "url": "https://finnhub.io/api/news?id=28d7f38207ac4e548e71bb8662026465dfdfcbe168314852f1ad94a701cb72e1",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-25T19:40:03.170340+00:00"
+      },
       {
         "headline": "4 Dividend Stocks Yielding Over 6% That Every Roth Should Hold in 2027",
         "url": "https://finnhub.io/api/news?id=e35aaa5853b5c5b5e631f076afe4a3ba8255543ad4ed1d7f2bd4dcf224be8be4",
@@ -25,12 +31,6 @@
         "url": "https://finnhub.io/api/news?id=e3486fa34fadb7f115fae72ff5ba313a77bf3bb801ff88b9c05ec141c46725d2",
         "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
         "detected_at": "2026-12-23T19:51:24.311820+00:00"
-      },
-      {
-        "headline": "4 Dividend Stocks Yielding Over 6% That Every Roth Should Hold in 2027",
-        "url": "https://finnhub.io/api/news?id=e35aaa5853b5c5b5e631f076afe4a3ba8255543ad4ed1d7f2bd4dcf224be8be4",
-        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
-        "detected_at": "2026-12-23T01:01:07.812474+00:00"
       }
     ],
     "V": [
@@ -39,21 +39,15 @@
         "url": "https://finnhub.io/api/news?id=9497297043408669a010b897f483ab4707b481dcbd3e35b50e5237387cf37238",
         "condition": "Network Economies + Scale + Brand ที่แทบลอกเลียนไม่ได้ — duopoly กับ Mastercard, สร้างมาหลายสิบปี; secular tailwind จาก cash → digital ทั่วโลกยังเหลือ runway ยาว",
         "detected_at": "2026-12-22T01:00:49.657020+00:00"
-      },
-      {
-        "headline": "Hedge Fund Billionaire Chris Hohn’s TCI Added 37% More Martin Marietta to a $49.6 Billion Stock Portfolio",
-        "url": "https://finnhub.io/api/news?id=177d6ef5dca911e04e407c2f1c4d66f89db2a59209222d7fe3d7a82baec83405",
-        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
-        "detected_at": "2026-12-18T18:42:55.332384+00:00"
-      },
-      {
-        "headline": "How Investors Are Reacting To Visa (V) AI Payments Expansion",
-        "url": "https://finnhub.io/api/news?id=4ab2ef6aa72e6c46066ee564503624931e2bc70841b8b9ee3985ddbdd225a8f1",
-        "condition": "New flows + value-added services โตเร็วกว่า core (+20-28%) — ขยาย TAM เกินแค่ consumer payments",
-        "detected_at": "2026-12-18T18:42:55.332384+00:00"
       }
     ],
     "LEN": [
+      {
+        "headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
+        "url": "https://finnhub.io/api/news?id=f9bc1e83cb1c547ecdd63f33d58c38fc9b64dd35bca8dc67c1c0a9d12151e483",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-25T19:40:03.170340+00:00"
+      },
       {
         "headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
         "url": "https://finnhub.io/api/news?id=f9bc1e83cb1c547ecdd63f33d58c38fc9b64dd35bca8dc67c1c0a9d12151e483",
@@ -77,20 +71,6 @@
         "url": "https://finnhub.io/api/news?id=0d378f2db8881c791d27e7f3033cdc02352949abb0334a4cac917bad628fc723",
         "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
         "detected_at": "2026-12-22T20:17:17.458350+00:00"
-      },
-      {
-        "headline": "LEN's Q4 Earnings Call Highlights Demand & Margin Pressure",
-        "url": "https://finnhub.io/api/news?id=b8c14b06f24227d1acc410aecf2ab69ceb9c127139d4776e47b991020b4d1cde",
-        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
-        "detected_at": "2026-12-19T01:00:41.660633+00:00"
-      }
-    ],
-    "DHI": [
-      {
-        "headline": "Lennar Stock At $65: Buy After A 97% Profit Drop?",
-        "url": "https://finnhub.io/api/news?id=6c5b6fedf3e4c7075986d9fe163b682510b4da7f4272c0fc7ca7defbe648425c",
-        "condition": "Balance sheet อนุรักษ์นิยม — net debt/cap 11%, FCF แข็ง → ซื้อหุ้นคืน + รอด down-cycle ได้",
-        "detected_at": "2026-12-18T01:00:42.664039+00:00"
       }
     ],
     "RBRK": [
@@ -99,12 +79,6 @@
         "url": "https://finnhub.io/api/news?id=dd653b3964fe062733cc53d7540a76654f7062c10d8d405fba8ae081345aef42",
         "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
         "detected_at": "2026-12-21T21:58:43.801631+00:00"
-      },
-      {
-        "headline": "Data Protection and Replication Software Market Forecast to Grow from $7.74 Billion (2026) to $10.61 Billion by 2030, Profiling Commvault, Rubrik, Veeam & 21 Other Key Players",
-        "url": "https://finnhub.io/api/news?id=cd1cfac89c4385b51711d05be4b0d5c07f1ad4a727873e5a53d654742697f533",
-        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
-        "detected_at": "2026-12-18T18:42:55.332384+00:00"
       }
     ],
     "LAMR": [
