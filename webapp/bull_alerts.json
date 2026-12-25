@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T19:52:20.324411+00:00",
+  "last_updated": "2026-12-25T01:00:41.153342+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -58,6 +58,12 @@
         "headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
         "url": "https://finnhub.io/api/news?id=f9bc1e83cb1c547ecdd63f33d58c38fc9b64dd35bca8dc67c1c0a9d12151e483",
         "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-25T01:00:41.153342+00:00"
+      },
+      {
+        "headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
+        "url": "https://finnhub.io/api/news?id=f9bc1e83cb1c547ecdd63f33d58c38fc9b64dd35bca8dc67c1c0a9d12151e483",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
         "detected_at": "2026-12-24T19:52:20.324411+00:00"
       },
       {
@@ -77,12 +83,6 @@
         "url": "https://finnhub.io/api/news?id=b8c14b06f24227d1acc410aecf2ab69ceb9c127139d4776e47b991020b4d1cde",
         "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
         "detected_at": "2026-12-19T01:00:41.660633+00:00"
-      },
-      {
-        "headline": "LEN's Q4 Earnings Call Highlights Demand & Margin Pressure",
-        "url": "https://finnhub.io/api/news?id=b8c14b06f24227d1acc410aecf2ab69ceb9c127139d4776e47b991020b4d1cde",
-        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
-        "detected_at": "2026-12-18T18:42:55.332384+00:00"
       }
     ],
     "DHI": [
