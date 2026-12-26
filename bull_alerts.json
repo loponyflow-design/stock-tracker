@@ -1,0 +1,141 @@
+{
+  "last_updated": "2026-12-26T01:00:44.773803+00:00",
+  "alerts": {
+    "ARCC": [
+      {
+        "headline": "Ares Capital (ARCC) Beats Stock Market Upswing: What Investors Need to Know",
+        "url": "https://finnhub.io/api/news?id=28d7f38207ac4e548e71bb8662026465dfdfcbe168314852f1ad94a701cb72e1",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-25T19:40:03.170340+00:00"
+      },
+      {
+        "headline": "4 Dividend Stocks Yielding Over 6% That Every Roth Should Hold in 2027",
+        "url": "https://finnhub.io/api/news?id=e35aaa5853b5c5b5e631f076afe4a3ba8255543ad4ed1d7f2bd4dcf224be8be4",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
+      },
+      {
+        "headline": "How to Build $1,000 a Month in Dividend Income With Ares Capital and Main Street Capital",
+        "url": "https://finnhub.io/api/news?id=5cb6eb33ef8d53599bf146e660fd7a6cf160e3ac4f577b3379fe5d9c644537c3",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
+      },
+      {
+        "headline": "How to Build $1,000 a Month in Dividend Income With Chevron, the Stock Berkshire Collects $600 Million a Year From",
+        "url": "https://finnhub.io/api/news?id=92660265e1dedadf634b35d56ef8769dfd733b34d6a49a533d7b8f45de9ea17c",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
+      },
+      {
+        "headline": "Ares Capital Corporation (ARCC) is Attracting Investor Attention: Here is What You Should Know",
+        "url": "https://finnhub.io/api/news?id=e3486fa34fadb7f115fae72ff5ba313a77bf3bb801ff88b9c05ec141c46725d2",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
+      }
+    ],
+    "V": [
+      {
+        "headline": "Visa (V) Remains Sole Card Network In Nine Regional Markets",
+        "url": "https://finnhub.io/api/news?id=9497297043408669a010b897f483ab4707b481dcbd3e35b50e5237387cf37238",
+        "condition": "Network Economies + Scale + Brand ที่แทบลอกเลียนไม่ได้ — duopoly กับ Mastercard, สร้างมาหลายสิบปี; secular tailwind จาก cash → digital ทั่วโลกยังเหลือ runway ยาว",
+        "detected_at": "2026-12-22T01:00:49.657020+00:00"
+      }
+    ],
+    "LEN": [
+      {
+        "headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
+        "url": "https://finnhub.io/api/news?id=f9bc1e83cb1c547ecdd63f33d58c38fc9b64dd35bca8dc67c1c0a9d12151e483",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-25T19:40:03.170340+00:00"
+      },
+      {
+        "headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
+        "url": "https://finnhub.io/api/news?id=f9bc1e83cb1c547ecdd63f33d58c38fc9b64dd35bca8dc67c1c0a9d12151e483",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-25T01:00:41.153342+00:00"
+      },
+      {
+        "headline": "Should Weaker Outlook Require Action From Lennar (LEN) Investors?",
+        "url": "https://finnhub.io/api/news?id=f9bc1e83cb1c547ecdd63f33d58c38fc9b64dd35bca8dc67c1c0a9d12151e483",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-24T19:52:20.324411+00:00"
+      },
+      {
+        "headline": "Lennar Stock Dives 29% in Past 6 Months: Should Investors Steer Clear?",
+        "url": "https://finnhub.io/api/news?id=0d378f2db8881c791d27e7f3033cdc02352949abb0334a4cac917bad628fc723",
+        "condition": "Scale + market share strategy — Lennar ยอมกด margin เพื่อรักษา/เพิ่มส่วนแบ่ง; ถ้า housing cycle ฟื้น + cost ลด margin มี room เด้งกลับ (mgmt บอก Q1 = จุดต่ำ)",
+        "detected_at": "2026-12-23T01:01:07.812474+00:00"
+      },
+      {
+        "headline": "Lennar Stock Dives 29% in Past 6 Months: Should Investors Steer Clear?",
+        "url": "https://finnhub.io/api/news?id=0d378f2db8881c791d27e7f3033cdc02352949abb0334a4cac917bad628fc723",
+        "condition": "Millrose asset-light land model — ลด capital ในที่ดิน เพิ่ม ROE/flexibility ถ้าโมเดลพิสูจน์ได้",
+        "detected_at": "2026-12-22T20:17:17.458350+00:00"
+      }
+    ],
+    "RBRK": [
+      {
+        "headline": "Rubrik (RBRK) Virtual Vault Launch Keeps Valuation Questions In Play",
+        "url": "https://finnhub.io/api/news?id=dd653b3964fe062733cc53d7540a76654f7062c10d8d405fba8ae081345aef42",
+        "condition": "Cyber resilience เป็น secular tailwind — ransomware เพิ่มขึ้น, security budget resilient กว่า IT ทั่วไป; demand structural",
+        "detected_at": "2026-12-21T21:58:43.801631+00:00"
+      }
+    ],
+    "LAMR": [
+      {
+        "headline": "Dividend Announcements: December 5-11, 2026 (Part 2 Of 2)",
+        "url": "https://finnhub.io/api/news?id=fbee1e3dcc5c2096f56591e27e2dae869827ca6c72e2c99b81d70bade00b9a72",
+        "condition": "AFFO + dividend โตสม่ำเสมอ + yield ~5% — เหมาะถือเพื่อ income ระยะยาว; digital billboard conversion เป็น growth lever (เปลี่ยน 1 ป้ายให้โฆษณาหลายราย)",
+        "detected_at": "2026-12-19T18:10:51.790846+00:00"
+      }
+    ],
+    "LOW": [
+      {
+        "headline": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
+        "url": "https://finnhub.io/api/news?id=9f728786f3467d6aa13b99dbbc0400739463ba5845eaf0e2ee8a9bb65c460245",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-24T19:52:20.324411+00:00"
+      },
+      {
+        "headline": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
+        "url": "https://finnhub.io/api/news?id=9f728786f3467d6aa13b99dbbc0400739463ba5845eaf0e2ee8a9bb65c460245",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-24T01:00:48.471077+00:00"
+      },
+      {
+        "headline": "This Dividend King Lagged the Market in 2026. Here’s Why 2027 Could Be Different",
+        "url": "https://finnhub.io/api/news?id=9f728786f3467d6aa13b99dbbc0400739463ba5845eaf0e2ee8a9bb65c460245",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
+      },
+      {
+        "headline": "Best Dividend Kings For 2027",
+        "url": "https://finnhub.io/api/news?id=e52f38c7ad844fc9d3e20aefa34ebabbaec9487c676f7a8e18c2eeb47cac2d3c",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-22T20:17:17.458350+00:00"
+      },
+      {
+        "headline": "Johnson & Johnson or Lowe’s: The One Dividend Stock I’d Hold for the Next 20 Years",
+        "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
+        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
+        "detected_at": "2026-12-20T01:00:39.011062+00:00"
+      }
+    ],
+    "JNJ": [
+      {
+        "headline": "Gilead (GILD) Stock: Can Zenddmya Challenge Carvykti?",
+        "url": "https://finnhub.io/api/news?id=07789b015e93dcba329a573a45094d0bf79b6bbeb3365e39d4ebb339aa08a1d0",
+        "condition": "Scale Economies + Counter-Positioning ใน pipeline: TREMFYA โต +68% operational และ oncology (DARZALEX, CARVYKTI, RYBREVANT) กำลังขึ้นมาชดเชย STELARA — ถ้าทำได้ต่อเนื่องคือพิสูจน์ว่า R&D engine ยังเดินได้จริง",
+        "detected_at": "2026-12-23T19:51:24.311820+00:00"
+      }
+    ],
+    "BRK.B": [
+      {
+        "headline": "Five Years in Occidental Petroleum Turned $1,000 Into More Than $1,800. Ten Years Turned It Into Less Than $1,000",
+        "url": "https://finnhub.io/api/news?id=4b467e0b63c4471826e8239e4fe49ea5dad1b49b3877552fc38dda6fb9a76732",
+        "condition": "Fortress balance sheet + anti-fragile — เงินสด $397B + ธุรกิจกระจาย ทำให้ รอด (และได้ประโยชน์) เมื่อ macro แย่ — ตรงสไตล์ \"เลี่ยงหุ้นที่พังเมื่อเศรษฐกิจแย่\" อย่างยิ่ง (Berkshire ซื้อตอนคนอื่นกลัว)",
+        "detected_at": "2026-12-24T19:52:20.324411+00:00"
+      }
+    ]
+  }
+}
