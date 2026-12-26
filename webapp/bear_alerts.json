@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T01:00:44.773803+00:00",
+  "last_updated": "2026-12-26T18:42:38.711792+00:00",
   "alerts": {
     "AAPL": [
       {
@@ -35,6 +35,18 @@
     ],
     "TSLA": [
       {
+        "headline": "Tesla gears up for UK household energy launch",
+        "url": "https://finnhub.io/api/news?id=cc6ed899be29b7d75fc9e3bcecaf841eceb15d63d91c400bed57cfe877aeb6fc",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
+        "headline": "Consumer Tech (Dec 21-24): Elon Musk's Neuralink Ready To Implant Device In Human, Meta Faces Sales Ban On Glasses & More",
+        "url": "https://finnhub.io/api/news?id=db7f038d9705a265f13ebaeb47ed829939c177e9cecea464a20266557dea24cc",
+        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
         "headline": "‘Tesla FSD Is Mindblowing,’ Says Elon Musk, Who Also Floated 200 MPGe for Cybercab. Tesla Has Jumped 8% in a Week",
         "url": "https://finnhub.io/api/news?id=d2889b312182f8c5a1b19627fc053a3a316bbdcf5542ce6d35acb9b08a4b2879",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
@@ -51,18 +63,6 @@
         "url": "https://finnhub.io/api/news?id=ada54b130956faf51e96211a14f590d73693fc9873f96f7426a1c2032ae90869",
         "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
         "detected_at": "2026-12-25T01:00:41.153342+00:00"
-      },
-      {
-        "headline": "Musk: “200 Miles per Gallon Equivalent Might Be Possible” for Cybercab. So Where Does That Leave Lucid?",
-        "url": "https://finnhub.io/api/news?id=92b139316c8a7050243459606c0c617096b46fa3ef20d949536375c205a026d8",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-25T01:00:41.153342+00:00"
-      },
-      {
-        "headline": "Tesla Delivers First $29,990 Cybercab to Private Customer",
-        "url": "https://finnhub.io/api/news?id=be6a7f8b6721767a289fb909d02e8de83752349a9c4288ad9f9200a1b1725a6f",
-        "condition": "แบรนด์ Tesla ในหลายตลาดเริ่มแตกแยกกับภาพลักษณ์ของ Elon Musk — ถ้า brand damage ลึกขึ้น ราคาลดไม่ช่วยแล้ว",
-        "detected_at": "2026-12-25T01:00:41.153342+00:00"
       }
     ],
     "KBANK": [
@@ -70,35 +70,53 @@
         "headline": "CGSI ชี้ SET แกว่งขึ้นลุ้นแตะ 1,465 จุด รับสหรัฐฯ-จีนยืดพักรบการค้า ชู DELTA-KBANK - ข่าวหุ้นธุรกิจออนไลน์",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBheV9jazF1V1NXVW00TXlka2pJY29DSENteXd6X25GLXhCLUdpRXRGV1RsbWJfRFhHRXY5V2FvUzRxMjI4czJndHd5bw?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-26T01:00:44.773803+00:00"
-      },
-      {
-        "headline": "KBANK ปันผลระหว่างกาล 2 บาท\n\n#KBANK #ปันผล #หุ้นไทย #หุ้น #set - Facebook",
-        "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOSktMVncwYk01d09Ed2pwczEwWjBZWTlwVlBrQXVwOTlzUWVRQVVXLXkxVFdzaHlxREM3VmU3UDVjNW1pU1VnMzNURWU5VkdaTElaRFVuLXMtRzNGellfOFRQSmlGZHJyc1FMWnplUThxc2FsdlhLRDVNZXlyS1dKcG5RZlRmaWRmTGdLMFhxQmVzRUJneDEyNUMyY0NUM3BFbk1Bd2s1aVAxU19RcFc0dWhpaGZKdFlxeTJULU42TVVkYTRmV2lTcmlFZGxERW44c1AxQXktNUhac1lBQVpGSUhEdzdZdmFIZ1FfVmw4ejVmQlI3U2VJZFctcFFoLXU1QjZ3U3RHVjZENk9GWEV3OVlSSzZoTV8zZWZkSloxN1ktTlFzVVhkLUhySWh2S1FDdWZyT2lYN3k5aFJhUW1pT01QS29uV1B2THlZS213MThTS0Zhd0k0Mzh1ZkxaM0syLW9hTExnbkFHb2d4RkE3TTNxZnhtemRURWdtTFVpNU41N1BITS1ndmplR2RUTHBBbHh0VGhvOUR5dmxCN0locFg1WldRakxnU0pCTTVabS1Dc2REQl92NWdBelpmcXI2a0pYT0ZjWVRQMnE2UzFRZnR4eFRnOFFLZzMyZ1R1Qy1IbnhYNG5vMEhMaW5XbV9nSjNmVDFleHh6N184OWt3OGZ4MzFmWlN3bXZRaWFfczIxbnlmRDRsM2tLcE1iM2VWQmUwS2R3?oc=5",
-        "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-26T01:00:44.773803+00:00"
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
       },
       {
         "headline": "KBANK ส่องหุ้นร้อน 6 ส.ค. 69 - Share2Trade",
         "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRG9EZVA5ZENtZXBneDA2Q29IcnJ3ZFBYdVVOQTFadTA5N1NXcmJsclAxcjFSSkZmTVpxZEVDV2xjd2x2VFJGdThCYnFZMzNBV3Z2MjVZSnRWOUNLNFdRNHZBd3VJTXMyRnlkVUFPYzdEcl8xZUtqVlVzdVI4dHNwcEZ2YXBGZzljZVFyMzFwMVNQOW1yWnpiZUJDbzJsc0c4NkktZnlmOUhNeE41elc0dDFHOGtabk1DZ21jLUwxazhTOWswdjNDYVFRSUtBcVh5VF90WXIyWGlaQms3ZXlySC1CT192cWMxbFVTeS1abUJINk9tQzhoUWFIQjVSN1ZsaWJWMEhPYXY?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-26T01:00:44.773803+00:00"
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
       },
       {
         "headline": "หุ้นไทยวันนี้พลิกเป็นบวก 1.15 จุด ซื้อ KBANK-TRUE ขาย DELTA - Thunhoon",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0R2x0VjZFcC0xdDFoSlZQRDdUeUhrbV95OTEzRXBlVDJHa3c3dk4ySlBTZHZzaXZab2JKLUxCbHBfdWl2Q1owdFkzNFVMdXM0QWswa0RBRWRsb3l4RmhMWXVRMU1oYzg?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-26T01:00:44.773803+00:00"
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
+        "headline": "KBANK ปันผลระหว่างกาล 2 บาท\n\n#KBANK #ปันผล #หุ้นไทย #หุ้น #set - Facebook",
+        "url": "https://news.google.com/rss/articles/CBMipgRBVV95cUxOSktMVncwYk01d09Ed2pwczEwWjBZWTlwVlBrQXVwOTlzUWVRQVVXLXkxVFdzaHlxREM3VmU3UDVjNW1pU1VnMzNURWU5VkdaTElaRFVuLXMtRzNGellfOFRQSmlGZHJyc1FMWnplUThxc2FsdlhLRDVNZXlyS1dKcG5RZlRmaWRmTGdLMFhxQmVzRUJneDEyNUMyY0NUM3BFbk1Bd2s1aVAxU19RcFc0dWhpaGZKdFlxeTJULU42TVVkYTRmV2lTcmlFZGxERW44c1AxQXktNUhac1lBQVpGSUhEdzdZdmFIZ1FfVmw4ejVmQlI3U2VJZFctcFFoLXU1QjZ3U3RHVjZENk9GWEV3OVlSSzZoTV8zZWZkSloxN1ktTlFzVVhkLUhySWh2S1FDdWZyT2lYN3k5aFJhUW1pT01QS29uV1B2THlZS213MThTS0Zhd0k0Mzh1ZkxaM0syLW9hTExnbkFHb2d4RkE3TTNxZnhtemRURWdtTFVpNU41N1BITS1ndmplR2RUTHBBbHh0VGhvOUR5dmxCN0locFg1WldRakxnU0pCTTVabS1Dc2REQl92NWdBelpmcXI2a0pYT0ZjWVRQMnE2UzFRZnR4eFRnOFFLZzMyZ1R1Qy1IbnhYNG5vMEhMaW5XbV9nSjNmVDFleHh6N184OWt3OGZ4MzFmWlN3bXZRaWFfczIxbnlmRDRsM2tLcE1iM2VWQmUwS2R3?oc=5",
+        "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
       },
       {
         "headline": "“บล.กรุงศรี” มอง SET ฟื้นตัว ชู DELTA-PTTGC-KBANK หุ้นเด่นสัปดาห์นี้ | ข่าวหุ้นธุรกิจ - LINE TODAY",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMkdHdFFabzNXTDltMm9kMnIyN29nSXJ2a01jY0gyLWpaRFVNN3VwUWJDbjl0Y3p0QVR6bXVnczhMd21rSG1pMW1HeGNodEl0NEZHQ29MbVdsdWRsQlR3RTZxVWp2ZFBhYk5sc2FsdVpZeHNGNFlkOUIxVF92b05LVQ?oc=5",
         "condition": "KBANK เปิดเผยเองว่า 10% ของ portfolio มีความเสี่ยงจาก Middle East conflict — ถ้าสถานการณ์ยืดเยื้อ NPL จะขึ้นเกินคาด H2 2026",
-        "detected_at": "2026-12-26T01:00:44.773803+00:00"
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
       }
     ],
     "LOW": [
       {
+        "headline": "Home Depot: Building A Stronger Business In A Weak Housing Market",
+        "url": "https://finnhub.io/api/news?id=d7ddd3f41d126a72474ea8eb6bfd4a5b28a8ad11001c379a11199d36f3cbd3eb",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
+        "headline": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
+        "url": "https://finnhub.io/api/news?id=c9223ccf5ef5eb50d2edfe86404c992b97603fd30f55cf98c29baac82a31cabf",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
+        "headline": "Opinion: Mortgage Rates Will “Stay Above 7% in 2027.” Home Depot’s Housing Rebound Will Have to Wait",
+        "url": "https://finnhub.io/api/news?id=d4bdd98b2bb339b3e959cf158c1e4585f0424a37b06dcdd41336e3e4cf3c911e",
+        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
         "headline": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
         "url": "https://finnhub.io/api/news?id=c9223ccf5ef5eb50d2edfe86404c992b97603fd30f55cf98c29baac82a31cabf",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
@@ -109,24 +127,6 @@
         "url": "https://finnhub.io/api/news?id=d4bdd98b2bb339b3e959cf158c1e4585f0424a37b06dcdd41336e3e4cf3c911e",
         "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
         "detected_at": "2026-12-26T01:00:44.773803+00:00"
-      },
-      {
-        "headline": "Home Depot vs. Lowe's: Which Dividend Stock Is the Better Buy for the Next Decade?",
-        "url": "https://finnhub.io/api/news?id=c9223ccf5ef5eb50d2edfe86404c992b97603fd30f55cf98c29baac82a31cabf",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-25T19:40:03.170340+00:00"
-      },
-      {
-        "headline": "Opinion: Mortgage Rates Will “Stay Above 7% in 2027.” Home Depot’s Housing Rebound Will Have to Wait",
-        "url": "https://finnhub.io/api/news?id=d4bdd98b2bb339b3e959cf158c1e4585f0424a37b06dcdd41336e3e4cf3c911e",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-25T19:40:03.170340+00:00"
-      },
-      {
-        "headline": "Why Did Home Depot Go Quiet On This Issue?",
-        "url": "https://finnhub.io/api/news?id=14732703461a19e9d8653209ddbd7d7bd7cba8bbdbd140db5b0eabc24b2d216d",
-        "condition": "ผูกกับ housing cycle + ดอกเบี้ย (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": rate สูง = home turnover ต่ำ, คนเลื่อนงานรีโนเวต, DIY หด",
-        "detected_at": "2026-12-24T19:52:20.324411+00:00"
       }
     ],
     "COST": [
@@ -198,6 +198,12 @@
         "headline": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
         "url": "https://finnhub.io/api/news?id=6dc03b8829839e477da541d111c4a5f340c3455c9413d4d4edb2f73d7827f873",
         "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
+        "headline": "Procter & Gamble (PG) Struggled to Accelerate Sales Despite Price Increases",
+        "url": "https://finnhub.io/api/news?id=6dc03b8829839e477da541d111c4a5f340c3455c9413d4d4edb2f73d7827f873",
+        "condition": "Growth ช้า — organic 0–4%; ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง margin + dividend + buyback; ถ้าซื้อที่ valuation premium สูง upside จำกัด",
         "detected_at": "2026-12-26T01:00:44.773803+00:00"
       },
       {
@@ -239,14 +245,6 @@
         "detected_at": "2026-12-20T01:00:39.011062+00:00"
       }
     ],
-    "ZETA": [
-      {
-        "headline": "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
-        "url": "https://finnhub.io/api/news?id=8877eecaa3dd96fe74d4072c36c0278bb009682ee432d6ddb6abdabe276c6f98",
-        "condition": "ไม่ตรง investment voice เลย — ยังขาดทุน GAAP, stock comp สูง (dilution), valuation multiple สูง = volatile, อ่อนไหวต่อ rate/sentiment; ตรงข้ามกับ \"พื้นฐานมั่นคง รายได้สม่ำเสมอ\"",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
-      }
-    ],
     "HEI.A": [
       {
         "headline": "Before You Buy Heico Stock, Settle This",
@@ -259,12 +257,6 @@
         "url": "https://finnhub.io/api/news?id=8ec80c3117217d2186e6a4d707aab8b84294ebab41a696579812fb1dee244a42",
         "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
         "detected_at": "2026-12-22T01:00:49.657020+00:00"
-      },
-      {
-        "headline": "What Did Heico's Quarter Change For Its Stock?",
-        "url": "https://finnhub.io/api/news?id=ff631e1fe7fb268ea641de8e4d66d260b5752e61d829603a9b3e2c87c4b04b20",
-        "condition": "Valuation สูงเรื้อรัง — HEICO เทรด P/E premium มานาน สะท้อน execution สมบูรณ์แบบ ถ้าโตช้าลงแม้ชั่วคราว ราคามักถูกลงโทษรุนแรง",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ],
     "JNJ": [
@@ -303,6 +295,18 @@
     ],
     "KO": [
       {
+        "headline": "Best Dividend Aristocrats For 2027",
+        "url": "https://finnhub.io/api/news?id=d414119b5721e468179dcdcfbe1a5234bbf314ac02881e3d4dda794871689193",
+        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
+        "headline": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
+        "url": "https://finnhub.io/api/news?id=a7f28006c92de74505a50eba927a3164c5508c980d49b46d09c79738e5126b98",
+        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
+      {
         "headline": "Michael Burry Is Now Short Costco and Apple. Wall Street’s Safest Stocks Have a Valuation Problem",
         "url": "https://finnhub.io/api/news?id=a7f28006c92de74505a50eba927a3164c5508c980d49b46d09c79738e5126b98",
         "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
@@ -319,26 +323,6 @@
         "url": "https://finnhub.io/api/news?id=593faf7e405aeaa5783e8f23f9712611a705dadb1c01b24bcec6cd5729909077",
         "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
         "detected_at": "2026-12-23T01:01:07.812474+00:00"
-      },
-      {
-        "headline": "PepsiCo Has Lost Its Fizz—Can a 4% Dividend and Activist Pressure Bring It Back?",
-        "url": "https://finnhub.io/api/news?id=593faf7e405aeaa5783e8f23f9712611a705dadb1c01b24bcec6cd5729909077",
-        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
-        "detected_at": "2026-12-22T20:17:17.458350+00:00"
-      },
-      {
-        "headline": "Their House Is Paid Off and Two Pensions Cover the Bills. A $350,000 Dividend Portfolio Is Their Travel Fund",
-        "url": "https://finnhub.io/api/news?id=99b4b4a8d4ff3c460c55ae1ef881db127a84d58d40e53b287e9dfecf67f3cf5c",
-        "condition": "Growth ช้า — organic 4–5% ไม่ใช่หุ้นโตเร็ว ผลตอบแทนพึ่ง dividend + buyback เป็นหลัก; ถ้าซื้อแพงเกินไป upside จำกัด",
-        "detected_at": "2026-12-20T01:00:39.011062+00:00"
-      }
-    ],
-    "GE": [
-      {
-        "headline": "The Air Current Reports Emirates Removes Boeing 777-9 From 2027 Flying Program After GE Aerospace Engine Setback",
-        "url": "https://finnhub.io/api/news?id=04aa6d7c581b2ae0ae56ddb2ac202ee971813f46035a570994ca16af9c802fe8",
-        "condition": "ผูกกับวงจรการผลิตเครื่องบินพาณิชย์โดยตรง — ถ้า Boeing/Airbus ลด build rate (จากปัญหาการผลิต ดีมานด์เที่ยวบินตก หรือเศรษฐกิจถดถอยทำให้สายการบินเลื่อนรับเครื่องบินใหม่) รายได้เครื่องยนต์ใหม่จะกระทบทันที — นี่คือความเสี่ยงที่ตรงข้ามกับ criteria \"ไม่พังทันทีถ้าเศรษฐกิจแย่\" ของคุณ",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ],
     "NDSN": [
@@ -385,12 +369,6 @@
         "url": "https://finnhub.io/api/news?id=1b922560703a946b371165b2a4b5ba42d19b2116cbc9ec25d356f176c7004c6b",
         "condition": "รายได้กระจุกตัวที่ hyperscaler 2-3 ราย — ถ้า Microsoft หรือ Meta ชะลอ capex ด้าน AI แม้แค่ปีเดียว รายได้ Arista จะกระทบทันทีเพราะไม่มีฐานลูกค้าที่กระจายพอ",
         "detected_at": "2026-12-20T01:00:39.011062+00:00"
-      },
-      {
-        "headline": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
-        "url": "https://finnhub.io/api/news?id=5bab757c722f701dd42c73011076e803c2d715464334f128ffb4cf3637c720b9",
-        "condition": "รายได้กระจุกตัวที่ hyperscaler 2-3 ราย — ถ้า Microsoft หรือ Meta ชะลอ capex ด้าน AI แม้แค่ปีเดียว รายได้ Arista จะกระทบทันทีเพราะไม่มีฐานลูกค้าที่กระจายพอ",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ],
     "STAG": [
@@ -433,14 +411,6 @@
         "detected_at": "2026-12-22T20:17:17.458350+00:00"
       }
     ],
-    "LAMR": [
-      {
-        "headline": "How a Roth IRA Could Save Investors Over $3,800 a Year in Taxes on These 2 REIT Dividends",
-        "url": "https://finnhub.io/api/news?id=907e4e1667f9b848fe7c20360b75d5aa96fb61e44e3628d5c5daac423ac1572d",
-        "condition": "REIT — ผูกดอกเบี้ย (interest expense $160M + valuation); rate สูงกด refinance cost + multiple",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
-      }
-    ],
     "AMZN": [
       {
         "headline": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
@@ -459,12 +429,6 @@
         "url": "https://finnhub.io/api/news?id=cf8b55c936583623610711cfab2c2b998f2e7fa8910447070cbd97f4d8f4d5ef",
         "condition": "Capex AI สูงกว่ารายได้ AI ที่เกิดขึ้นจริงมาก — AWS AI revenue run rate $15B เทียบ capex ปีนี้ $200B เป็นช่องว่างใหญ่ ถ้าดีมานด์ AI ไม่โตทันการลงทุน จะกดดัน FCF และ ROIC ในระยะกลาง",
         "detected_at": "2026-12-22T01:00:49.657020+00:00"
-      },
-      {
-        "headline": "AI Is “Driving a Third of the Growth of the Economy,” per Rick Rieder. A Capex Pause Hits Everyone",
-        "url": "https://finnhub.io/api/news?id=261a4e15da2c472bc35e0d56edebd70d7c58ec42162129122ca637d8ae58be15",
-        "condition": "Capex AI สูงกว่ารายได้ AI ที่เกิดขึ้นจริงมาก — AWS AI revenue run rate $15B เทียบ capex ปีนี้ $200B เป็นช่องว่างใหญ่ ถ้าดีมานด์ AI ไม่โตทันการลงทุน จะกดดัน FCF และ ROIC ในระยะกลาง",
-        "detected_at": "2026-12-19T18:10:51.790846+00:00"
       }
     ],
     "RBRK": [
@@ -552,6 +516,12 @@
       }
     ],
     "NUE": [
+      {
+        "headline": "Best Dividend Aristocrats For 2027",
+        "url": "https://finnhub.io/api/news?id=d414119b5721e468179dcdcfbe1a5234bbf314ac02881e3d4dda794871689193",
+        "condition": "Cyclical เต็มตัว (macro-coupled) — ขัดกับเงื่อนไข \"เลี่ยงหุ้นที่พังเมื่อ macro แย่\": ราคาเหล็ก + construction demand ควบคุมไม่ได้ กำไร swing รุนแรง (EPS $28 → $7.5)",
+        "detected_at": "2026-12-26T18:42:38.711792+00:00"
+      },
       {
         "headline": "Nucor’s 54-Year Dividend Streak Sends a Powerful Signal as Buybacks Top $500 Million",
         "url": "https://finnhub.io/api/news?id=fe7c54c27e0d47b3da1bd2fea04cc39d41a82449bdc9cf3093f353b674cb57cc",
