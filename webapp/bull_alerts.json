@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T18:42:38.711792+00:00",
+  "last_updated": "2026-12-27T01:00:43.297312+00:00",
   "alerts": {
     "ARCC": [
       {
@@ -105,12 +105,6 @@
         "url": "https://finnhub.io/api/news?id=e52f38c7ad844fc9d3e20aefa34ebabbaec9487c676f7a8e18c2eeb47cac2d3c",
         "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
         "detected_at": "2026-12-22T20:17:17.458350+00:00"
-      },
-      {
-        "headline": "Johnson & Johnson or Lowe’s: The One Dividend Stock I’d Hold for the Next 20 Years",
-        "url": "https://finnhub.io/api/news?id=b63d4fc5e026e14d7db55d0ee97b5786b8ac46d6e0305238a5a8ac4b504036f8",
-        "condition": "Dividend King + buyback — คืนเงินผู้ถือหุ้นสม่ำเสมอแม้ช่วง down cycle",
-        "detected_at": "2026-12-20T01:00:39.011062+00:00"
       }
     ],
     "JNJ": [
@@ -127,6 +121,14 @@
         "url": "https://finnhub.io/api/news?id=4b467e0b63c4471826e8239e4fe49ea5dad1b49b3877552fc38dda6fb9a76732",
         "condition": "Fortress balance sheet + anti-fragile — เงินสด $397B + ธุรกิจกระจาย ทำให้ รอด (และได้ประโยชน์) เมื่อ macro แย่ — ตรงสไตล์ \"เลี่ยงหุ้นที่พังเมื่อเศรษฐกิจแย่\" อย่างยิ่ง (Berkshire ซื้อตอนคนอื่นกลัว)",
         "detected_at": "2026-12-24T19:52:20.324411+00:00"
+      }
+    ],
+    "PG": [
+      {
+        "headline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+        "url": "https://finnhub.io/api/news?id=aaebda5e3d644d9acea8355b19ddcb81d4d3a48faca701771352c0e927e6caf5",
+        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
+        "detected_at": "2026-12-27T01:00:43.297312+00:00"
       }
     ]
   }
