@@ -1,0 +1,49 @@
+{
+  "last_updated": "2027-01-01T21:13:17.835594+00:00",
+  "alerts": {
+    "ARCC": [
+      {
+        "headline": "The High-Yield Bloodbath Is Creating Some Bargains",
+        "url": "https://finnhub.io/api/news?id=5b9e7ba0fe0638ebea795f95b90fd90f8d65c3afdc3725b22579b247e2ac2901",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2027-01-01T21:13:17.835594+00:00"
+      },
+      {
+        "headline": "Ares Capital Yields 10.7% And This Sell-Off Reminds Me Of 2022",
+        "url": "https://finnhub.io/api/news?id=4bc4fbb986c369b9a78a8acd4a75673d797771f98601b253648aa2313c8ecfd0",
+        "condition": "Yield สูง ~9-10% + dividend คุ้มด้วย NII — สำหรับคนต้องการ income, ARCC เป็น BDC คุณภาพสูงสุด (scale + platform Ares)",
+        "detected_at": "2027-01-01T21:13:17.835594+00:00"
+      }
+    ],
+    "PG": [
+      {
+        "headline": "These 3 Dividend Kings Have Given Investors a Raise Every Year for More Than Half a Century",
+        "url": "https://finnhub.io/api/news?id=78cff6884d4a2b7fc5ebd83caed83bf1cdd28885e98aed756c03e02b4ef46e7f",
+        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
+        "detected_at": "2026-12-30T01:00:44.557140+00:00"
+      },
+      {
+        "headline": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+        "url": "https://finnhub.io/api/news?id=aaebda5e3d644d9acea8355b19ddcb81d4d3a48faca701771352c0e927e6caf5",
+        "condition": "Dividend King 69 ปี + FCF $14.6B — ผลตอบแทนสม่ำเสมอ เหมาะเป็นแกน portfolio ระยะยาว",
+        "detected_at": "2026-12-27T01:00:43.297312+00:00"
+      }
+    ],
+    "STZ": [
+      {
+        "headline": "Constellation Brands (STZ) Stock Still Looks Below Fair Value Today",
+        "url": "https://finnhub.io/api/news?id=c85ff2a17b818a3c67c22195c87a065b60fb6d12cc5153987ed371eee99c5aac",
+        "condition": "Brand power ที่ลูกค้าเหนียวแน่นในกลุ่มเบียร์นำเข้า — Modelo แซง Bud Light ขึ้นเป็นเบียร์ขายดีสุดในสหรัฐฯ มาหลายปี ความภักดีต่อแบรนด์ในกลุ่มผู้บริโภคเบียร์นำเข้าสูง เปลี่ยนพฤติกรรมยาก",
+        "detected_at": "2027-01-01T21:13:17.835594+00:00"
+      }
+    ],
+    "V": [
+      {
+        "headline": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
+        "url": "https://finnhub.io/api/news?id=ad17b377d0a3ebad37616486dba8b1d5f2983a9ef94353fb95bb770e859bcd5b",
+        "condition": "Network Economies + Scale + Brand ที่แทบลอกเลียนไม่ได้ — duopoly กับ Mastercard, สร้างมาหลายสิบปี; secular tailwind จาก cash → digital ทั่วโลกยังเหลือ runway ยาว",
+        "detected_at": "2027-01-01T21:13:17.835594+00:00"
+      }
+    ]
+  }
+}
